@@ -1,11 +1,11 @@
 # 🧬 Receita para recriar: SK Jurídico — Assistente IA
 
-_Gerada sem IA, lendo 955 arquivo(s). Serve para remontar este app como HTML modular — com qualquer IA, um arquivo por vez._
+_Gerada sem IA, lendo 1000 arquivo(s). Serve para remontar este app como HTML modular — com qualquer IA, um arquivo por vez._
 
 ## 1. O que é
 
 - **Nome:** SK Jurídico — Assistente IA
-- **Partes de código:** 818 (201 tela, 568 logica, 33 servidor, 2 dados, 14 estilo)
+- **Partes de código:** 820 (203 tela, 568 logica, 33 servidor, 2 dados, 14 estilo)
 - **Tem servidor (rotas /api):** sim — veja o passo do servidor
 - **Peças de fora (bibliotecas):**  + JSON.stringify(principal) + ,  + q + u + q + , @capacitor/cli, @google/genai, @neondatabase/serverless, @radix-ui/react-accordion, @radix-ui/react-alert-dialog, @radix-ui/react-aspect-ratio, @radix-ui/react-avatar, @radix-ui/react-checkbox, @radix-ui/react-collapsible, @radix-ui/react-context-menu, @radix-ui/react-dialog, @radix-ui/react-dropdown-menu, @radix-ui/react-hover-card, @radix-ui/react-label, @radix-ui/react-menubar, @radix-ui/react-navigation-menu, @radix-ui/react-popover, @radix-ui/react-progress, @radix-ui/react-radio-group, @radix-ui/react-scroll-area, @radix-ui/react-select, @radix-ui/react-separator, @radix-ui/react-slider, @radix-ui/react-slot, @radix-ui/react-switch, @radix-ui/react-tabs, @radix-ui/react-toast, @radix-ui/react-toggle…
 
@@ -606,6 +606,7 @@ js/98-settings.js     ← servidor (era server/routes/settings.ts)
 js/98-status.js       ← Status e Health Check Estendido GET /api/status           — Status com (era server/routes/status.ts)
 js/98-upload.js       ← servidor (era server/routes/upload.ts)
 js/98-storage.js      ← servidor (era server/storage.ts)
+js/98-404.js          ← SK Jurídico — Assistente IA (era client/404.html)
 js/98-client.js       ← SK Jurídico — Assistente IA (era client/index.html)
 js/98-ai-studio.js    ← AI Studio PC — Título (era client/public/ferramentas/ai-studio/index.html)
 js/98-ai-studio.js    ← AI Studio PC — Título (era client/public/ferramentas/cacabug/ferramentas/ai-studio/index.html)
@@ -806,6 +807,7 @@ js/98-status.js       ← tela (era client/src/pages/status.tsx)
 js/98-templates-juridicos.js← tela (era client/src/pages/templates-juridicos.tsx)
 js/98-token-generator.js← tela (era client/src/pages/token-generator.tsx)
 js/98-tramitacao.js   ← tela (era client/src/pages/tramitacao.tsx)
+js/98-inicio.js       ← SK-Juridico-1-7-6-22-12-C — SK-Juridico-1-7-6-22-12-C (era index.html)
 js/99-app.js          ← o último: monta a tela com o que embarcou
 ```
 
@@ -1417,220 +1419,222 @@ js/99-app.js          ← o último: monta a tela com o que embarcou
 | 602 | `server/routes/status.ts` | `js/98-status.js` | servidor | Status e Health Check Estendido GET /api/status           — Status completo de todos os se | storage.js, db.ts |
 | 603 | `server/routes/upload.ts` | `js/98-upload.js` | servidor | cleanHtml, extractRtf, extractOdt, extractEpub | storage.js |
 | 604 | `server/storage.ts` | `js/98-storage.js` | servidor | reconnectDb, DatabaseStorage, uid, MemoryStorage | db.ts, local-config.js, file-storage.js |
-| 605 | `client/index.html` | `js/98-client.js` | tela | SK Jurídico — Assistente IA | sk-porteiro.js, plano-b.js, medidor.js, cacador-erros.js |
-| 606 | `client/public/ferramentas/ai-studio/index.html` | `js/98-ai-studio.js` | tela | AI Studio PC — Título | jszip.min.js, segredos.js, pc-extras.js, pc-acoes.js |
-| 607 | `client/public/ferramentas/cacabug/ferramentas/ai-studio/index.html` | `js/98-ai-studio.js` | tela | AI Studio PC — Título | jszip.min.js, segredos.js, pc-extras.js, pc-acoes.js |
-| 608 | `client/public/ferramentas/cacabug/ferramentas/meu-chat/css/app.css` | css/app.css | estilo | 23/11: SEM "ESTICAR IGUAL CHICLETE" — o Android estica a tela quando passa da ponta (e às  | — |
-| 609 | `client/public/ferramentas/cacabug/ferramentas/meu-chat/index.html` | `js/98-meu-chat.js` | tela | Meu Chat | manifest.json, icon-192.png, app.css, 00-base.js |
-| 610 | `client/public/ferramentas/cacabug/css/app.css` | css/app.css | estilo | Caça-Bug — aparência. Cores do Mini SK (escuro), letras legíveis no celular | — |
-| 611 | `client/public/ferramentas/cacabug/index.html` | `js/98-cacabug.js` | tela | Caça-Bug | manifest.json, icon-192.png, app.css, 00-core.js |
-| 612 | `client/public/ferramentas/calculadora-sentenca.html` | `js/98-calculadora-sentenca.js` | tela | Calculadora da Sentença — Memória de cálculo | — |
-| 613 | `client/public/ferramentas/colador.html` | `js/98-colador.js` | tela | Colador de Links — 🔗 Colador de Links | manifest.json |
-| 614 | `client/public/ferramentas/colecionador-receitas.html` | `js/98-colecionador-receitas.js` | tela | Colecionador de Receitas — 📜 Colecionador de Receitas | — |
-| 615 | `client/public/ferramentas/colecionador.html` | `js/98-colecionador.js` | tela | Colecionador de Comandos | — |
-| 616 | `client/public/ferramentas/comparador.html` | `js/98-comparador.js` | tela | Comparador de Versões — ⚖️ Comparador de Versões | — |
-| 617 | `client/public/ferramentas/juntador.html` | `js/98-juntador.js` | tela | Juntador de Arquivos — 🧩 Juntador de Arquivos | — |
-| 618 | `client/public/ferramentas/laboratorio-sk/ferramentas/backup-pc.html` | `js/98-backup-pc.js` | tela | Backup para o HD | — |
-| 619 | `client/public/ferramentas/laboratorio-sk/ferramentas/banco-neon.html` | `js/98-banco-neon.js` | tela | Banco de Dados (Neon) — 🗄 Banco de Dados (Neon) v27/11 | — |
-| 620 | `client/public/ferramentas/laboratorio-sk/ferramentas/chat-leve.html` | `js/98-chat-leve.js` | tela | Chat Leve — 💬 Chat Leve | — |
-| 621 | `client/public/ferramentas/laboratorio-sk/ferramentas/colador-links.html` | `js/98-colador-links.js` | tela | Colador de Links — 🔗 Colador de Links | manifest.json |
-| 622 | `client/public/ferramentas/laboratorio-sk/ferramentas/colecionador.html` | `js/98-colecionador.js` | tela | Colecionador de Comandos | — |
-| 623 | `client/public/ferramentas/laboratorio-sk/ferramentas/comparador.html` | `js/98-comparador.js` | tela | Comparador de Versões — ⚖️ Comparador de Versões | — |
-| 624 | `client/public/ferramentas/laboratorio-sk/ferramentas/desmontador-backup.html` | `js/98-desmontador-backup.js` | tela | Restaurador Universal — ♻️ Restaurador Universal v21/11-A | — |
-| 625 | `client/public/ferramentas/laboratorio-sk/ferramentas/desmontador-codigo.html` | `js/98-desmontador-codigo.js` | tela | Laboratório: mudar e desmontar — 🧪 Laboratório: mudar e desmontar | ,  |
-| 626 | `client/public/ferramentas/laboratorio-sk/ferramentas/estudio-historias/css/estilo.css` | css/app.css | estilo | — | — |
-| 627 | `client/public/ferramentas/laboratorio-sk/ferramentas/estudio-historias/index.html` | `js/98-estudio-historias.js` | tela | Estúdio de Histórias | manifest.json, icone.svg, estilo.css, 00-base.js |
-| 628 | `client/public/ferramentas/laboratorio-sk/ferramentas/faxina-projetos.html` | `js/98-faxina-projetos.js` | tela | Faxina de Projetos — 🧹 Faxina de Projetos | — |
-| 629 | `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/ferramentas/arrumador.html` | `js/98-arrumador.js` | tela | Arrumador de Backups — 🗃 Arrumador de Backups | — |
-| 630 | `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/ferramentas/colador.html` | `js/98-colador.js` | tela | Colador de Links — 🔗 Colador de Links | manifest.json |
-| 631 | `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/ferramentas/dissecador.html` | `js/98-dissecador.js` | tela | 🔬 Dissecador de Código — 🔬 Dissecador de Código | jszip.min.js |
-| 632 | `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/ferramentas/dividir-juntar.html` | `js/98-dividir-juntar.js` | tela | ✂️ Dividir e Juntar — ✂️ Dividir e 🧩 Juntar | jszip.min.js |
-| 633 | `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/ferramentas/faxina.html` | `js/98-faxina.js` | tela | 🧹 Faxina de Repetidos — 🧹 Faxina de Repetidos | — |
-| 634 | `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/ferramentas/iara-suite.html` | `js/98-iara-suite.js` | tela | Iara Suite — Code Editor · APK Builder · Site Extractor — Olá, Mundo! | jszip.min.js |
-| 635 | `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/ferramentas/juntador.html` | `js/98-juntador.js` | tela | Juntador de Arquivos — 🧩 Juntador de Arquivos | — |
-| 636 | `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/ferramentas/laboratorio2/index.html` | `js/98-laboratorio2.js` | tela | 🔬 Laboratório 2 — 🔬 Laboratório 2 | jszip.min.js, pako.min.js, acorn.min.js, 00-casca.js |
-| 637 | `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/ferramentas/mapeador.html` | `js/98-mapeador.js` | tela | 🗺 Mapeador de Projeto | jszip.min.js |
-| 638 | `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/ferramentas/meu-projeto.html` | `js/98-meu-projeto.js` | tela | 🚀 Meu Projeto — 🚀 Meu Projeto | jszip.min.js, estilo.css, app.js |
-| 639 | `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/ferramentas/montador.html` | `js/98-montador.js` | tela | Montador Universal — 🧩 Montador Universal | — |
-| 640 | `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/ferramentas/numerador.html` | `js/98-numerador.js` | tela | Numerador de Códigos — 🔢 Numerador de Códigos | — |
-| 641 | `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/ferramentas/picotador.html` | `js/98-picotador.js` | tela | Picotador de Memória e Backup — ✂️ Picotador de Memória e Backup | — |
-| 642 | `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/ferramentas/preparador.html` | `js/98-preparador.js` | tela | Preparador Universal — 🧰 Preparador Universal | package.json |
-| 643 | `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/ferramentas/projeto-lab.html` | `js/98-projeto-lab.js` | tela | Projeto Lab | — |
-| 644 | `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/ferramentas/replicador.html` | `js/98-replicador.js` | tela | Replicador de Projeto | jszip.min.js |
-| 645 | `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/css/app.css` | css/app.css | estilo | — | — |
-| 646 | `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/css/extra.css` | css/app.css | estilo | Laboratório 31/10 — abas novas: 🤖 IA, 📒 Memória, 💻 Terminal, 🧰 Ferramentas | — |
-| 647 | `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/css/antigo.css` | css/app.css | estilo | Visual das ferramentas que vieram do Laboratório antigo (Desmontar, Mapa, Prévia), ligado  | — |
-| 648 | `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/index.html` | `js/98-laboratorio-projetos.js` | tela | Laboratório — 🔬 Laboratório | app.css, extra.css, antigo.css, jszip.min.js |
-| 649 | `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio.html` | `js/98-laboratorio.js` | tela | Laboratório HTML — Advocacia Previdenciária | — |
-| 650 | `client/public/ferramentas/laboratorio-sk/ferramentas/meu-caminho.html` | `js/98-meu-caminho.js` | tela | Meu Caminho | — |
-| 651 | `client/public/ferramentas/laboratorio-sk/ferramentas/monta-projeto.html` | `js/98-monta-projeto.js` | tela | Monta Projeto — 🧩 Monta Projeto | — |
-| 652 | `client/public/ferramentas/laboratorio-sk/ferramentas/montador-universal.html` | `js/98-montador-universal.js` | tela | Montador Universal — 🧩 Montador Universal | — |
-| 653 | `client/public/ferramentas/laboratorio-sk/ferramentas/navegador-sk/css/estilo.css` | css/app.css | estilo | — | — |
-| 654 | `client/public/ferramentas/laboratorio-sk/ferramentas/navegador-sk/index.html` | `js/98-navegador-sk.js` | tela | Navegador SK | manifest.json, icone.svg, estilo.css, 00-base.js |
-| 655 | `client/public/ferramentas/laboratorio-sk/ferramentas/organizador-codigos.html` | `js/98-organizador-codigos.js` | tela | Organizador de Códigos — 🗂 Organizador de Códigos | — |
-| 656 | `client/public/ferramentas/laboratorio-sk/ferramentas/raio-x-zip.html` | `js/98-raio-x-zip.js` | tela | Raio-X de ZIP — 🩻 Raio-X de ZIP | — |
-| 657 | `client/public/ferramentas/laboratorio-sk/ferramentas/testador-apis.html` | `js/98-testador-apis.js` | tela | Testador de APIs — 🧪 Testador de APIs | x |
-| 658 | `client/public/ferramentas/laboratorio-sk/ferramentas/testar-ia.html` | `js/98-testar-ia.js` | tela | Testar IA — 🧪 Testar IA | — |
-| 659 | `client/public/ferramentas/laboratorio-sk/index.html` | `js/98-laboratorio-sk.js` | tela | Laboratório SK — 🔬 Laboratório SK | manifest.json |
-| 660 | `client/public/ferramentas/laboratorio.html` | `js/98-laboratorio.js` | tela | Laboratório HTML — Advocacia Previdenciária | — |
-| 661 | `client/public/ferramentas/meu-chat/css/app.css` | css/app.css | estilo | 23/11: SEM "ESTICAR IGUAL CHICLETE" — o Android estica a tela quando passa da ponta (e às  | — |
-| 662 | `client/public/ferramentas/meu-chat/index.html` | `js/98-meu-chat.js` | tela | Meu Chat | manifest.json, icon-192.png, app.css, 00-base.js |
-| 663 | `client/public/ferramentas/mini-juridico/ferramentas/banco-neon.html` | `js/98-banco-neon.js` | tela | Banco de Dados (Neon) — 🗄 Banco de Dados (Neon) v27/11 | — |
-| 664 | `client/public/ferramentas/mini-juridico/ferramentas/calculadora-sentenca.html` | `js/98-calculadora-sentenca.js` | tela | Calculadora de Sentença — Modelo Geral (v25/11-A) — Auditoria Financeira — Calculadora de  | — |
-| 665 | `client/public/ferramentas/mini-juridico/ferramentas/colador.html` | `js/98-colador.js` | tela | Colador de Links — 🔗 Colador de Links | manifest.json |
-| 666 | `client/public/ferramentas/mini-juridico/ferramentas/comunicacoes.html` | `js/98-comunicacoes.js` | tela | Comunicações Processuais — ⚖️ Comunicações Processuais | — |
-| 667 | `client/public/ferramentas/mini-juridico/ferramentas/conversor-indices.html` | `js/98-conversor-indices.js` | tela | Conversor de Índices — Conversor de índices | — |
-| 668 | `client/public/ferramentas/mini-juridico/ferramentas/datajud.html` | `js/98-datajud.js` | tela | Processos e Jurisprudência (CNJ) — Processos e jurisprudência | — |
-| 669 | `client/public/ferramentas/mini-juridico/ferramentas/estudio-historias/css/estilo.css` | css/app.css | estilo | — | — |
-| 670 | `client/public/ferramentas/mini-juridico/ferramentas/estudio-historias/index.html` | `js/98-estudio-historias.js` | tela | Estúdio de Histórias | manifest.json, icone.svg, estilo.css, 00-base.js |
-| 671 | `client/public/ferramentas/mini-juridico/ferramentas/extrator-juridico.html` | `js/98-extrator-juridico.js` | tela | Extrator Jurídico — Maikon Caldeira OAB/MG 183712 | — |
-| 672 | `client/public/ferramentas/mini-juridico/ferramentas/extrator-regras.html` | `js/98-extrator-regras.js` | tela | Extrator de Regras — 🧩 Extrator de Regras | jszip.min.js |
-| 673 | `client/public/ferramentas/mini-juridico/ferramentas/extrator.html` | `js/98-extrator.js` | tela | Extrator de Sites — 🛠️ Extrator de Sites | — |
-| 674 | `client/public/ferramentas/mini-juridico/ferramentas/gerenciador-chaves.html` | `js/98-gerenciador-chaves.js` | tela | Gerenciador de Chaves — 🔑 Gerenciador de Chaves 27/11 | — |
-| 675 | `client/public/ferramentas/mini-juridico/ferramentas/leitor-md.html` | `js/98-leitor-md.js` | tela | Leitor MD | jszip.min.js |
-| 676 | `client/public/ferramentas/mini-juridico/ferramentas/limpador.html` | `js/98-limpador.js` | tela | Limpador de Processos — Limpador de Processos | — |
-| 677 | `client/public/ferramentas/mini-juridico/ferramentas/montador-padroes.html` | `js/98-montador-padroes.js` | tela | Montador de Padrões — 🧩 Montador de Padrões | — |
-| 678 | `client/public/ferramentas/mini-juridico/ferramentas/montador.html` | `js/98-montador.js` | tela | Montador Universal — 🧩 Montador Universal | — |
-| 679 | `client/public/ferramentas/mini-juridico/ferramentas/navegador-sk/css/estilo.css` | css/app.css | estilo | — | — |
-| 680 | `client/public/ferramentas/mini-juridico/ferramentas/navegador-sk/index.html` | `js/98-navegador-sk.js` | tela | Navegador SK | manifest.json, icone.svg, estilo.css, 00-base.js |
-| 681 | `client/public/ferramentas/mini-juridico/ferramentas/perito.html` | `js/98-perito.js` | tela | Perito de Metadados — Perito de Metadados | — |
-| 682 | `client/public/ferramentas/mini-juridico/ferramentas/testar-ia.html` | `js/98-testar-ia.js` | tela | Testar chave de IA — 🔌 Testar chave de IA | — |
-| 683 | `client/public/ferramentas/mini-juridico/ferramentas/token-pdpj.html` | `js/98-token-pdpj.js` | tela | Consulta PDPJ — chave PEM e token — 🔐 Consulta PDPJ — chave PEM | — |
-| 684 | `client/public/ferramentas/mini-juridico/ferramentas/transcrever.html` | `js/98-transcrever.js` | tela | Transcrever Áudio — 🎙 Transcrever Áudio | — |
-| 685 | `client/public/ferramentas/mini-juridico/ferramentas/um-por-um.html` | `js/98-um-por-um.js` | tela | SK Um por Um | , main.jsx |
-| 686 | `client/public/ferramentas/mini-juridico/css/app.css` | css/app.css | estilo | 23/11: SEM "ESTICAR IGUAL CHICLETE" — o Android estica a tela quando passa da ponta (e às  | — |
-| 687 | `client/public/ferramentas/mini-juridico/index.html` | `js/98-mini-juridico.js` | tela | SK Jurídico HTML | manifest.json, icon-192.png, app.css, jszip.min.js |
-| 688 | `client/public/ferramentas/mini-sk/ferramentas/banco-neon.html` | `js/98-banco-neon.js` | tela | Banco de Dados (Neon) — 🗄 Banco de Dados (Neon) v27/11 | — |
-| 689 | `client/public/ferramentas/mini-sk/ferramentas/cloud/analisador-v2.html` | `js/98-analisador-v2.js` | tela | Analisador Local de Projetos — V2 — Analisador Local de Projetos — V2 | — |
-| 690 | `client/public/ferramentas/mini-sk/ferramentas/cloud/analisador.html` | `js/98-analisador.js` | tela | Analisador de Projetos — 🔍 Analisador | — |
-| 691 | `client/public/ferramentas/mini-sk/ferramentas/cloud/caca-sql.html` | `js/98-caca-sql.js` | tela | 🔍 Caça Esquema SQL — 🔍 Caça Esquema SQL | — |
-| 692 | `client/public/ferramentas/mini-sk/ferramentas/cloud/cofre-config.html` | `js/98-cofre-config.js` | tela | ⚖️ Cofre de Configurações — 🔐 Cofre de Configurações | — |
-| 693 | `client/public/ferramentas/mini-sk/ferramentas/cloud/colecionador-codigo.html` | `js/98-colecionador-codigo.js` | tela | Colecionador de Código — 📦 Colecionador de Código | — |
-| 694 | `client/public/ferramentas/mini-sk/ferramentas/cloud/comandos-termux.html` | `js/98-comandos-termux.js` | tela | 📦 Banco de Comandos Termux — 📦 Banco de Comandos Termux | — |
-| 695 | `client/public/ferramentas/mini-sk/ferramentas/cloud/conversor-imagem.html` | `js/98-conversor-imagem.js` | tela | Conversor de Imagem Econômico — 🖼️ Conversor de Imagem Econômico | — |
-| 696 | `client/public/ferramentas/mini-sk/ferramentas/cloud/desmontador-backup.html` | `js/98-desmontador-backup.js` | tela | Restaurador Universal — ♻️ Restaurador Universal v21/11-A | — |
-| 697 | `client/public/ferramentas/mini-sk/ferramentas/cloud/destravar-html.html` | `js/98-destravar-html.js` | tela | 🔓 Destravar HTML — 🔓 Destravar HTML | — |
-| 698 | `client/public/ferramentas/mini-sk/ferramentas/cloud/detector-api.html` | `js/98-detector-api.js` | tela | Detector e Corretor de API — 🔍 Detector de Problemas de API | — |
-| 699 | `client/public/ferramentas/mini-sk/ferramentas/cloud/divisor-html.html` | `js/98-divisor-html.js` | tela | Divisor de HTML — ✂️ Divisor de HTML Gigante | — |
-| 700 | `client/public/ferramentas/mini-sk/ferramentas/cloud/juntador-plus.html` | `js/98-juntador-plus.js` | tela | Juntador de Projetos — Plus — 🔧 Juntador de Projetos — Plus | — |
-| 701 | `client/public/ferramentas/mini-sk/ferramentas/cloud/juntador.html` | `js/98-juntador.js` | tela | Juntador de Projetos HTML — 🔧 Juntador de Projetos HTML | — |
-| 702 | `client/public/ferramentas/mini-sk/ferramentas/cloud/leitor-universal.html` | `js/98-leitor-universal.js` | tela | 📂 Leitor Universal de Arquivos — Leitor Universal de Arquivos | — |
-| 703 | `client/public/ferramentas/mini-sk/ferramentas/cloud/monica-guia.html` | `js/98-monica-guia.js` | tela | API Monica — Guia Visual — 🤖 API Monica — Guia Visual | — |
-| 704 | `client/public/ferramentas/mini-sk/ferramentas/cloud/monica-passo.html` | `js/98-monica-passo.js` | tela | Guia Monica API - Passo a Passo — 🔑 Guia Monica API | — |
-| 705 | `client/public/ferramentas/mini-sk/ferramentas/cloud/monta-projeto.html` | `js/98-monta-projeto.js` | tela | Monta Projeto — 🧩 Monta Projeto | — |
-| 706 | `client/public/ferramentas/mini-sk/ferramentas/cloud/montador-modulos.html` | `js/98-montador-modulos.js` | tela | 🧩 Montador de Módulos — PWA Jurídico — 🧩 Montador de Módulos PWA JURÍDICO — MAIKON CALDE | — |
-| 707 | `client/public/ferramentas/mini-sk/ferramentas/cloud/oficina-processo.html` | `js/98-oficina-processo.js` | tela | Oficina SK — 📂 ' + e(titulo(r, nome)) + ' | — |
-| 708 | `client/public/ferramentas/mini-sk/ferramentas/cloud/procurar-substituir.html` | `js/98-procurar-substituir.js` | tela | Procurar e Substituir — 🔍 Procurar e Substituir | — |
-| 709 | `client/public/ferramentas/mini-sk/ferramentas/cloud/raio-x-pasta.html` | `js/98-raio-x-pasta.js` | tela | Raio-X da Pasta — 🗂 Raio-X da Pasta | — |
-| 710 | `client/public/ferramentas/mini-sk/ferramentas/cloud/receitas-prontas.html` | `js/98-receitas-prontas.js` | tela | Receitas Prontas — 📜 Receitas Prontas | — |
-| 711 | `client/public/ferramentas/mini-sk/ferramentas/cloud/sem-chiclete.html` | `js/98-sem-chiclete.js` | tela | Sem Chiclete — tira o esticar sem travar — 🫧 Sem Chiclete | — |
-| 712 | `client/public/ferramentas/mini-sk/ferramentas/cloud/tsx-para-html.html` | `js/98-tsx-para-html.js` | tela | TSX para HTML — ⚛️ TSX → HTML (teste) | — |
-| 713 | `client/public/ferramentas/mini-sk/ferramentas/dissecador.html` | `js/98-dissecador.js` | tela | 🔬 Dissecador de Código — 🔬 Dissecador de Código | jszip.min.js |
-| 714 | `client/public/ferramentas/mini-sk/ferramentas/dividir-juntar.html` | `js/98-dividir-juntar.js` | tela | ✂️ Dividir e Juntar — ✂️ Dividir e 🧩 Juntar | jszip.min.js |
-| 715 | `client/public/ferramentas/mini-sk/ferramentas/laboratorio-visual.html` | `js/98-laboratorio-visual.js` | tela | 🎯 Tocar e mudar | — |
-| 716 | `client/public/ferramentas/mini-sk/ferramentas/mapeador.html` | `js/98-mapeador.js` | tela | 🗺 Mapeador de Projeto | jszip.min.js |
-| 717 | `client/public/ferramentas/mini-sk/ferramentas/meu-projeto.html` | `js/98-meu-projeto.js` | tela | 🚀 Meu Projeto — 🚀 Meu Projeto | jszip.min.js, estilo.css, app.js |
-| 718 | `client/public/ferramentas/mini-sk/ferramentas/passo-a-passo-neon.html` | `js/98-passo-a-passo-neon.js` | tela | Passo a passo do Neon — 📖 Ligar um projeto ao Neon (passo a passo) | — |
-| 719 | `client/public/ferramentas/mini-sk/css/app.css` | css/app.css | estilo | 23/11: SEM "ESTICAR IGUAL CHICLETE" — o Android estica a tela quando passa da ponta (e às  | — |
-| 720 | `client/public/ferramentas/mini-sk/index.html` | `js/98-mini-sk.js` | tela | Mini SK | manifest.json, icon-192.png, app.css, 00c-ferr-dentro.js |
-| 721 | `client/public/ferramentas/montador-universal.html` | `js/98-montador-universal.js` | tela | Montador Universal — 🧩 Montador Universal | — |
-| 722 | `client/public/ferramentas/organizador.html` | `js/98-organizador.js` | tela | Organizador de Documentos — 📑 Organizador de Documentos | — |
-| 723 | `client/public/ferramentas/um-por-um/css/app.css` | css/app.css | estilo | SK Um por Um 20/12-E — estilos (antes estavam dentro do HTML) | — |
-| 724 | `client/public/ferramentas/um-por-um/index.html` | `js/98-um-por-um.js` | tela | SK Um por Um | app.css, jszip.min.js, 00-base.js, 10-projeto.js |
-| 725 | `client/public/ferramentas/verificador-citacoes.html` | `js/98-verificador-citacoes.js` | tela | Verificador de Citações | — |
-| 726 | `client/public/ollama.html` | `js/98-ollama.js` | tela | 🦙 Ollama — SK Jurídico — 🦙 Ollama — IA grátis no seu aparelho | plano-b.js |
-| 727 | `client/src/components/chave-ajuda.tsx` | `js/98-chave-ajuda.js` | tela | ChaveAjuda, escolher, ver | chaves |
-| 728 | `client/src/components/ollama-card.tsx` | `js/98-ollama-card.js` | tela | 🦙 Ollama — IA grátis no próprio computador (ou no Termux do celular), sem chave e sem int | button, card, use-toast |
-| 729 | `client/src/components/pwa-install.tsx` | `js/98-pwa-install.js` | tela | PwaInstallBanner, handler, handleInstall, handleDismiss | button |
-| 730 | `client/src/components/theme-provider.tsx` | `js/98-theme-provider.js` | tela | ThemeProvider, toggleTheme, useTheme | — |
-| 731 | `client/src/components/theme-toggle.tsx` | `js/98-theme-toggle.js` | tela | ThemeToggle | button, theme-provider |
-| 732 | `client/src/components/tiptap-editor.tsx` | `js/98-tiptap-editor.js` | tela | parseExtraStyles, TipTapEditor | utils, button, toggle, dropdown-menu |
-| 733 | `client/src/components/ui/accordion.tsx` | `js/98-accordion.js` | tela | — | utils |
-| 734 | `client/src/components/ui/alert-dialog.tsx` | `js/98-alert-dialog.js` | tela | AlertDialogHeader, AlertDialogFooter | utils, button |
-| 735 | `client/src/components/ui/alert.tsx` | `js/98-alert.js` | tela | — | utils |
-| 736 | `client/src/components/ui/aspect-ratio.tsx` | `js/98-aspect-ratio.js` | tela | — | — |
-| 737 | `client/src/components/ui/avatar.tsx` | `js/98-avatar.js` | tela | — | utils |
-| 738 | `client/src/components/ui/badge.tsx` | `js/98-badge.js` | tela | Badge | utils |
-| 739 | `client/src/components/ui/breadcrumb.tsx` | `js/98-breadcrumb.js` | tela | BreadcrumbSeparator, BreadcrumbEllipsis | utils |
-| 740 | `client/src/components/ui/button-group.tsx` | `js/98-button-group.js` | tela | ButtonGroup, ButtonGroupText, ButtonGroupSeparator | utils, separator |
-| 741 | `client/src/components/ui/button.tsx` | `js/98-button.js` | tela | — | utils |
-| 742 | `client/src/components/ui/calendar.tsx` | `js/98-calendar.js` | tela | Calendar, CalendarDayButton | utils, button |
-| 743 | `client/src/components/ui/card.tsx` | `js/98-card.js` | tela | — | utils |
-| 744 | `client/src/components/ui/carousel.tsx` | `js/98-carousel.js` | tela | useCarousel | utils, button |
-| 745 | `client/src/components/ui/chart.tsx` | `js/98-chart.js` | tela | useChart, ChartStyle, getPayloadConfigFromPayload | utils |
-| 746 | `client/src/components/ui/checkbox.tsx` | `js/98-checkbox.js` | tela | — | utils |
-| 747 | `client/src/components/ui/collapsible.tsx` | `js/98-collapsible.js` | tela | — | — |
-| 748 | `client/src/components/ui/command.tsx` | `js/98-command.js` | tela | CommandDialog, CommandShortcut | utils, dialog |
-| 749 | `client/src/components/ui/context-menu.tsx` | `js/98-context-menu.js` | tela | ContextMenuShortcut | utils |
-| 750 | `client/src/components/ui/dialog.tsx` | `js/98-dialog.js` | tela | DialogHeader, DialogFooter | utils |
-| 751 | `client/src/components/ui/drawer.tsx` | `js/98-drawer.js` | tela | Drawer, DrawerHeader, DrawerFooter | utils |
-| 752 | `client/src/components/ui/dropdown-menu.tsx` | `js/98-dropdown-menu.js` | tela | DropdownMenuShortcut | utils |
-| 753 | `client/src/components/ui/empty.tsx` | `js/98-empty.js` | tela | Empty, EmptyHeader, EmptyMedia, EmptyTitle | utils |
-| 754 | `client/src/components/ui/field.tsx` | `js/98-field.js` | tela | FieldSet, FieldLegend, FieldGroup, Field | utils, label, separator |
-| 755 | `client/src/components/ui/form.tsx` | `js/98-form.js` | tela | useFormField | utils, label |
-| 756 | `client/src/components/ui/hover-card.tsx` | `js/98-hover-card.js` | tela | — | utils |
-| 757 | `client/src/components/ui/input-group.tsx` | `js/98-input-group.js` | tela | InputGroup, InputGroupAddon, InputGroupButton, InputGroupText | utils, button, input, textarea |
-| 758 | `client/src/components/ui/input-otp.tsx` | `js/98-input-otp.js` | tela | — | utils |
-| 759 | `client/src/components/ui/input.tsx` | `js/98-input.js` | tela | — | utils |
-| 760 | `client/src/components/ui/item.tsx` | `js/98-item.js` | tela | ItemGroup, ItemSeparator, Item, ItemMedia | utils, separator |
-| 761 | `client/src/components/ui/kbd.tsx` | `js/98-kbd.js` | tela | Kbd, KbdGroup | utils |
-| 762 | `client/src/components/ui/label.tsx` | `js/98-label.js` | tela | — | utils |
-| 763 | `client/src/components/ui/menubar.tsx` | `js/98-menubar.js` | tela | MenubarMenu, MenubarGroup, MenubarPortal, MenubarRadioGroup | utils |
-| 764 | `client/src/components/ui/navigation-menu.tsx` | `js/98-navigation-menu.js` | tela | — | utils |
-| 765 | `client/src/components/ui/pagination.tsx` | `js/98-pagination.js` | tela | Pagination, PaginationLink, PaginationPrevious, PaginationNext | utils, button |
-| 766 | `client/src/components/ui/popover.tsx` | `js/98-popover.js` | tela | — | utils |
-| 767 | `client/src/components/ui/progress.tsx` | `js/98-progress.js` | tela | — | utils |
-| 768 | `client/src/components/ui/radio-group.tsx` | `js/98-radio-group.js` | tela | — | utils |
-| 769 | `client/src/components/ui/resizable.tsx` | `js/98-resizable.js` | tela | ResizablePanelGroup, ResizableHandle | utils |
-| 770 | `client/src/components/ui/scroll-area.tsx` | `js/98-scroll-area.js` | tela | — | utils |
-| 771 | `client/src/components/ui/select.tsx` | `js/98-select.js` | tela | — | utils |
-| 772 | `client/src/components/ui/separator.tsx` | `js/98-separator.js` | tela | — | utils |
-| 773 | `client/src/components/ui/sheet.tsx` | `js/98-sheet.js` | tela | SheetHeader, SheetFooter | utils |
-| 774 | `client/src/components/ui/sidebar.tsx` | `js/98-sidebar.js` | tela | useSidebar, SidebarProvider, handleKeyDown, Sidebar | use-mobile, utils, button, input |
-| 775 | `client/src/components/ui/skeleton.tsx` | `js/98-skeleton.js` | tela | Skeleton | utils |
-| 776 | `client/src/components/ui/slider.tsx` | `js/98-slider.js` | tela | — | utils |
-| 777 | `client/src/components/ui/sonner.tsx` | `js/98-sonner.js` | tela | Toaster | — |
-| 778 | `client/src/components/ui/spinner.tsx` | `js/98-spinner.js` | tela | Spinner | utils |
-| 779 | `client/src/components/ui/switch.tsx` | `js/98-switch.js` | tela | — | utils |
-| 780 | `client/src/components/ui/table.tsx` | `js/98-table.js` | tela | — | utils |
-| 781 | `client/src/components/ui/tabs.tsx` | `js/98-tabs.js` | tela | — | utils |
-| 782 | `client/src/components/ui/textarea.tsx` | `js/98-textarea.js` | tela | — | utils |
-| 783 | `client/src/components/ui/toast.tsx` | `js/98-toast.js` | tela | — | utils |
-| 784 | `client/src/components/ui/toaster.tsx` | `js/98-toaster.js` | tela | Toaster | use-toast, toast |
-| 785 | `client/src/components/ui/toggle-group.tsx` | `js/98-toggle-group.js` | tela | — | utils, toggle |
-| 786 | `client/src/components/ui/toggle.tsx` | `js/98-toggle.js` | tela | — | utils |
-| 787 | `client/src/components/ui/tooltip.tsx` | `js/98-tooltip.js` | tela | — | utils |
-| 788 | `client/src/pages/admin.tsx` | `js/98-admin.js` | tela | AdminPage, loadAll, loadEnv, handleSetEnv | button, input, label, badge |
-| 789 | `client/src/pages/assinatura.tsx` | `js/98-assinatura.js` | tela | AssinaturaPage, handleGerarHash, handleAutorizarBirdId, handleAssinarBirdId | button, input, label, card |
-| 790 | `client/src/pages/auditoria-financeira.tsx` | `js/98-auditoria-financeira.js` | tela | AuditoriaFinanceira | button |
-| 791 | `client/src/pages/codigo.tsx` | `js/98-codigo.js` | tela | detectProvider, CodeBlock, doCopy, RenderText | button, textarea, input, label |
-| 792 | `client/src/pages/colaborativo.tsx` | `js/98-colaborativo.js` | tela | SK Jurídico v1.6.0 — Modo Colaborativo Múltiplos advogados editam o mesmo documento em tem | button, input, badge, card |
-| 793 | `client/src/pages/comparador-juridico.tsx` | `js/98-comparador-juridico.js` | tela | ComparadorJuridico | button |
-| 794 | `client/src/pages/comunicacoes-cnj.tsx` | `js/98-comunicacoes-cnj.js` | tela | parseItem, ComunicacoesCnj, buscar, toggleExpand | button, input, card, badge |
-| 795 | `client/src/pages/configuracoes.tsx` | `js/98-configuracoes.js` | tela | Configuracoes, toggleShow, setField, handleSave | button, input, label, badge |
-| 796 | `client/src/pages/consulta-corporativo.tsx` | `js/98-consulta-corporativo.js` | tela | ConsultaCorporativo, formatCpf, searchAdvogado, searchMagistrados | button, input, card, select |
-| 797 | `client/src/pages/consulta-pdpj.tsx` | `js/98-consulta-pdpj.js` | tela | ConsultaPdpj, formatCpf, baseBody, testConnection | button, input, card, badge |
-| 798 | `client/src/pages/consulta-processual.tsx` | `js/98-consulta-processual.js` | tela | formatDate, formatDateShort, formatProcessoNumber, ConsultaProcessual | button, input, card, select |
-| 799 | `client/src/pages/ementas.tsx` | `js/98-ementas.js` | tela | Ementas, openNew, openEdit, handleSubmit | button, input, textarea, label |
-| 800 | `client/src/pages/escritorio.tsx` | `js/98-escritorio.js` | tela | EscritorioPage, authHeaders, checkAuth, loadPerfil | button, input, label, card |
-| 801 | `client/src/pages/ferramentas.tsx` | `js/98-ferramentas.js` | tela | base, Topo, FerramentasLista, FerramentaAberta | button |
-| 802 | `client/src/pages/filtrador.tsx` | `js/98-filtrador.js` | tela | saveLS, loadLS, cleanMarkdownNoise, splitParagraphs | button, textarea, input, label |
-| 803 | `client/src/pages/historico.tsx` | `js/98-historico.js` | tela | Historico, formatDate | button, input, badge, card |
-| 804 | `client/src/pages/jurisprudencia.tsx` | `js/98-jurisprudencia.js` | tela | Jurisprudencia, updateFormat, handler, resetPromptTplForm | tiptap-editor, button, input, textarea |
-| 805 | `client/src/pages/legal-assistant.tsx` | `js/98-legal-assistant.js` | tela | LegalAssistant, updateFormat, handler, iniciarDitado | chave-ajuda, chaves, tiptap-editor, button |
-| 806 | `client/src/pages/login.tsx` | `js/98-login.js` | tela | LoginPage, handleSubmit | card, button, input, use-toast |
-| 807 | `client/src/pages/not-found.tsx` | `js/98-not-found.js` | tela | NotFound | card, button |
-| 808 | `client/src/pages/painel-processos.tsx` | `js/98-painel-processos.js` | tela | formatProcessoNumber, formatDate, formatDateTime, detectTribunal | button, input, card, badge |
-| 809 | `client/src/pages/pje.tsx` | `js/98-pje.js` | tela | PjePage, handleBuscarNumero, handleBuscarPartes, handleCarregarMovimentos | button, input, label, card |
-| 810 | `client/src/pages/playground.tsx` | `js/98-playground.js` | tela | lerLocais, gravarLocais, ehLocal, App | button, tabs, input, use-toast |
-| 811 | `client/src/pages/prazos.tsx` | `js/98-prazos.js` | tela | diasRestantes, formatDate, PrazosPage, load | button, input, label, card |
-| 812 | `client/src/pages/previdenciario.tsx` | `js/98-previdenciario.js` | tela | naturezaLabel, naturezaBadge, parseValorBR, fmtBR | use-toast, button, badge, theme-toggle |
-| 813 | `client/src/pages/robo-djen.tsx` | `js/98-robo-djen.js` | tela | RoboDjenPage, gerarToken, copiarToken, buscarOAB | button, input, card, badge |
-| 814 | `client/src/pages/status.tsx` | `js/98-status.js` | tela | StatusBadge, ConfigBadge, StatusPage, load | button, card, badge |
-| 815 | `client/src/pages/templates-juridicos.tsx` | `js/98-templates-juridicos.js` | tela | TemplatesJuridicosPage, selecionarTemplate, copiarTemplate, usarNoEditor | button, input, badge, card |
-| 816 | `client/src/pages/token-generator.tsx` | `js/98-token-generator.js` | tela | TokenGenerator, formatCpf, generateToken, copyToClipboard | button, input, card, badge |
-| 817 | `client/src/pages/tramitacao.tsx` | `js/98-tramitacao.js` | tela | fmt, fmtPhone, TramitacaoPage, handleTestConnection | button, input, card, badge |
-| 818 | `client/src/index.css` | css/app.css | estilo | — | — |
+| 605 | `client/404.html` | `js/98-404.js` | tela | SK Jurídico — Assistente IA | sk-porteiro.js, plano-b.js, medidor.js, cacador-erros.js |
+| 606 | `client/index.html` | `js/98-client.js` | tela | SK Jurídico — Assistente IA | sk-porteiro.js, plano-b.js, medidor.js, cacador-erros.js |
+| 607 | `client/public/ferramentas/ai-studio/index.html` | `js/98-ai-studio.js` | tela | AI Studio PC — Título | jszip.min.js, segredos.js, pc-extras.js, pc-acoes.js |
+| 608 | `client/public/ferramentas/cacabug/ferramentas/ai-studio/index.html` | `js/98-ai-studio.js` | tela | AI Studio PC — Título | jszip.min.js, segredos.js, pc-extras.js, pc-acoes.js |
+| 609 | `client/public/ferramentas/cacabug/ferramentas/meu-chat/css/app.css` | css/app.css | estilo | 23/11: SEM "ESTICAR IGUAL CHICLETE" — o Android estica a tela quando passa da ponta (e às  | — |
+| 610 | `client/public/ferramentas/cacabug/ferramentas/meu-chat/index.html` | `js/98-meu-chat.js` | tela | Meu Chat | manifest.json, icon-192.png, app.css, 00-base.js |
+| 611 | `client/public/ferramentas/cacabug/css/app.css` | css/app.css | estilo | Caça-Bug — aparência. Cores do Mini SK (escuro), letras legíveis no celular | — |
+| 612 | `client/public/ferramentas/cacabug/index.html` | `js/98-cacabug.js` | tela | Caça-Bug | manifest.json, icon-192.png, app.css, 00-core.js |
+| 613 | `client/public/ferramentas/calculadora-sentenca.html` | `js/98-calculadora-sentenca.js` | tela | Calculadora da Sentença — Memória de cálculo | — |
+| 614 | `client/public/ferramentas/colador.html` | `js/98-colador.js` | tela | Colador de Links — 🔗 Colador de Links | manifest.json |
+| 615 | `client/public/ferramentas/colecionador-receitas.html` | `js/98-colecionador-receitas.js` | tela | Colecionador de Receitas — 📜 Colecionador de Receitas | — |
+| 616 | `client/public/ferramentas/colecionador.html` | `js/98-colecionador.js` | tela | Colecionador de Comandos | — |
+| 617 | `client/public/ferramentas/comparador.html` | `js/98-comparador.js` | tela | Comparador de Versões — ⚖️ Comparador de Versões | — |
+| 618 | `client/public/ferramentas/juntador.html` | `js/98-juntador.js` | tela | Juntador de Arquivos — 🧩 Juntador de Arquivos | — |
+| 619 | `client/public/ferramentas/laboratorio-sk/ferramentas/backup-pc.html` | `js/98-backup-pc.js` | tela | Backup para o HD | — |
+| 620 | `client/public/ferramentas/laboratorio-sk/ferramentas/banco-neon.html` | `js/98-banco-neon.js` | tela | Banco de Dados (Neon) — 🗄 Banco de Dados (Neon) v27/11 | — |
+| 621 | `client/public/ferramentas/laboratorio-sk/ferramentas/chat-leve.html` | `js/98-chat-leve.js` | tela | Chat Leve — 💬 Chat Leve | — |
+| 622 | `client/public/ferramentas/laboratorio-sk/ferramentas/colador-links.html` | `js/98-colador-links.js` | tela | Colador de Links — 🔗 Colador de Links | manifest.json |
+| 623 | `client/public/ferramentas/laboratorio-sk/ferramentas/colecionador.html` | `js/98-colecionador.js` | tela | Colecionador de Comandos | — |
+| 624 | `client/public/ferramentas/laboratorio-sk/ferramentas/comparador.html` | `js/98-comparador.js` | tela | Comparador de Versões — ⚖️ Comparador de Versões | — |
+| 625 | `client/public/ferramentas/laboratorio-sk/ferramentas/desmontador-backup.html` | `js/98-desmontador-backup.js` | tela | Restaurador Universal — ♻️ Restaurador Universal v21/11-A | — |
+| 626 | `client/public/ferramentas/laboratorio-sk/ferramentas/desmontador-codigo.html` | `js/98-desmontador-codigo.js` | tela | Laboratório: mudar e desmontar — 🧪 Laboratório: mudar e desmontar | ,  |
+| 627 | `client/public/ferramentas/laboratorio-sk/ferramentas/estudio-historias/css/estilo.css` | css/app.css | estilo | — | — |
+| 628 | `client/public/ferramentas/laboratorio-sk/ferramentas/estudio-historias/index.html` | `js/98-estudio-historias.js` | tela | Estúdio de Histórias | manifest.json, icone.svg, estilo.css, 00-base.js |
+| 629 | `client/public/ferramentas/laboratorio-sk/ferramentas/faxina-projetos.html` | `js/98-faxina-projetos.js` | tela | Faxina de Projetos — 🧹 Faxina de Projetos | — |
+| 630 | `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/ferramentas/arrumador.html` | `js/98-arrumador.js` | tela | Arrumador de Backups — 🗃 Arrumador de Backups | — |
+| 631 | `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/ferramentas/colador.html` | `js/98-colador.js` | tela | Colador de Links — 🔗 Colador de Links | manifest.json |
+| 632 | `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/ferramentas/dissecador.html` | `js/98-dissecador.js` | tela | 🔬 Dissecador de Código — 🔬 Dissecador de Código | jszip.min.js |
+| 633 | `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/ferramentas/dividir-juntar.html` | `js/98-dividir-juntar.js` | tela | ✂️ Dividir e Juntar — ✂️ Dividir e 🧩 Juntar | jszip.min.js |
+| 634 | `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/ferramentas/faxina.html` | `js/98-faxina.js` | tela | 🧹 Faxina de Repetidos — 🧹 Faxina de Repetidos | — |
+| 635 | `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/ferramentas/iara-suite.html` | `js/98-iara-suite.js` | tela | Iara Suite — Code Editor · APK Builder · Site Extractor — Olá, Mundo! | jszip.min.js |
+| 636 | `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/ferramentas/juntador.html` | `js/98-juntador.js` | tela | Juntador de Arquivos — 🧩 Juntador de Arquivos | — |
+| 637 | `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/ferramentas/laboratorio2/index.html` | `js/98-laboratorio2.js` | tela | 🔬 Laboratório 2 — 🔬 Laboratório 2 | jszip.min.js, pako.min.js, acorn.min.js, 00-casca.js |
+| 638 | `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/ferramentas/mapeador.html` | `js/98-mapeador.js` | tela | 🗺 Mapeador de Projeto | jszip.min.js |
+| 639 | `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/ferramentas/meu-projeto.html` | `js/98-meu-projeto.js` | tela | 🚀 Meu Projeto — 🚀 Meu Projeto | jszip.min.js, estilo.css, app.js |
+| 640 | `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/ferramentas/montador.html` | `js/98-montador.js` | tela | Montador Universal — 🧩 Montador Universal | — |
+| 641 | `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/ferramentas/numerador.html` | `js/98-numerador.js` | tela | Numerador de Códigos — 🔢 Numerador de Códigos | — |
+| 642 | `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/ferramentas/picotador.html` | `js/98-picotador.js` | tela | Picotador de Memória e Backup — ✂️ Picotador de Memória e Backup | — |
+| 643 | `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/ferramentas/preparador.html` | `js/98-preparador.js` | tela | Preparador Universal — 🧰 Preparador Universal | package.json |
+| 644 | `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/ferramentas/projeto-lab.html` | `js/98-projeto-lab.js` | tela | Projeto Lab | — |
+| 645 | `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/ferramentas/replicador.html` | `js/98-replicador.js` | tela | Replicador de Projeto | jszip.min.js |
+| 646 | `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/css/app.css` | css/app.css | estilo | — | — |
+| 647 | `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/css/extra.css` | css/app.css | estilo | Laboratório 31/10 — abas novas: 🤖 IA, 📒 Memória, 💻 Terminal, 🧰 Ferramentas | — |
+| 648 | `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/css/antigo.css` | css/app.css | estilo | Visual das ferramentas que vieram do Laboratório antigo (Desmontar, Mapa, Prévia), ligado  | — |
+| 649 | `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/index.html` | `js/98-laboratorio-projetos.js` | tela | Laboratório — 🔬 Laboratório | app.css, extra.css, antigo.css, jszip.min.js |
+| 650 | `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio.html` | `js/98-laboratorio.js` | tela | Laboratório HTML — Advocacia Previdenciária | — |
+| 651 | `client/public/ferramentas/laboratorio-sk/ferramentas/meu-caminho.html` | `js/98-meu-caminho.js` | tela | Meu Caminho | — |
+| 652 | `client/public/ferramentas/laboratorio-sk/ferramentas/monta-projeto.html` | `js/98-monta-projeto.js` | tela | Monta Projeto — 🧩 Monta Projeto | — |
+| 653 | `client/public/ferramentas/laboratorio-sk/ferramentas/montador-universal.html` | `js/98-montador-universal.js` | tela | Montador Universal — 🧩 Montador Universal | — |
+| 654 | `client/public/ferramentas/laboratorio-sk/ferramentas/navegador-sk/css/estilo.css` | css/app.css | estilo | — | — |
+| 655 | `client/public/ferramentas/laboratorio-sk/ferramentas/navegador-sk/index.html` | `js/98-navegador-sk.js` | tela | Navegador SK | manifest.json, icone.svg, estilo.css, 00-base.js |
+| 656 | `client/public/ferramentas/laboratorio-sk/ferramentas/organizador-codigos.html` | `js/98-organizador-codigos.js` | tela | Organizador de Códigos — 🗂 Organizador de Códigos | — |
+| 657 | `client/public/ferramentas/laboratorio-sk/ferramentas/raio-x-zip.html` | `js/98-raio-x-zip.js` | tela | Raio-X de ZIP — 🩻 Raio-X de ZIP | — |
+| 658 | `client/public/ferramentas/laboratorio-sk/ferramentas/testador-apis.html` | `js/98-testador-apis.js` | tela | Testador de APIs — 🧪 Testador de APIs | x |
+| 659 | `client/public/ferramentas/laboratorio-sk/ferramentas/testar-ia.html` | `js/98-testar-ia.js` | tela | Testar IA — 🧪 Testar IA | — |
+| 660 | `client/public/ferramentas/laboratorio-sk/index.html` | `js/98-laboratorio-sk.js` | tela | Laboratório SK — 🔬 Laboratório SK | manifest.json |
+| 661 | `client/public/ferramentas/laboratorio.html` | `js/98-laboratorio.js` | tela | Laboratório HTML — Advocacia Previdenciária | — |
+| 662 | `client/public/ferramentas/meu-chat/css/app.css` | css/app.css | estilo | 23/11: SEM "ESTICAR IGUAL CHICLETE" — o Android estica a tela quando passa da ponta (e às  | — |
+| 663 | `client/public/ferramentas/meu-chat/index.html` | `js/98-meu-chat.js` | tela | Meu Chat | manifest.json, icon-192.png, app.css, 00-base.js |
+| 664 | `client/public/ferramentas/mini-juridico/ferramentas/banco-neon.html` | `js/98-banco-neon.js` | tela | Banco de Dados (Neon) — 🗄 Banco de Dados (Neon) v27/11 | — |
+| 665 | `client/public/ferramentas/mini-juridico/ferramentas/calculadora-sentenca.html` | `js/98-calculadora-sentenca.js` | tela | Calculadora de Sentença — Modelo Geral (v25/11-A) — Auditoria Financeira — Calculadora de  | — |
+| 666 | `client/public/ferramentas/mini-juridico/ferramentas/colador.html` | `js/98-colador.js` | tela | Colador de Links — 🔗 Colador de Links | manifest.json |
+| 667 | `client/public/ferramentas/mini-juridico/ferramentas/comunicacoes.html` | `js/98-comunicacoes.js` | tela | Comunicações Processuais — ⚖️ Comunicações Processuais | — |
+| 668 | `client/public/ferramentas/mini-juridico/ferramentas/conversor-indices.html` | `js/98-conversor-indices.js` | tela | Conversor de Índices — Conversor de índices | — |
+| 669 | `client/public/ferramentas/mini-juridico/ferramentas/datajud.html` | `js/98-datajud.js` | tela | Processos e Jurisprudência (CNJ) — Processos e jurisprudência | — |
+| 670 | `client/public/ferramentas/mini-juridico/ferramentas/estudio-historias/css/estilo.css` | css/app.css | estilo | — | — |
+| 671 | `client/public/ferramentas/mini-juridico/ferramentas/estudio-historias/index.html` | `js/98-estudio-historias.js` | tela | Estúdio de Histórias | manifest.json, icone.svg, estilo.css, 00-base.js |
+| 672 | `client/public/ferramentas/mini-juridico/ferramentas/extrator-juridico.html` | `js/98-extrator-juridico.js` | tela | Extrator Jurídico — Maikon Caldeira OAB/MG 183712 | — |
+| 673 | `client/public/ferramentas/mini-juridico/ferramentas/extrator-regras.html` | `js/98-extrator-regras.js` | tela | Extrator de Regras — 🧩 Extrator de Regras | jszip.min.js |
+| 674 | `client/public/ferramentas/mini-juridico/ferramentas/extrator.html` | `js/98-extrator.js` | tela | Extrator de Sites — 🛠️ Extrator de Sites | — |
+| 675 | `client/public/ferramentas/mini-juridico/ferramentas/gerenciador-chaves.html` | `js/98-gerenciador-chaves.js` | tela | Gerenciador de Chaves — 🔑 Gerenciador de Chaves 27/11 | — |
+| 676 | `client/public/ferramentas/mini-juridico/ferramentas/leitor-md.html` | `js/98-leitor-md.js` | tela | Leitor MD | jszip.min.js |
+| 677 | `client/public/ferramentas/mini-juridico/ferramentas/limpador.html` | `js/98-limpador.js` | tela | Limpador de Processos — Limpador de Processos | — |
+| 678 | `client/public/ferramentas/mini-juridico/ferramentas/montador-padroes.html` | `js/98-montador-padroes.js` | tela | Montador de Padrões — 🧩 Montador de Padrões | — |
+| 679 | `client/public/ferramentas/mini-juridico/ferramentas/montador.html` | `js/98-montador.js` | tela | Montador Universal — 🧩 Montador Universal | — |
+| 680 | `client/public/ferramentas/mini-juridico/ferramentas/navegador-sk/css/estilo.css` | css/app.css | estilo | — | — |
+| 681 | `client/public/ferramentas/mini-juridico/ferramentas/navegador-sk/index.html` | `js/98-navegador-sk.js` | tela | Navegador SK | manifest.json, icone.svg, estilo.css, 00-base.js |
+| 682 | `client/public/ferramentas/mini-juridico/ferramentas/perito.html` | `js/98-perito.js` | tela | Perito de Metadados — Perito de Metadados | — |
+| 683 | `client/public/ferramentas/mini-juridico/ferramentas/testar-ia.html` | `js/98-testar-ia.js` | tela | Testar chave de IA — 🔌 Testar chave de IA | — |
+| 684 | `client/public/ferramentas/mini-juridico/ferramentas/token-pdpj.html` | `js/98-token-pdpj.js` | tela | Consulta PDPJ — chave PEM e token — 🔐 Consulta PDPJ — chave PEM | — |
+| 685 | `client/public/ferramentas/mini-juridico/ferramentas/transcrever.html` | `js/98-transcrever.js` | tela | Transcrever Áudio — 🎙 Transcrever Áudio | — |
+| 686 | `client/public/ferramentas/mini-juridico/ferramentas/um-por-um.html` | `js/98-um-por-um.js` | tela | SK Um por Um | , main.jsx |
+| 687 | `client/public/ferramentas/mini-juridico/css/app.css` | css/app.css | estilo | 23/11: SEM "ESTICAR IGUAL CHICLETE" — o Android estica a tela quando passa da ponta (e às  | — |
+| 688 | `client/public/ferramentas/mini-juridico/index.html` | `js/98-mini-juridico.js` | tela | SK Jurídico HTML | manifest.json, icon-192.png, app.css, jszip.min.js |
+| 689 | `client/public/ferramentas/mini-sk/ferramentas/banco-neon.html` | `js/98-banco-neon.js` | tela | Banco de Dados (Neon) — 🗄 Banco de Dados (Neon) v27/11 | — |
+| 690 | `client/public/ferramentas/mini-sk/ferramentas/cloud/analisador-v2.html` | `js/98-analisador-v2.js` | tela | Analisador Local de Projetos — V2 — Analisador Local de Projetos — V2 | — |
+| 691 | `client/public/ferramentas/mini-sk/ferramentas/cloud/analisador.html` | `js/98-analisador.js` | tela | Analisador de Projetos — 🔍 Analisador | — |
+| 692 | `client/public/ferramentas/mini-sk/ferramentas/cloud/caca-sql.html` | `js/98-caca-sql.js` | tela | 🔍 Caça Esquema SQL — 🔍 Caça Esquema SQL | — |
+| 693 | `client/public/ferramentas/mini-sk/ferramentas/cloud/cofre-config.html` | `js/98-cofre-config.js` | tela | ⚖️ Cofre de Configurações — 🔐 Cofre de Configurações | — |
+| 694 | `client/public/ferramentas/mini-sk/ferramentas/cloud/colecionador-codigo.html` | `js/98-colecionador-codigo.js` | tela | Colecionador de Código — 📦 Colecionador de Código | — |
+| 695 | `client/public/ferramentas/mini-sk/ferramentas/cloud/comandos-termux.html` | `js/98-comandos-termux.js` | tela | 📦 Banco de Comandos Termux — 📦 Banco de Comandos Termux | — |
+| 696 | `client/public/ferramentas/mini-sk/ferramentas/cloud/conversor-imagem.html` | `js/98-conversor-imagem.js` | tela | Conversor de Imagem Econômico — 🖼️ Conversor de Imagem Econômico | — |
+| 697 | `client/public/ferramentas/mini-sk/ferramentas/cloud/desmontador-backup.html` | `js/98-desmontador-backup.js` | tela | Restaurador Universal — ♻️ Restaurador Universal v21/11-A | — |
+| 698 | `client/public/ferramentas/mini-sk/ferramentas/cloud/destravar-html.html` | `js/98-destravar-html.js` | tela | 🔓 Destravar HTML — 🔓 Destravar HTML | — |
+| 699 | `client/public/ferramentas/mini-sk/ferramentas/cloud/detector-api.html` | `js/98-detector-api.js` | tela | Detector e Corretor de API — 🔍 Detector de Problemas de API | — |
+| 700 | `client/public/ferramentas/mini-sk/ferramentas/cloud/divisor-html.html` | `js/98-divisor-html.js` | tela | Divisor de HTML — ✂️ Divisor de HTML Gigante | — |
+| 701 | `client/public/ferramentas/mini-sk/ferramentas/cloud/juntador-plus.html` | `js/98-juntador-plus.js` | tela | Juntador de Projetos — Plus — 🔧 Juntador de Projetos — Plus | — |
+| 702 | `client/public/ferramentas/mini-sk/ferramentas/cloud/juntador.html` | `js/98-juntador.js` | tela | Juntador de Projetos HTML — 🔧 Juntador de Projetos HTML | — |
+| 703 | `client/public/ferramentas/mini-sk/ferramentas/cloud/leitor-universal.html` | `js/98-leitor-universal.js` | tela | 📂 Leitor Universal de Arquivos — Leitor Universal de Arquivos | — |
+| 704 | `client/public/ferramentas/mini-sk/ferramentas/cloud/monica-guia.html` | `js/98-monica-guia.js` | tela | API Monica — Guia Visual — 🤖 API Monica — Guia Visual | — |
+| 705 | `client/public/ferramentas/mini-sk/ferramentas/cloud/monica-passo.html` | `js/98-monica-passo.js` | tela | Guia Monica API - Passo a Passo — 🔑 Guia Monica API | — |
+| 706 | `client/public/ferramentas/mini-sk/ferramentas/cloud/monta-projeto.html` | `js/98-monta-projeto.js` | tela | Monta Projeto — 🧩 Monta Projeto | — |
+| 707 | `client/public/ferramentas/mini-sk/ferramentas/cloud/montador-modulos.html` | `js/98-montador-modulos.js` | tela | 🧩 Montador de Módulos — PWA Jurídico — 🧩 Montador de Módulos PWA JURÍDICO — MAIKON CALDE | — |
+| 708 | `client/public/ferramentas/mini-sk/ferramentas/cloud/oficina-processo.html` | `js/98-oficina-processo.js` | tela | Oficina SK — 📂 ' + e(titulo(r, nome)) + ' | — |
+| 709 | `client/public/ferramentas/mini-sk/ferramentas/cloud/procurar-substituir.html` | `js/98-procurar-substituir.js` | tela | Procurar e Substituir — 🔍 Procurar e Substituir | — |
+| 710 | `client/public/ferramentas/mini-sk/ferramentas/cloud/raio-x-pasta.html` | `js/98-raio-x-pasta.js` | tela | Raio-X da Pasta — 🗂 Raio-X da Pasta | — |
+| 711 | `client/public/ferramentas/mini-sk/ferramentas/cloud/receitas-prontas.html` | `js/98-receitas-prontas.js` | tela | Receitas Prontas — 📜 Receitas Prontas | — |
+| 712 | `client/public/ferramentas/mini-sk/ferramentas/cloud/sem-chiclete.html` | `js/98-sem-chiclete.js` | tela | Sem Chiclete — tira o esticar sem travar — 🫧 Sem Chiclete | — |
+| 713 | `client/public/ferramentas/mini-sk/ferramentas/cloud/tsx-para-html.html` | `js/98-tsx-para-html.js` | tela | TSX para HTML — ⚛️ TSX → HTML (teste) | — |
+| 714 | `client/public/ferramentas/mini-sk/ferramentas/dissecador.html` | `js/98-dissecador.js` | tela | 🔬 Dissecador de Código — 🔬 Dissecador de Código | jszip.min.js |
+| 715 | `client/public/ferramentas/mini-sk/ferramentas/dividir-juntar.html` | `js/98-dividir-juntar.js` | tela | ✂️ Dividir e Juntar — ✂️ Dividir e 🧩 Juntar | jszip.min.js |
+| 716 | `client/public/ferramentas/mini-sk/ferramentas/laboratorio-visual.html` | `js/98-laboratorio-visual.js` | tela | 🎯 Tocar e mudar | — |
+| 717 | `client/public/ferramentas/mini-sk/ferramentas/mapeador.html` | `js/98-mapeador.js` | tela | 🗺 Mapeador de Projeto | jszip.min.js |
+| 718 | `client/public/ferramentas/mini-sk/ferramentas/meu-projeto.html` | `js/98-meu-projeto.js` | tela | 🚀 Meu Projeto — 🚀 Meu Projeto | jszip.min.js, estilo.css, app.js |
+| 719 | `client/public/ferramentas/mini-sk/ferramentas/passo-a-passo-neon.html` | `js/98-passo-a-passo-neon.js` | tela | Passo a passo do Neon — 📖 Ligar um projeto ao Neon (passo a passo) | — |
+| 720 | `client/public/ferramentas/mini-sk/css/app.css` | css/app.css | estilo | 23/11: SEM "ESTICAR IGUAL CHICLETE" — o Android estica a tela quando passa da ponta (e às  | — |
+| 721 | `client/public/ferramentas/mini-sk/index.html` | `js/98-mini-sk.js` | tela | Mini SK | manifest.json, icon-192.png, app.css, 00c-ferr-dentro.js |
+| 722 | `client/public/ferramentas/montador-universal.html` | `js/98-montador-universal.js` | tela | Montador Universal — 🧩 Montador Universal | — |
+| 723 | `client/public/ferramentas/organizador.html` | `js/98-organizador.js` | tela | Organizador de Documentos — 📑 Organizador de Documentos | — |
+| 724 | `client/public/ferramentas/um-por-um/css/app.css` | css/app.css | estilo | SK Um por Um 20/12-E — estilos (antes estavam dentro do HTML) | — |
+| 725 | `client/public/ferramentas/um-por-um/index.html` | `js/98-um-por-um.js` | tela | SK Um por Um | app.css, jszip.min.js, 00-base.js, 10-projeto.js |
+| 726 | `client/public/ferramentas/verificador-citacoes.html` | `js/98-verificador-citacoes.js` | tela | Verificador de Citações | — |
+| 727 | `client/public/ollama.html` | `js/98-ollama.js` | tela | 🦙 Ollama — SK Jurídico — 🦙 Ollama — IA grátis no seu aparelho | plano-b.js |
+| 728 | `client/src/components/chave-ajuda.tsx` | `js/98-chave-ajuda.js` | tela | ChaveAjuda, escolher, ver | chaves |
+| 729 | `client/src/components/ollama-card.tsx` | `js/98-ollama-card.js` | tela | 🦙 Ollama — IA grátis no próprio computador (ou no Termux do celular), sem chave e sem int | button, card, use-toast |
+| 730 | `client/src/components/pwa-install.tsx` | `js/98-pwa-install.js` | tela | PwaInstallBanner, handler, handleInstall, handleDismiss | button |
+| 731 | `client/src/components/theme-provider.tsx` | `js/98-theme-provider.js` | tela | ThemeProvider, toggleTheme, useTheme | — |
+| 732 | `client/src/components/theme-toggle.tsx` | `js/98-theme-toggle.js` | tela | ThemeToggle | button, theme-provider |
+| 733 | `client/src/components/tiptap-editor.tsx` | `js/98-tiptap-editor.js` | tela | parseExtraStyles, TipTapEditor | utils, button, toggle, dropdown-menu |
+| 734 | `client/src/components/ui/accordion.tsx` | `js/98-accordion.js` | tela | — | utils |
+| 735 | `client/src/components/ui/alert-dialog.tsx` | `js/98-alert-dialog.js` | tela | AlertDialogHeader, AlertDialogFooter | utils, button |
+| 736 | `client/src/components/ui/alert.tsx` | `js/98-alert.js` | tela | — | utils |
+| 737 | `client/src/components/ui/aspect-ratio.tsx` | `js/98-aspect-ratio.js` | tela | — | — |
+| 738 | `client/src/components/ui/avatar.tsx` | `js/98-avatar.js` | tela | — | utils |
+| 739 | `client/src/components/ui/badge.tsx` | `js/98-badge.js` | tela | Badge | utils |
+| 740 | `client/src/components/ui/breadcrumb.tsx` | `js/98-breadcrumb.js` | tela | BreadcrumbSeparator, BreadcrumbEllipsis | utils |
+| 741 | `client/src/components/ui/button-group.tsx` | `js/98-button-group.js` | tela | ButtonGroup, ButtonGroupText, ButtonGroupSeparator | utils, separator |
+| 742 | `client/src/components/ui/button.tsx` | `js/98-button.js` | tela | — | utils |
+| 743 | `client/src/components/ui/calendar.tsx` | `js/98-calendar.js` | tela | Calendar, CalendarDayButton | utils, button |
+| 744 | `client/src/components/ui/card.tsx` | `js/98-card.js` | tela | — | utils |
+| 745 | `client/src/components/ui/carousel.tsx` | `js/98-carousel.js` | tela | useCarousel | utils, button |
+| 746 | `client/src/components/ui/chart.tsx` | `js/98-chart.js` | tela | useChart, ChartStyle, getPayloadConfigFromPayload | utils |
+| 747 | `client/src/components/ui/checkbox.tsx` | `js/98-checkbox.js` | tela | — | utils |
+| 748 | `client/src/components/ui/collapsible.tsx` | `js/98-collapsible.js` | tela | — | — |
+| 749 | `client/src/components/ui/command.tsx` | `js/98-command.js` | tela | CommandDialog, CommandShortcut | utils, dialog |
+| 750 | `client/src/components/ui/context-menu.tsx` | `js/98-context-menu.js` | tela | ContextMenuShortcut | utils |
+| 751 | `client/src/components/ui/dialog.tsx` | `js/98-dialog.js` | tela | DialogHeader, DialogFooter | utils |
+| 752 | `client/src/components/ui/drawer.tsx` | `js/98-drawer.js` | tela | Drawer, DrawerHeader, DrawerFooter | utils |
+| 753 | `client/src/components/ui/dropdown-menu.tsx` | `js/98-dropdown-menu.js` | tela | DropdownMenuShortcut | utils |
+| 754 | `client/src/components/ui/empty.tsx` | `js/98-empty.js` | tela | Empty, EmptyHeader, EmptyMedia, EmptyTitle | utils |
+| 755 | `client/src/components/ui/field.tsx` | `js/98-field.js` | tela | FieldSet, FieldLegend, FieldGroup, Field | utils, label, separator |
+| 756 | `client/src/components/ui/form.tsx` | `js/98-form.js` | tela | useFormField | utils, label |
+| 757 | `client/src/components/ui/hover-card.tsx` | `js/98-hover-card.js` | tela | — | utils |
+| 758 | `client/src/components/ui/input-group.tsx` | `js/98-input-group.js` | tela | InputGroup, InputGroupAddon, InputGroupButton, InputGroupText | utils, button, input, textarea |
+| 759 | `client/src/components/ui/input-otp.tsx` | `js/98-input-otp.js` | tela | — | utils |
+| 760 | `client/src/components/ui/input.tsx` | `js/98-input.js` | tela | — | utils |
+| 761 | `client/src/components/ui/item.tsx` | `js/98-item.js` | tela | ItemGroup, ItemSeparator, Item, ItemMedia | utils, separator |
+| 762 | `client/src/components/ui/kbd.tsx` | `js/98-kbd.js` | tela | Kbd, KbdGroup | utils |
+| 763 | `client/src/components/ui/label.tsx` | `js/98-label.js` | tela | — | utils |
+| 764 | `client/src/components/ui/menubar.tsx` | `js/98-menubar.js` | tela | MenubarMenu, MenubarGroup, MenubarPortal, MenubarRadioGroup | utils |
+| 765 | `client/src/components/ui/navigation-menu.tsx` | `js/98-navigation-menu.js` | tela | — | utils |
+| 766 | `client/src/components/ui/pagination.tsx` | `js/98-pagination.js` | tela | Pagination, PaginationLink, PaginationPrevious, PaginationNext | utils, button |
+| 767 | `client/src/components/ui/popover.tsx` | `js/98-popover.js` | tela | — | utils |
+| 768 | `client/src/components/ui/progress.tsx` | `js/98-progress.js` | tela | — | utils |
+| 769 | `client/src/components/ui/radio-group.tsx` | `js/98-radio-group.js` | tela | — | utils |
+| 770 | `client/src/components/ui/resizable.tsx` | `js/98-resizable.js` | tela | ResizablePanelGroup, ResizableHandle | utils |
+| 771 | `client/src/components/ui/scroll-area.tsx` | `js/98-scroll-area.js` | tela | — | utils |
+| 772 | `client/src/components/ui/select.tsx` | `js/98-select.js` | tela | — | utils |
+| 773 | `client/src/components/ui/separator.tsx` | `js/98-separator.js` | tela | — | utils |
+| 774 | `client/src/components/ui/sheet.tsx` | `js/98-sheet.js` | tela | SheetHeader, SheetFooter | utils |
+| 775 | `client/src/components/ui/sidebar.tsx` | `js/98-sidebar.js` | tela | useSidebar, SidebarProvider, handleKeyDown, Sidebar | use-mobile, utils, button, input |
+| 776 | `client/src/components/ui/skeleton.tsx` | `js/98-skeleton.js` | tela | Skeleton | utils |
+| 777 | `client/src/components/ui/slider.tsx` | `js/98-slider.js` | tela | — | utils |
+| 778 | `client/src/components/ui/sonner.tsx` | `js/98-sonner.js` | tela | Toaster | — |
+| 779 | `client/src/components/ui/spinner.tsx` | `js/98-spinner.js` | tela | Spinner | utils |
+| 780 | `client/src/components/ui/switch.tsx` | `js/98-switch.js` | tela | — | utils |
+| 781 | `client/src/components/ui/table.tsx` | `js/98-table.js` | tela | — | utils |
+| 782 | `client/src/components/ui/tabs.tsx` | `js/98-tabs.js` | tela | — | utils |
+| 783 | `client/src/components/ui/textarea.tsx` | `js/98-textarea.js` | tela | — | utils |
+| 784 | `client/src/components/ui/toast.tsx` | `js/98-toast.js` | tela | — | utils |
+| 785 | `client/src/components/ui/toaster.tsx` | `js/98-toaster.js` | tela | Toaster | use-toast, toast |
+| 786 | `client/src/components/ui/toggle-group.tsx` | `js/98-toggle-group.js` | tela | — | utils, toggle |
+| 787 | `client/src/components/ui/toggle.tsx` | `js/98-toggle.js` | tela | — | utils |
+| 788 | `client/src/components/ui/tooltip.tsx` | `js/98-tooltip.js` | tela | — | utils |
+| 789 | `client/src/pages/admin.tsx` | `js/98-admin.js` | tela | AdminPage, loadAll, loadEnv, handleSetEnv | button, input, label, badge |
+| 790 | `client/src/pages/assinatura.tsx` | `js/98-assinatura.js` | tela | AssinaturaPage, handleGerarHash, handleAutorizarBirdId, handleAssinarBirdId | button, input, label, card |
+| 791 | `client/src/pages/auditoria-financeira.tsx` | `js/98-auditoria-financeira.js` | tela | AuditoriaFinanceira | button |
+| 792 | `client/src/pages/codigo.tsx` | `js/98-codigo.js` | tela | detectProvider, CodeBlock, doCopy, RenderText | button, textarea, input, label |
+| 793 | `client/src/pages/colaborativo.tsx` | `js/98-colaborativo.js` | tela | SK Jurídico v1.6.0 — Modo Colaborativo Múltiplos advogados editam o mesmo documento em tem | button, input, badge, card |
+| 794 | `client/src/pages/comparador-juridico.tsx` | `js/98-comparador-juridico.js` | tela | ComparadorJuridico | button |
+| 795 | `client/src/pages/comunicacoes-cnj.tsx` | `js/98-comunicacoes-cnj.js` | tela | parseItem, ComunicacoesCnj, buscar, toggleExpand | button, input, card, badge |
+| 796 | `client/src/pages/configuracoes.tsx` | `js/98-configuracoes.js` | tela | Configuracoes, toggleShow, setField, handleSave | button, input, label, badge |
+| 797 | `client/src/pages/consulta-corporativo.tsx` | `js/98-consulta-corporativo.js` | tela | ConsultaCorporativo, formatCpf, searchAdvogado, searchMagistrados | button, input, card, select |
+| 798 | `client/src/pages/consulta-pdpj.tsx` | `js/98-consulta-pdpj.js` | tela | ConsultaPdpj, formatCpf, baseBody, testConnection | button, input, card, badge |
+| 799 | `client/src/pages/consulta-processual.tsx` | `js/98-consulta-processual.js` | tela | formatDate, formatDateShort, formatProcessoNumber, ConsultaProcessual | button, input, card, select |
+| 800 | `client/src/pages/ementas.tsx` | `js/98-ementas.js` | tela | Ementas, openNew, openEdit, handleSubmit | button, input, textarea, label |
+| 801 | `client/src/pages/escritorio.tsx` | `js/98-escritorio.js` | tela | EscritorioPage, authHeaders, checkAuth, loadPerfil | button, input, label, card |
+| 802 | `client/src/pages/ferramentas.tsx` | `js/98-ferramentas.js` | tela | base, Topo, FerramentasLista, FerramentaAberta | button |
+| 803 | `client/src/pages/filtrador.tsx` | `js/98-filtrador.js` | tela | saveLS, loadLS, cleanMarkdownNoise, splitParagraphs | button, textarea, input, label |
+| 804 | `client/src/pages/historico.tsx` | `js/98-historico.js` | tela | Historico, formatDate | button, input, badge, card |
+| 805 | `client/src/pages/jurisprudencia.tsx` | `js/98-jurisprudencia.js` | tela | Jurisprudencia, updateFormat, handler, resetPromptTplForm | tiptap-editor, button, input, textarea |
+| 806 | `client/src/pages/legal-assistant.tsx` | `js/98-legal-assistant.js` | tela | LegalAssistant, updateFormat, handler, iniciarDitado | chave-ajuda, chaves, tiptap-editor, button |
+| 807 | `client/src/pages/login.tsx` | `js/98-login.js` | tela | LoginPage, handleSubmit | card, button, input, use-toast |
+| 808 | `client/src/pages/not-found.tsx` | `js/98-not-found.js` | tela | NotFound | card, button |
+| 809 | `client/src/pages/painel-processos.tsx` | `js/98-painel-processos.js` | tela | formatProcessoNumber, formatDate, formatDateTime, detectTribunal | button, input, card, badge |
+| 810 | `client/src/pages/pje.tsx` | `js/98-pje.js` | tela | PjePage, handleBuscarNumero, handleBuscarPartes, handleCarregarMovimentos | button, input, label, card |
+| 811 | `client/src/pages/playground.tsx` | `js/98-playground.js` | tela | lerLocais, gravarLocais, ehLocal, App | button, tabs, input, use-toast |
+| 812 | `client/src/pages/prazos.tsx` | `js/98-prazos.js` | tela | diasRestantes, formatDate, PrazosPage, load | button, input, label, card |
+| 813 | `client/src/pages/previdenciario.tsx` | `js/98-previdenciario.js` | tela | naturezaLabel, naturezaBadge, parseValorBR, fmtBR | use-toast, button, badge, theme-toggle |
+| 814 | `client/src/pages/robo-djen.tsx` | `js/98-robo-djen.js` | tela | RoboDjenPage, gerarToken, copiarToken, buscarOAB | button, input, card, badge |
+| 815 | `client/src/pages/status.tsx` | `js/98-status.js` | tela | StatusBadge, ConfigBadge, StatusPage, load | button, card, badge |
+| 816 | `client/src/pages/templates-juridicos.tsx` | `js/98-templates-juridicos.js` | tela | TemplatesJuridicosPage, selecionarTemplate, copiarTemplate, usarNoEditor | button, input, badge, card |
+| 817 | `client/src/pages/token-generator.tsx` | `js/98-token-generator.js` | tela | TokenGenerator, formatCpf, generateToken, copyToClipboard | button, input, card, badge |
+| 818 | `client/src/pages/tramitacao.tsx` | `js/98-tramitacao.js` | tela | fmt, fmtPhone, TramitacaoPage, handleTestConnection | button, input, card, badge |
+| 819 | `index.html` | `js/98-inicio.js` | tela | SK-Juridico-1-7-6-22-12-C — SK-Juridico-1-7-6-22-12-C | manifest.json, favicon.ico, icon.svg, apple-touch-icon.png |
+| 820 | `client/src/index.css` | css/app.css | estilo | — | — |
 
 ## 4. Montar passo a passo (cada bloco é um pedido pronto: 📋 Copiar → colar na IA)
 
@@ -6240,11 +6244,11 @@ Ele chamava estes endereços: /api/documentos, /api/ementas/${id}, /api/export/d
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 562 — `js/98-mapa-rotas.js` (era `client/public/ferramentas/mini-juridico/ferramentas/mapa-rotas.html`, 220 linhas)
+### Passo 562 — `js/98-mapa-rotas.js` (era `client/public/ferramentas/mini-juridico/ferramentas/mapa-rotas.html`, 222 linhas)
 
 ```text
 Crie js/98-mapa-rotas.js. Ele faz: Mapa de Rotas — 🧭 Mapa de Rotas🌙.
-No app original ele tinha estas funções/partes: pintaTema, limparSegredos, juntar, mostrarArqs, normal, extrair, pegar, esc, situacao, montarMD, pintar, copiar, nomeArq, baixar.
+No app original ele tinha estas funções/partes: desligar, rol, pintaTema, limparSegredos, juntar, mostrarArqs, normal, extrair, pegar, esc, situacao, montarMD, pintar, copiar, nomeArq, baixar.
 No original isto era SERVIDOR com as rotas GET /api/x, POST /api/x. Em HTML, troque por funções que guardam no aparelho (APP.guardar) ou que chamam a IA direto.
 Ele chamava estes endereços: /api/x. Em HTML, ligue cada um à função equivalente do módulo certo.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
@@ -6544,42 +6548,52 @@ O original usava as bibliotecas drizzle-orm, pg: em HTML puro, use a versão de 
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 592 — `js/98-client.js` (era `client/index.html`, 63 linhas)
+### Passo 592 — `js/98-404.js` (era `client/404.html`, 58 linhas)
+
+```text
+Crie js/98-404.js. Ele faz: SK Jurídico — Assistente IA.
+No app original ele tinha estas funções/partes: desligar, rol.
+Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
+```
+
+### Passo 593 — `js/98-client.js` (era `client/index.html`, 58 linhas)
 
 ```text
 Crie js/98-client.js. Ele faz: SK Jurídico — Assistente IA.
+No app original ele tinha estas funções/partes: desligar, rol.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 593 — `js/98-ai-studio.js` (era `client/public/ferramentas/ai-studio/index.html`, 1956 linhas)
+### Passo 594 — `js/98-ai-studio.js` (era `client/public/ferramentas/ai-studio/index.html`, 1957 linhas)
 
 ```text
 Crie js/98-ai-studio.js. Ele faz: AI Studio PC — Título.
-No app original ele tinha estas funções/partes: est, uid, isMobile, escapeHtml, copyText, activeConv, MODULE_Storage, pacote, idb, salvarIdb, lerIdb, marcarSalvo, save, carregarIdb, saveSoon, load, aplicar, normMemory.
-Ele usa o que já foi criado em: js/98-segredos.js, js/95-pc-extras.js, js/94-pc-acoes.js, js/98-zip-indice.js, js/96-ponte-pai.js, js/40-baixar-seguro.js, js/97-previa-viva.js, js/98-rodar-projeto.js, js/60-editor-projeto.js, js/70-github-projeto.js, js/55-economico.js, js/98-saldo-comum.js, js/92-pacotes.js, js/98-voz-conversa.js, js/98-voz-ais.js, js/98-sk-repo.js, js/98-repo-ais.js, js/50-conversa-celular.js, js/93-partes-juntar.js, js/45-celular-firme.js, js/98-terminal-chat.js, js/98-receitas-prontas.js, js/98-receitas-leitor.js, js/85-md-vivo.js, js/98-receitas-guardar.js, js/98-receitas.js, js/65-ferramentas-extras.js, js/91-montar-app.js, js/75-juridico-motor.js, js/90-modo-juridico.js, js/98-tela-compacta.js, js/80-kits-terminal.js, js/35-ais-tudo.js, js/98-terminal-claro.js (pelo APP).
+No app original ele tinha estas funções/partes: desligar, rol, est, uid, isMobile, escapeHtml, copyText, activeConv, MODULE_Storage, pacote, idb, salvarIdb, lerIdb, marcarSalvo, save, carregarIdb, saveSoon, load.
+Ele usa o que já foi criado em: js/98-segredos.js, js/95-pc-extras.js, js/94-pc-acoes.js, js/98-zip-indice.js, js/96-ponte-pai.js, js/40-baixar-seguro.js, js/97-previa-viva.js, js/98-rodar-projeto.js, js/60-editor-projeto.js, js/70-github-projeto.js, js/55-economico.js, js/98-saldo-comum.js, js/92-pacotes.js, js/98-voz-conversa.js, js/98-voz-ais.js, js/98-sk-repo.js, js/98-repo-ais.js, js/50-conversa-celular.js, js/93-partes-juntar.js, js/98-terminal-chat.js, js/98-receitas-prontas.js, js/98-receitas-leitor.js, js/85-md-vivo.js, js/98-receitas-guardar.js, js/98-receitas.js, js/65-ferramentas-extras.js, js/91-montar-app.js, js/75-juridico-motor.js, js/90-modo-juridico.js, js/98-tela-compacta.js, js/80-kits-terminal.js, js/35-ais-tudo.js, js/98-terminal-claro.js (pelo APP).
 Ele chamava estes endereços: https://api.anthropic.com/v1/messages, http://127.0.0.1:, https://corsproxy.io/?, https://api.anthropic.com/v1/models?limit=100, https://google.serper.dev/search. Em HTML, ligue cada um à função equivalente do módulo certo.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 594 — `js/98-ai-studio.js` (era `client/public/ferramentas/cacabug/ferramentas/ai-studio/index.html`, 1955 linhas)
+### Passo 595 — `js/98-ai-studio.js` (era `client/public/ferramentas/cacabug/ferramentas/ai-studio/index.html`, 1956 linhas)
 
 ```text
 Crie js/98-ai-studio.js. Ele faz: AI Studio PC — Título.
-No app original ele tinha estas funções/partes: est, uid, isMobile, escapeHtml, copyText, activeConv, MODULE_Storage, pacote, idb, salvarIdb, lerIdb, marcarSalvo, save, carregarIdb, saveSoon, load, aplicar, normMemory.
-Ele usa o que já foi criado em: js/98-segredos.js, js/98-pc-extras.js, js/98-pc-acoes.js, js/98-zip-indice.js, js/98-ponte-pai.js, js/98-baixar-seguro.js, js/98-previa-viva.js, js/98-rodar-projeto.js, js/98-editor-projeto.js, js/98-github-projeto.js, js/98-economico.js, js/98-saldo-comum.js, js/98-pacotes.js, js/98-voz-conversa.js, js/98-voz-ais.js, js/98-sk-repo.js, js/98-repo-ais.js, js/98-conversa-celular.js, js/98-partes-juntar.js, js/98-celular-firme.js, js/98-terminal-chat.js, js/98-receitas-prontas.js, js/98-receitas-leitor.js, js/98-md-vivo.js, js/98-receitas-guardar.js, js/98-receitas.js, js/98-ferramentas-extras.js, js/98-juridico-motor.js, js/98-modo-juridico.js, js/98-tela-compacta.js, js/98-kits-terminal.js, js/98-ais-tudo.js, js/98-terminal-claro.js (pelo APP).
+No app original ele tinha estas funções/partes: desligar, rol, est, uid, isMobile, escapeHtml, copyText, activeConv, MODULE_Storage, pacote, idb, salvarIdb, lerIdb, marcarSalvo, save, carregarIdb, saveSoon, load.
+Ele usa o que já foi criado em: js/98-segredos.js, js/98-pc-extras.js, js/98-pc-acoes.js, js/98-zip-indice.js, js/98-ponte-pai.js, js/98-baixar-seguro.js, js/98-previa-viva.js, js/98-rodar-projeto.js, js/98-editor-projeto.js, js/98-github-projeto.js, js/98-economico.js, js/98-saldo-comum.js, js/98-pacotes.js, js/98-voz-conversa.js, js/98-voz-ais.js, js/98-sk-repo.js, js/98-repo-ais.js, js/98-conversa-celular.js, js/98-partes-juntar.js, js/98-terminal-chat.js, js/98-receitas-prontas.js, js/98-receitas-leitor.js, js/98-md-vivo.js, js/98-receitas-guardar.js, js/98-receitas.js, js/98-ferramentas-extras.js, js/98-juridico-motor.js, js/98-modo-juridico.js, js/98-tela-compacta.js, js/98-kits-terminal.js, js/98-ais-tudo.js, js/98-terminal-claro.js (pelo APP).
 Ele chamava estes endereços: https://api.anthropic.com/v1/messages, http://127.0.0.1:, https://corsproxy.io/?, https://api.anthropic.com/v1/models?limit=100, https://google.serper.dev/search. Em HTML, ligue cada um à função equivalente do módulo certo.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 595 — `js/98-meu-chat.js` (era `client/public/ferramentas/cacabug/ferramentas/meu-chat/index.html`, 173 linhas)
+### Passo 596 — `js/98-meu-chat.js` (era `client/public/ferramentas/cacabug/ferramentas/meu-chat/index.html`, 174 linhas)
 
 ```text
 Crie js/98-meu-chat.js. Ele faz: Meu Chat.
+No app original ele tinha estas funções/partes: desligar, rol.
 Ele usa o que já foi criado em: js/98-base.js, js/98-banco.js, js/98-online.js, js/98-segredos.js, js/98-nuvem-embutida.js, js/98-nuvem-neon.js, js/98-nuvem.js, js/98-aovivo.js, js/98-entrada.js, js/98-ver-nuvem.js, js/98-provedores.js, js/98-memoria.js, js/98-contextos.js, js/98-guia.js, js/98-jeito.js, js/98-saldo-comum.js, js/98-gasto.js, js/98-limpo.js, js/98-voz-conversa.js, js/98-voz-conversa.js, js/98-arquivos.js, js/98-playground-replit.js, js/98-codigos.js, js/98-qr.js, js/98-pronto.js, js/98-testar.js, js/98-links.js, js/98-docs.js, js/98-ferramentas-lista.js, js/98-mesa.js, js/98-voz.js, js/98-internet.js, js/98-previa.js, js/98-texto.js, js/98-chat.js, js/98-cofre-arquivo.js, js/98-kits-terminal.js, js/98-kits.js, js/98-repo-terminal.js, js/98-guia-versoes.js, js/98-guia-maikon.js, js/98-config.js, js/98-cofre.js, js/98-reconhecer.js, js/98-backup.js, js/98-restaurar.js, js/98-ponte-lab.js, js/98-janela-pc.js (pelo APP).
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 596 — `js/98-cacabug.js` (era `client/public/ferramentas/cacabug/index.html`, 128 linhas)
+### Passo 597 — `js/98-cacabug.js` (era `client/public/ferramentas/cacabug/index.html`, 129 linhas)
 
 ```text
 Crie js/98-cacabug.js. Ele faz: Caça-Bug.
@@ -6588,795 +6602,818 @@ Ele usa o que já foi criado em: js/98-zip.js, js/98-projeto.js, js/98-cirurgiao
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 597 — `js/98-calculadora-sentenca.js` (era `client/public/ferramentas/calculadora-sentenca.html`, 514 linhas)
+### Passo 598 — `js/98-calculadora-sentenca.js` (era `client/public/ferramentas/calculadora-sentenca.html`, 516 linhas)
 
 ```text
 Crie js/98-calculadora-sentenca.js. Ele faz: Calculadora da Sentença — Memória de cálculo.
-No app original ele tinha estas funções/partes: num, brl, pct, ymDe, ymMais, ymLista, ymBR, dataBR, mesesEntre, esc, lerTela, porNaTela, salvar, carregar, mostrarCaixas, codigoJuros, pintarDados, periodo.
+No app original ele tinha estas funções/partes: desligar, rol, num, brl, pct, ymDe, ymMais, ymLista, ymBR, dataBR, mesesEntre, esc, lerTela, porNaTela, salvar, carregar, mostrarCaixas, codigoJuros.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 598 — `js/98-colador.js` (era `client/public/ferramentas/colador.html`, 797 linhas)
+### Passo 599 — `js/98-colador.js` (era `client/public/ferramentas/colador.html`, 799 linhas)
 
 ```text
 Crie js/98-colador.js. Ele faz: Colador de Links — 🔗 Colador de Links.
-No app original ele tinha estas funções/partes: uid, ler, gravar, nomeLista, nomeDe, pintar, fixar, tirar, mover, recarregar, pintarJanela, iniciar, montar, salvar, daLista, contar, pintarListas, caixaDe.
+No app original ele tinha estas funções/partes: desligar, rol, uid, ler, gravar, nomeLista, nomeDe, pintar, fixar, tirar, mover, recarregar, pintarJanela, iniciar, montar, salvar, daLista, contar.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 599 — `js/98-colecionador-receitas.js` (era `client/public/ferramentas/colecionador-receitas.html`, 240 linhas)
+### Passo 600 — `js/98-colecionador-receitas.js` (era `client/public/ferramentas/colecionador-receitas.html`, 242 linhas)
 
 ```text
 Crie js/98-colecionador-receitas.js. Ele faz: Colecionador de Receitas — 📜 Colecionador de Receitas.
-No app original ele tinha estas funções/partes: tipo, nomeDe, consertaJSON, deObjeto, deJSON, anda, deBlocos, ler, limpo, juntar, crc, esc, gravar, aviso, arqDe, trazer, pintar, escolhidas.
+No app original ele tinha estas funções/partes: desligar, rol, tipo, nomeDe, consertaJSON, deObjeto, deJSON, anda, deBlocos, ler, limpo, juntar, crc, esc, gravar, aviso, arqDe, trazer.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 600 — `js/98-colecionador.js` (era `client/public/ferramentas/colecionador.html`, 1672 linhas)
+### Passo 601 — `js/98-colecionador.js` (era `client/public/ferramentas/colecionador.html`, 1674 linhas)
 
 ```text
 Crie js/98-colecionador.js. Ele faz: Colecionador de Comandos.
-No app original ele tinha estas funções/partes: req, QR8bitByte, QRBitBuffer, QRPolynomial, QRRSBlock, QRCode, esc, semAcento, uid, toast, ler, salvar, copiar, adivinhar, desenharFiltros, desenhar, cartao, lembrete.
+No app original ele tinha estas funções/partes: desligar, rol, req, QR8bitByte, QRBitBuffer, QRPolynomial, QRRSBlock, QRCode, esc, semAcento, uid, toast, ler, salvar, copiar, adivinhar, desenharFiltros, desenhar.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 601 — `js/98-comparador.js` (era `client/public/ferramentas/comparador.html`, 389 linhas)
+### Passo 602 — `js/98-comparador.js` (era `client/public/ferramentas/comparador.html`, 391 linhas)
 
 ```text
 Crie js/98-comparador.js. Ele faz: Comparador de Versões — ⚖️ Comparador de Versões.
+No app original ele tinha estas funções/partes: desligar, rol.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 602 — `js/98-juntador.js` (era `client/public/ferramentas/juntador.html`, 437 linhas)
+### Passo 603 — `js/98-juntador.js` (era `client/public/ferramentas/juntador.html`, 439 linhas)
 
 ```text
 Crie js/98-juntador.js. Ele faz: Juntador de Arquivos — 🧩 Juntador de Arquivos.
-No app original ele tinha estas funções/partes: esc, uid, toast, ext, lang, isTexto, bytesFmt, linhas, decode, pareceBinario, b64, unb64, inflate, lerZip, CRC, crc32, escreverZip, textoDocx.
+No app original ele tinha estas funções/partes: desligar, rol, esc, uid, toast, ext, lang, isTexto, bytesFmt, linhas, decode, pareceBinario, b64, unb64, inflate, lerZip, CRC, crc32.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 603 — `js/98-backup-pc.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/backup-pc.html`, 280 linhas)
+### Passo 604 — `js/98-backup-pc.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/backup-pc.html`, 282 linhas)
 
 ```text
 Crie js/98-backup-pc.js. Ele faz: Backup para o HD.
-No app original ele tinha estas funções/partes: humano, log, paresTodos, parGuardar, parApagar, permissao, pintarEscolhas, escolher, listar, lerRegistro, gravarRegistro, existeNoDestino, calcular, copiarUm, executar, olhar, mesmaPasta, pintarPares.
+No app original ele tinha estas funções/partes: desligar, rol, humano, log, paresTodos, parGuardar, parApagar, permissao, pintarEscolhas, escolher, listar, lerRegistro, gravarRegistro, existeNoDestino, calcular, copiarUm, executar, olhar.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 604 — `js/98-banco-neon.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/banco-neon.html`, 580 linhas)
+### Passo 605 — `js/98-banco-neon.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/banco-neon.html`, 581 linhas)
 
 ```text
 Crie js/98-banco-neon.js. Ele faz: Banco de Dados (Neon) — 🗄 Banco de Dados (Neon) v27/11.
-No app original ele tinha estas funções/partes: vazio, quando, txtHtml, colunas, parse, pareceComando, media, deTabelas, detectar, formatoMarkdown, mostrarModelo, traduzir, listar, grade, cel, nomeSeguro, ver, baixar.
+No app original ele tinha estas funções/partes: desligar, rol, vazio, quando, txtHtml, colunas, parse, pareceComando, media, deTabelas, detectar, formatoMarkdown, mostrarModelo, traduzir, listar, grade, cel, nomeSeguro.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 605 — `js/98-chat-leve.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/chat-leve.html`, 466 linhas)
+### Passo 606 — `js/98-chat-leve.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/chat-leve.html`, 468 linhas)
 
 ```text
 Crie js/98-chat-leve.js. Ele faz: Chat Leve — 💬 Chat Leve.
-No app original ele tinha estas funções/partes: aviso, chaves, provAtual, status, todos, nova, salvarConv, arquivarConv, desenharProntos, cliqueChip, limpaFala, desenhar, balao, copiar, explicar, ollamaUrl, perguntarIA, enviar.
+No app original ele tinha estas funções/partes: desligar, rol, aviso, chaves, provAtual, status, todos, nova, salvarConv, arquivarConv, desenharProntos, cliqueChip, limpaFala, desenhar, balao, copiar, explicar, ollamaUrl.
 Ele chamava estes endereços: https://generativelanguage.googleapis.com/v1beta/models/, http://127.0.0.1:7790/ping, http://127.0.0.1:7790/falar, https://api.groq.com/openai/v1/audio/transcriptions, https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent, https://api.github.com/repos/. Em HTML, ligue cada um à função equivalente do módulo certo.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 606 — `js/98-colador-links.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/colador-links.html`, 797 linhas)
+### Passo 607 — `js/98-colador-links.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/colador-links.html`, 799 linhas)
 
 ```text
 Crie js/98-colador-links.js. Ele faz: Colador de Links — 🔗 Colador de Links.
-No app original ele tinha estas funções/partes: uid, ler, gravar, nomeLista, nomeDe, pintar, fixar, tirar, mover, recarregar, pintarJanela, iniciar, montar, salvar, daLista, contar, pintarListas, caixaDe.
+No app original ele tinha estas funções/partes: desligar, rol, uid, ler, gravar, nomeLista, nomeDe, pintar, fixar, tirar, mover, recarregar, pintarJanela, iniciar, montar, salvar, daLista, contar.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 607 — `js/98-colecionador.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/colecionador.html`, 1673 linhas)
+### Passo 608 — `js/98-colecionador.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/colecionador.html`, 1674 linhas)
 
 ```text
 Crie js/98-colecionador.js. Ele faz: Colecionador de Comandos.
-No app original ele tinha estas funções/partes: req, QR8bitByte, QRBitBuffer, QRPolynomial, QRRSBlock, QRCode, esc, semAcento, uid, toast, ler, salvar, copiar, adivinhar, desenharFiltros, desenhar, cartao, lembrete.
+No app original ele tinha estas funções/partes: desligar, rol, req, QR8bitByte, QRBitBuffer, QRPolynomial, QRRSBlock, QRCode, esc, semAcento, uid, toast, ler, salvar, copiar, adivinhar, desenharFiltros, desenhar.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 608 — `js/98-comparador.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/comparador.html`, 390 linhas)
+### Passo 609 — `js/98-comparador.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/comparador.html`, 391 linhas)
 
 ```text
 Crie js/98-comparador.js. Ele faz: Comparador de Versões — ⚖️ Comparador de Versões.
+No app original ele tinha estas funções/partes: desligar, rol.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 609 — `js/98-desmontador-backup.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/desmontador-backup.html`, 635 linhas)
+### Passo 610 — `js/98-desmontador-backup.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/desmontador-backup.html`, 636 linhas)
 
 ```text
 Crie js/98-desmontador-backup.js. Ele faz: Restaurador Universal — ♻️ Restaurador Universal v21/11-A.
+No app original ele tinha estas funções/partes: desligar, rol.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 610 — `js/98-desmontador-codigo.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/desmontador-codigo.html`, 357 linhas)
+### Passo 611 — `js/98-desmontador-codigo.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/desmontador-codigo.html`, 358 linhas)
 
 ```text
 Crie js/98-desmontador-codigo.js. Ele faz: Laboratório: mudar e desmontar — 🧪 Laboratório: mudar e desmontar.
-No app original ele tinha estas funções/partes: esc, texto, frasesJS, pulaTexto, fecha, usaNome, analisar, abrirArquivos, pintarLista, cam, escolherCodigo, renderVista, guardarPasso, mudou, elAtual, lerValores, elDoCaminho, descreve.
+No app original ele tinha estas funções/partes: desligar, rol, esc, texto, frasesJS, pulaTexto, fecha, usaNome, analisar, abrirArquivos, pintarLista, cam, escolherCodigo, renderVista, guardarPasso, mudou, elAtual, lerValores.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 611 — `js/98-estudio-historias.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/estudio-historias/index.html`, 223 linhas)
+### Passo 612 — `js/98-estudio-historias.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/estudio-historias/index.html`, 224 linhas)
 
 ```text
 Crie js/98-estudio-historias.js. Ele faz: Estúdio de Histórias.
+No app original ele tinha estas funções/partes: desligar, rol.
 Ele usa o que já foi criado em: js/98-base.js, js/98-ia.js, js/98-caso.js, js/98-roteiro.js, js/98-som.js, js/98-voz-ia.js, js/98-voz-clonada.js, js/98-voz.js, js/98-musica.js, js/98-imagens-ia.js, js/98-imagens.js, js/98-video.js, js/98-config.js, js/98-arrumar.js, js/98-inicio.js (pelo APP).
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 612 — `js/98-faxina-projetos.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/faxina-projetos.html`, 184 linhas)
+### Passo 613 — `js/98-faxina-projetos.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/faxina-projetos.html`, 185 linhas)
 
 ```text
 Crie js/98-faxina-projetos.js. Ele faz: Faxina de Projetos — 🧹 Faxina de Projetos.
+No app original ele tinha estas funções/partes: desligar, rol.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 613 — `js/98-arrumador.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/ferramentas/arrumador.html`, 405 linhas)
+### Passo 614 — `js/98-arrumador.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/ferramentas/arrumador.html`, 406 linhas)
 
 ```text
 Crie js/98-arrumador.js. Ele faz: Arrumador de Backups — 🗃 Arrumador de Backups.
+No app original ele tinha estas funções/partes: desligar, rol.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 614 — `js/98-colador.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/ferramentas/colador.html`, 798 linhas)
+### Passo 615 — `js/98-colador.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/ferramentas/colador.html`, 799 linhas)
 
 ```text
 Crie js/98-colador.js. Ele faz: Colador de Links — 🔗 Colador de Links.
-No app original ele tinha estas funções/partes: uid, ler, gravar, nomeLista, nomeDe, pintar, fixar, tirar, mover, recarregar, pintarJanela, iniciar, montar, salvar, daLista, contar, pintarListas, caixaDe.
+No app original ele tinha estas funções/partes: desligar, rol, uid, ler, gravar, nomeLista, nomeDe, pintar, fixar, tirar, mover, recarregar, pintarJanela, iniciar, montar, salvar, daLista, contar.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 615 — `js/98-dissecador.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/ferramentas/dissecador.html`, 319 linhas)
+### Passo 616 — `js/98-dissecador.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/ferramentas/dissecador.html`, 320 linhas)
 
 ```text
 Crie js/98-dissecador.js. Ele faz: 🔬 Dissecador de Código — 🔬 Dissecador de Código.
-No app original ele tinha estas funções/partes: aviso, baixar, tamanho, tipoDe, quemConversa, topoJ, abrirArquivo, abrirZip, carregar, gerarIndice, palavra, rastrear, dissecar, analisar, pintar, irPara, cabecalho, copiar.
+No app original ele tinha estas funções/partes: desligar, rol, aviso, baixar, tamanho, tipoDe, quemConversa, topoJ, abrirArquivo, abrirZip, carregar, gerarIndice, palavra, rastrear, dissecar, analisar, pintar, irPara.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 616 — `js/98-dividir-juntar.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/ferramentas/dividir-juntar.html`, 200 linhas)
+### Passo 617 — `js/98-dividir-juntar.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/ferramentas/dividir-juntar.html`, 201 linhas)
 
 ```text
 Crie js/98-dividir-juntar.js. Ele faz: ✂️ Dividir e Juntar — ✂️ Dividir e 🧩 Juntar.
-No app original ele tinha estas funções/partes: baixar, log, ext, b64, norm, lerProjeto, juntar, achar, dataUri, cssDentro, dividir, num.
+No app original ele tinha estas funções/partes: desligar, rol, baixar, log, ext, b64, norm, lerProjeto, juntar, achar, dataUri, cssDentro, dividir, num.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 617 — `js/98-faxina.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/ferramentas/faxina.html`, 471 linhas)
+### Passo 618 — `js/98-faxina.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/ferramentas/faxina.html`, 472 linhas)
 
 ```text
 Crie js/98-faxina.js. Ele faz: 🧹 Faxina de Repetidos — 🧹 Faxina de Repetidos.
+No app original ele tinha estas funções/partes: desligar, rol.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 618 — `js/98-iara-suite.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/ferramentas/iara-suite.html`, 1537 linhas)
+### Passo 619 — `js/98-iara-suite.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/ferramentas/iara-suite.html`, 1538 linhas)
 
 ```text
 Crie js/98-iara-suite.js. Ele faz: Iara Suite — Code Editor · APK Builder · Site Extractor — Olá, Mundo!.
-No app original ele tinha estas funções/partes: qsa, lsSet, switchTab, detectProvider, getActiveSlot, updateAIStatus, openKeyModal, closeKeyModal, renderSlots, autoDetectSlot, toggleSlotActive, saveSlots, callAI, initEditor, renderFileList, fileIcon, openFile, onCodeChange.
+No app original ele tinha estas funções/partes: desligar, rol, qsa, lsSet, switchTab, detectProvider, getActiveSlot, updateAIStatus, openKeyModal, closeKeyModal, renderSlots, autoDetectSlot, toggleSlotActive, saveSlots, callAI, initEditor, renderFileList, fileIcon.
 O original usava as bibliotecas @capacitor/cli, electron, path, react-native, react-native-webview: em HTML puro, use a versão de CDN (ou faça sem ela, se for simples).
 Ele chamava estes endereços: https://api.anthropic.com/v1/messages, https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent. Em HTML, ligue cada um à função equivalente do módulo certo.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 619 — `js/98-juntador.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/ferramentas/juntador.html`, 438 linhas)
+### Passo 620 — `js/98-juntador.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/ferramentas/juntador.html`, 439 linhas)
 
 ```text
 Crie js/98-juntador.js. Ele faz: Juntador de Arquivos — 🧩 Juntador de Arquivos.
-No app original ele tinha estas funções/partes: esc, uid, toast, ext, lang, isTexto, bytesFmt, linhas, decode, pareceBinario, b64, unb64, inflate, lerZip, CRC, crc32, escreverZip, textoDocx.
+No app original ele tinha estas funções/partes: desligar, rol, esc, uid, toast, ext, lang, isTexto, bytesFmt, linhas, decode, pareceBinario, b64, unb64, inflate, lerZip, CRC, crc32.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 620 — `js/98-laboratorio2.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/ferramentas/laboratorio2/index.html`, 4113 linhas)
+### Passo 621 — `js/98-laboratorio2.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/ferramentas/laboratorio2/index.html`, 4114 linhas)
 
 ```text
 Crie js/98-laboratorio2.js. Ele faz: 🔬 Laboratório 2 — 🔬 Laboratório 2.
+No app original ele tinha estas funções/partes: desligar, rol.
 Ele usa o que já foi criado em: js/98-casca.js, js/98-importar.js, js/98-dependencias.js, js/98-analisar.js, js/98-05a-markdown.js, js/98-plano.js, js/98-scripts.js, js/98-06b-scripts-fim.js, js/98-07a-busca-npm.js, js/98-terminal.js, js/98-exportar.js, js/98-integracao.js, js/98-celular.js, js/98-lab-base.js, js/98-lab-mapa.js, js/98-lab-previa.js, js/98-lab-pesquisa.js, js/98-15a-tar.js, js/98-lab-comparar.js, js/98-lab-ferramentas.js, js/98-lab-termux.js, js/98-lab-desmontar.js (pelo APP).
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 621 — `js/98-mapeador.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/ferramentas/mapeador.html`, 411 linhas)
+### Passo 622 — `js/98-mapeador.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/ferramentas/mapeador.html`, 412 linhas)
 
 ```text
 Crie js/98-mapeador.js. Ele faz: 🗺 Mapeador de Projeto.
-No app original ele tinha estas funções/partes: redimensionar, norm, dorme, abrir, lerAliases, tem, importsDe, ehLocal, resolver, classe, icone, cor, selo, montar, arrumar, aplicarFiltro, listar, chipLista.
+No app original ele tinha estas funções/partes: desligar, rol, redimensionar, norm, dorme, abrir, lerAliases, tem, importsDe, ehLocal, resolver, classe, icone, cor, selo, montar, arrumar, aplicarFiltro.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 622 — `js/98-meu-projeto.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/ferramentas/meu-projeto.html`, 251 linhas)
+### Passo 623 — `js/98-meu-projeto.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/ferramentas/meu-projeto.html`, 252 linhas)
 
 ```text
 Crie js/98-meu-projeto.js. Ele faz: 🚀 Meu Projeto — 🚀 Meu Projeto.
-No app original ele tinha estas funções/partes: aviso, baixar, copiar, abrirDB, todos, gravar, tirar, MODELO, proj, lembrar, ehBin, iniciar, pintarProjetos, importar, addBin, pintarArvore, pintarEditor, salvar.
+No app original ele tinha estas funções/partes: desligar, rol, aviso, baixar, copiar, abrirDB, todos, gravar, tirar, MODELO, proj, lembrar, ehBin, iniciar, pintarProjetos, importar, addBin, pintarArvore.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 623 — `js/98-montador.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/ferramentas/montador.html`, 953 linhas)
+### Passo 624 — `js/98-montador.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/ferramentas/montador.html`, 954 linhas)
 
 ```text
 Crie js/98-montador.js. Ele faz: Montador Universal — 🧩 Montador Universal.
+No app original ele tinha estas funções/partes: desligar, rol.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 624 — `js/98-numerador.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/ferramentas/numerador.html`, 242 linhas)
+### Passo 625 — `js/98-numerador.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/ferramentas/numerador.html`, 243 linhas)
 
 ```text
 Crie js/98-numerador.js. Ele faz: Numerador de Códigos — 🔢 Numerador de Códigos.
+No app original ele tinha estas funções/partes: desligar, rol.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 625 — `js/98-picotador.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/ferramentas/picotador.html`, 459 linhas)
+### Passo 626 — `js/98-picotador.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/ferramentas/picotador.html`, 460 linhas)
 
 ```text
 Crie js/98-picotador.js. Ele faz: Picotador de Memória e Backup — ✂️ Picotador de Memória e Backup.
+No app original ele tinha estas funções/partes: desligar, rol.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 626 — `js/98-preparador.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/ferramentas/preparador.html`, 834 linhas)
+### Passo 627 — `js/98-preparador.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/ferramentas/preparador.html`, 835 linhas)
 
 ```text
 Crie js/98-preparador.js. Ele faz: Preparador Universal — 🧰 Preparador Universal.
+No app original ele tinha estas funções/partes: desligar, rol.
 O original usava as bibliotecas electron, path, fs, http: em HTML puro, use a versão de CDN (ou faça sem ela, se for simples).
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 627 — `js/98-projeto-lab.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/ferramentas/projeto-lab.html`, 2007 linhas)
+### Passo 628 — `js/98-projeto-lab.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/ferramentas/projeto-lab.html`, 2008 linhas)
 
 ```text
 Crie js/98-projeto-lab.js. Ele faz: Projeto Lab.
-No app original ele tinha estas funções/partes: esc, tick, fmtSize, fmtDate, normPath, dirname, basename, extOf, joinPath, hex, inflate, mask, lineFinder, parseLenientJSON, langOf, sniff, zipEntries, parsePax.
+No app original ele tinha estas funções/partes: desligar, rol, esc, tick, fmtSize, fmtDate, normPath, dirname, basename, extOf, joinPath, hex, inflate, mask, lineFinder, parseLenientJSON, langOf, sniff.
 Ele chamava estes endereços: https://api.anthropic.com/v1/messages, https://api.anthropic.com/v1/models?limit=100. Em HTML, ligue cada um à função equivalente do módulo certo.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 628 — `js/98-replicador.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/ferramentas/replicador.html`, 806 linhas)
+### Passo 629 — `js/98-replicador.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/ferramentas/replicador.html`, 807 linhas)
 
 ```text
 Crie js/98-replicador.js. Ele faz: Replicador de Projeto.
-No app original ele tinha estas funções/partes: goTab, toggleFilePanel, loadZip, processZip, root, renderFileList, filterFiles, openFile, copyViewer, downloadViewer, sendFileToAI, renderAnalysis, buildPkgJson, buildCommands, buildTree, print, refreshModels, saveKey.
+No app original ele tinha estas funções/partes: desligar, rol, goTab, toggleFilePanel, loadZip, processZip, root, renderFileList, filterFiles, openFile, copyViewer, downloadViewer, sendFileToAI, renderAnalysis, buildPkgJson, buildCommands, buildTree, print.
 Ele chamava estes endereços: https://registry.npmjs.org/${encodeURIComponent(pkg)}/latest, ${bases[provider]}/chat/completions. Em HTML, ligue cada um à função equivalente do módulo certo.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 629 — `js/98-laboratorio-projetos.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/index.html`, 135 linhas)
+### Passo 630 — `js/98-laboratorio-projetos.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio-projetos/index.html`, 136 linhas)
 
 ```text
 Crie js/98-laboratorio-projetos.js. Ele faz: Laboratório — 🔬 Laboratório.
+No app original ele tinha estas funções/partes: desligar, rol.
 Ele usa o que já foi criado em: js/98-base.js, js/98-banco.js, js/98-importar.js, js/98-analise.js, js/98-plano.js, js/98-comparar.js, js/98-ferramentas.js, js/98-ia.js, js/98-memoria.js, js/98-terminal.js, js/98-lab-ponte.js, js/98-lab-base.js, js/98-lab-mapa.js, js/98-lab-previa.js, js/98-lab-desmontar.js, js/98-fatiador.js, js/98-recuperar.js, js/98-brincar.js, js/98-combinar.js, js/98-98w-desembrulhar.js, js/98-98x-raiox.js, js/98-98x2-raiox-mais.js, js/98-98y-grupos.js, js/98-98z-navegar.js, js/98-96e-editar.js, js/98-96f-ponte-studio.js, js/98-sk-repo.js, js/98-96g-repo.js, js/98-tema.js (pelo APP).
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 630 — `js/98-laboratorio.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio.html`, 824 linhas)
+### Passo 631 — `js/98-laboratorio.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/laboratorio.html`, 825 linhas)
 
 ```text
 Crie js/98-laboratorio.js. Ele faz: Laboratório HTML — Advocacia Previdenciária.
-No app original ele tinha estas funções/partes: separar, ler, cssDosAjustes, regra, completo, guardar, caminho, limpo, info, marcar, pagina, quemE, hex, transparente, num, montar, carregar, enviar.
+No app original ele tinha estas funções/partes: desligar, rol, separar, ler, cssDosAjustes, regra, completo, guardar, caminho, limpo, info, marcar, pagina, quemE, hex, transparente, num, montar.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 631 — `js/98-meu-caminho.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/meu-caminho.html`, 472 linhas)
+### Passo 632 — `js/98-meu-caminho.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/meu-caminho.html`, 474 linhas)
 
 ```text
 Crie js/98-meu-caminho.js. Ele faz: Meu Caminho.
-No app original ele tinha estas funções/partes: pintar, reg, qualProv, cfg, jeito, promptDe, modelo, explicar, perguntar, lista, status, chaveDigitada, naoReconheci, texto, pedido, ics, fim, item.
+No app original ele tinha estas funções/partes: desligar, rol, pintar, reg, qualProv, cfg, jeito, promptDe, modelo, explicar, perguntar, lista, status, chaveDigitada, naoReconheci, texto, pedido, ics.
 Ele chamava estes endereços: https://generativelanguage.googleapis.com/v1beta/models?key=, https://api.groq.com/openai/v1/models, https://openrouter.ai/api/v1/models, https://generativelanguage.googleapis.com/v1beta/models/. Em HTML, ligue cada um à função equivalente do módulo certo.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 632 — `js/98-monta-projeto.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/monta-projeto.html`, 341 linhas)
+### Passo 633 — `js/98-monta-projeto.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/monta-projeto.html`, 343 linhas)
 
 ```text
 Crie js/98-monta-projeto.js. Ele faz: Monta Projeto — 🧩 Monta Projeto.
-No app original ele tinha estas funções/partes: esc, limpa, ehTexto, por, extrair, atual, pintar, mover, renomear, principal, resolver, refsDe, relatorio, b64, dataUrl, embutir, abrirPagina, juntar.
+No app original ele tinha estas funções/partes: desligar, rol, esc, limpa, ehTexto, por, extrair, atual, pintar, mover, renomear, principal, resolver, refsDe, relatorio, b64, dataUrl, embutir.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 633 — `js/98-montador-universal.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/montador-universal.html`, 1011 linhas)
+### Passo 634 — `js/98-montador-universal.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/montador-universal.html`, 1013 linhas)
 
 ```text
 Crie js/98-montador-universal.js. Ele faz: Montador Universal — 🧩 Montador Universal.
+No app original ele tinha estas funções/partes: desligar, rol.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 634 — `js/98-navegador-sk.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/navegador-sk/index.html`, 71 linhas)
+### Passo 635 — `js/98-navegador-sk.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/navegador-sk/index.html`, 72 linhas)
 
 ```text
 Crie js/98-navegador-sk.js. Ele faz: Navegador SK.
+No app original ele tinha estas funções/partes: desligar, rol.
 Ele usa o que já foi criado em: js/98-base.js, js/98-busca.js, js/98-traducao.js, js/98-leitura.js, js/98-pagina.js, js/98-guardar.js, js/98-inicio.js (pelo APP).
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 635 — `js/98-organizador-codigos.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/organizador-codigos.html`, 256 linhas)
+### Passo 636 — `js/98-organizador-codigos.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/organizador-codigos.html`, 257 linhas)
 
 ```text
 Crie js/98-organizador-codigos.js. Ele faz: Organizador de Códigos — 🗂 Organizador de Códigos.
-No app original ele tinha estas funções/partes: fmtB, esc, u16, bytes, indice, dadosDe, texto, tipoDe, tituloDe, funcoesDe, fnv, assinatura, parecido, adicionar, lerZip, analisar, raiz, pintar.
+No app original ele tinha estas funções/partes: desligar, rol, fmtB, esc, u16, bytes, indice, dadosDe, texto, tipoDe, tituloDe, funcoesDe, fnv, assinatura, parecido, adicionar, lerZip, analisar.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 636 — `js/98-raio-x-zip.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/raio-x-zip.html`, 202 linhas)
+### Passo 637 — `js/98-raio-x-zip.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/raio-x-zip.html`, 203 linhas)
 
 ```text
 Crie js/98-raio-x-zip.js. Ele faz: Raio-X de ZIP — 🩻 Raio-X de ZIP.
-No app original ele tinha estas funções/partes: fmtB, u16, bytes, indice, nome, dadosDe, tampar, CRC, crc32, zipar, raioX, status, visitar.
+No app original ele tinha estas funções/partes: desligar, rol, fmtB, u16, bytes, indice, nome, dadosDe, tampar, CRC, crc32, zipar, raioX, status, visitar.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 637 — `js/98-testador-apis.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/testador-apis.html`, 224 linhas)
+### Passo 638 — `js/98-testador-apis.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/testador-apis.html`, 226 linhas)
 
 ```text
 Crie js/98-testador-apis.js. Ele faz: Testador de APIs — 🧪 Testador de APIs.
-No app original ele tinha estas funções/partes: aviso, carregarJSZip, lerZip, linhaDe, analisar, add, uniq, casa, problemas, desenharResumo, linhaRota, desenharLista, preencherParams, reception, abrirCaixa, pedirCaixa, classificar, testar.
+No app original ele tinha estas funções/partes: desligar, rol, aviso, carregarJSZip, lerZip, linhaDe, analisar, add, uniq, casa, problemas, desenharResumo, linhaRota, desenharLista, preencherParams, reception, abrirCaixa, pedirCaixa.
 Ele chamava estes endereços: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent, http://127.0.0.1:11434/api/tags. Em HTML, ligue cada um à função equivalente do módulo certo.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 638 — `js/98-testar-ia.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/testar-ia.html`, 449 linhas)
+### Passo 639 — `js/98-testar-ia.js` (era `client/public/ferramentas/laboratorio-sk/ferramentas/testar-ia.html`, 451 linhas)
 
 ```text
 Crie js/98-testar-ia.js. Ele faz: Testar IA — 🧪 Testar IA.
-No app original ele tinha estas funções/partes: anotar, lerT, gravarT, lerO, gravarO, novoId, agora, json, erro, chaves, provedorDaChave, chave, mascarar, montarPedido, escolherIA, falarComIA, respostaSSE, mandar.
+No app original ele tinha estas funções/partes: desligar, rol, anotar, lerT, gravarT, lerO, gravarO, novoId, agora, json, erro, chaves, provedorDaChave, chave, mascarar, montarPedido, escolherIA, falarComIA.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 639 — `js/98-laboratorio-sk.js` (era `client/public/ferramentas/laboratorio-sk/index.html`, 62 linhas)
+### Passo 640 — `js/98-laboratorio-sk.js` (era `client/public/ferramentas/laboratorio-sk/index.html`, 64 linhas)
 
 ```text
 Crie js/98-laboratorio-sk.js. Ele faz: Laboratório SK — 🔬 Laboratório SK.
-No app original ele tinha estas funções/partes: semEsticar, esc, pintar, abrir, fechar, avisoM, injetar, nota.
+No app original ele tinha estas funções/partes: desligar, rol, semEsticar, esc, pintar, abrir, fechar, avisoM, injetar, nota.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 640 — `js/98-laboratorio.js` (era `client/public/ferramentas/laboratorio.html`, 823 linhas)
+### Passo 641 — `js/98-laboratorio.js` (era `client/public/ferramentas/laboratorio.html`, 825 linhas)
 
 ```text
 Crie js/98-laboratorio.js. Ele faz: Laboratório HTML — Advocacia Previdenciária.
-No app original ele tinha estas funções/partes: separar, ler, cssDosAjustes, regra, completo, guardar, caminho, limpo, info, marcar, pagina, quemE, hex, transparente, num, montar, carregar, enviar.
+No app original ele tinha estas funções/partes: desligar, rol, separar, ler, cssDosAjustes, regra, completo, guardar, caminho, limpo, info, marcar, pagina, quemE, hex, transparente, num, montar.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 641 — `js/98-meu-chat.js` (era `client/public/ferramentas/meu-chat/index.html`, 174 linhas)
+### Passo 642 — `js/98-meu-chat.js` (era `client/public/ferramentas/meu-chat/index.html`, 175 linhas)
 
 ```text
 Crie js/98-meu-chat.js. Ele faz: Meu Chat.
+No app original ele tinha estas funções/partes: desligar, rol.
 Ele usa o que já foi criado em: js/98-base.js, js/98-banco.js, js/98-online.js, js/98-segredos.js, js/98-nuvem-embutida.js, js/98-nuvem-neon.js, js/98-nuvem.js, js/98-aovivo.js, js/98-entrada.js, js/98-ver-nuvem.js, js/98-provedores.js, js/98-memoria.js, js/98-contextos.js, js/98-guia.js, js/98-jeito.js, js/98-saldo-comum.js, js/98-gasto.js, js/98-limpo.js, js/98-voz-conversa.js, js/98-voz-conversa.js, js/98-arquivos.js, js/98-playground-replit.js, js/98-codigos.js, js/98-qr.js, js/98-pronto.js, js/98-testar.js, js/98-links.js, js/98-docs.js, js/98-ferramentas-lista.js, js/98-mesa.js, js/98-voz.js, js/98-internet.js, js/98-previa.js, js/98-texto.js, js/98-chat.js, js/98-cofre-arquivo.js, js/98-kits-terminal.js, js/98-kits.js, js/98-ver-arquivo.js, js/98-repo-terminal.js, js/98-guia-versoes.js, js/98-guia-maikon.js, js/98-config.js, js/98-cofre.js, js/98-reconhecer.js, js/98-backup.js, js/98-restaurar.js, js/98-ponte-lab.js, js/98-janela-pc.js (pelo APP).
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 642 — `js/98-banco-neon.js` (era `client/public/ferramentas/mini-juridico/ferramentas/banco-neon.html`, 579 linhas)
+### Passo 643 — `js/98-banco-neon.js` (era `client/public/ferramentas/mini-juridico/ferramentas/banco-neon.html`, 581 linhas)
 
 ```text
 Crie js/98-banco-neon.js. Ele faz: Banco de Dados (Neon) — 🗄 Banco de Dados (Neon) v27/11.
-No app original ele tinha estas funções/partes: vazio, quando, txtHtml, colunas, parse, pareceComando, media, deTabelas, detectar, formatoMarkdown, mostrarModelo, traduzir, listar, grade, cel, nomeSeguro, ver, baixar.
+No app original ele tinha estas funções/partes: desligar, rol, vazio, quando, txtHtml, colunas, parse, pareceComando, media, deTabelas, detectar, formatoMarkdown, mostrarModelo, traduzir, listar, grade, cel, nomeSeguro.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 643 — `js/98-calculadora-sentenca.js` (era `client/public/ferramentas/mini-juridico/ferramentas/calculadora-sentenca.html`, 1408 linhas)
+### Passo 644 — `js/98-calculadora-sentenca.js` (era `client/public/ferramentas/mini-juridico/ferramentas/calculadora-sentenca.html`, 1410 linhas)
 
 ```text
 Crie js/98-calculadora-sentenca.js. Ele faz: Calculadora de Sentença — Modelo Geral (v25/11-A) — Auditoria Financeira — Calculadora de Sentença · Geral v25/11-A.
-No app original ele tinha estas funções/partes: setClock, log, avisar, fmtBRL, fmtPct, fmtFator, toNum, parseDateBR, dateToYM, listMonths, ymToLabel, mesNome, numU, anoU, lerTabelaMeses, lerColunasPorMes, tipoTabela, buscarSerie.
+No app original ele tinha estas funções/partes: desligar, rol, setClock, log, avisar, fmtBRL, fmtPct, fmtFator, toNum, parseDateBR, dateToYM, listMonths, ymToLabel, mesNome, numU, anoU, lerTabelaMeses, lerColunasPorMes.
 Ele chamava estes endereços: https://api.bcb.gov.br/dados/serie/bcdata.sgs., /api/tjmg/fatores?startYear=. Em HTML, ligue cada um à função equivalente do módulo certo.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 644 — `js/98-colador.js` (era `client/public/ferramentas/mini-juridico/ferramentas/colador.html`, 797 linhas)
+### Passo 645 — `js/98-colador.js` (era `client/public/ferramentas/mini-juridico/ferramentas/colador.html`, 799 linhas)
 
 ```text
 Crie js/98-colador.js. Ele faz: Colador de Links — 🔗 Colador de Links.
-No app original ele tinha estas funções/partes: uid, ler, gravar, nomeLista, nomeDe, pintar, fixar, tirar, mover, recarregar, pintarJanela, iniciar, montar, salvar, daLista, contar, pintarListas, caixaDe.
+No app original ele tinha estas funções/partes: desligar, rol, uid, ler, gravar, nomeLista, nomeDe, pintar, fixar, tirar, mover, recarregar, pintarJanela, iniciar, montar, salvar, daLista, contar.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 645 — `js/98-comunicacoes.js` (era `client/public/ferramentas/mini-juridico/ferramentas/comunicacoes.html`, 364 linhas)
+### Passo 646 — `js/98-comunicacoes.js` (era `client/public/ferramentas/mini-juridico/ferramentas/comunicacoes.html`, 366 linhas)
 
 ```text
 Crie js/98-comunicacoes.js. Ele faz: Comunicações Processuais — ⚖️ Comunicações Processuais.
-No app original ele tinha estas funções/partes: esc, PAI, carregarDados, iso, periodo, limpar, fData, parse, paraData, sessao, soDig, lerClientes, cols, contaCli, clienteDo, aviso, blocoRobo, chave.
+No app original ele tinha estas funções/partes: desligar, rol, esc, PAI, carregarDados, iso, periodo, limpar, fData, parse, paraData, sessao, soDig, lerClientes, cols, contaCli, clienteDo, aviso.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 646 — `js/98-conversor-indices.js` (era `client/public/ferramentas/mini-juridico/ferramentas/conversor-indices.html`, 293 linhas)
+### Passo 647 — `js/98-conversor-indices.js` (era `client/public/ferramentas/mini-juridico/ferramentas/conversor-indices.html`, 295 linhas)
 
 ```text
 Crie js/98-conversor-indices.js. Ele faz: Conversor de Índices — Conversor de índices.
-No app original ele tinha estas funções/partes: num, ano, mesDe, chave, fmtMes, ler, pos, lerColunasPorMes, proxMes, tipoAuto, converter, saida, grafico, calcular, render, copiar.
+No app original ele tinha estas funções/partes: desligar, rol, num, ano, mesDe, chave, fmtMes, ler, pos, lerColunasPorMes, proxMes, tipoAuto, converter, saida, grafico, calcular, render, copiar.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 647 — `js/98-datajud.js` (era `client/public/ferramentas/mini-juridico/ferramentas/datajud.html`, 166 linhas)
+### Passo 648 — `js/98-datajud.js` (era `client/public/ferramentas/mini-juridico/ferramentas/datajud.html`, 168 linhas)
 
 ```text
 Crie js/98-datajud.js. Ele faz: Processos e Jurisprudência (CNJ) — Processos e jurisprudência.
-No app original ele tinha estas funções/partes: esc, ler, gravar, mascara, tribunal, chamar, dataBR, render, ultimaMov, paraBanco, consultar, lista.
+No app original ele tinha estas funções/partes: desligar, rol, esc, ler, gravar, mascara, tribunal, chamar, dataBR, render, ultimaMov, paraBanco, consultar, lista.
 Ele chamava estes endereços: https://api-publica.datajud.cnj.jus.br/api_publica_. Em HTML, ligue cada um à função equivalente do módulo certo.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 648 — `js/98-estudio-historias.js` (era `client/public/ferramentas/mini-juridico/ferramentas/estudio-historias/index.html`, 223 linhas)
+### Passo 649 — `js/98-estudio-historias.js` (era `client/public/ferramentas/mini-juridico/ferramentas/estudio-historias/index.html`, 224 linhas)
 
 ```text
 Crie js/98-estudio-historias.js. Ele faz: Estúdio de Histórias.
+No app original ele tinha estas funções/partes: desligar, rol.
 Ele usa o que já foi criado em: js/98-base.js, js/98-ia.js, js/98-caso.js, js/98-roteiro.js, js/98-som.js, js/98-voz-ia.js, js/98-voz-clonada.js, js/98-voz.js, js/98-musica.js, js/98-imagens-ia.js, js/98-imagens.js, js/98-video.js, js/98-config.js, js/98-arrumar.js, js/98-inicio.js (pelo APP).
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 649 — `js/98-extrator-juridico.js` (era `client/public/ferramentas/mini-juridico/ferramentas/extrator-juridico.html`, 1069 linhas)
+### Passo 650 — `js/98-extrator-juridico.js` (era `client/public/ferramentas/mini-juridico/ferramentas/extrator-juridico.html`, 1071 linhas)
 
 ```text
 Crie js/98-extrator-juridico.js. Ele faz: Extrator Jurídico — Maikon Caldeira OAB/MG 183712.
-No app original ele tinha estas funções/partes: qsa, esc, copyText, dlBlob, toast, loadKeyFromStorage, detectKeyProvider, detectProvider, saveKey, updateKeyHint, iaJuridico, usarJur, callAI, toggleAI, clearAI, openKeyModal, closeKeyModal, addMsg.
+No app original ele tinha estas funções/partes: desligar, rol, qsa, esc, copyText, dlBlob, toast, loadKeyFromStorage, detectKeyProvider, detectProvider, saveKey, updateKeyHint, iaJuridico, usarJur, callAI, toggleAI, clearAI, openKeyModal.
 Ele chamava estes endereços: https://api.anthropic.com/v1/messages, https://generativelanguage.googleapis.com/v1beta/models/${model||, ${base}/chat/completions. Em HTML, ligue cada um à função equivalente do módulo certo.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 650 — `js/98-extrator-regras.js` (era `client/public/ferramentas/mini-juridico/ferramentas/extrator-regras.html`, 205 linhas)
+### Passo 651 — `js/98-extrator-regras.js` (era `client/public/ferramentas/mini-juridico/ferramentas/extrator-regras.html`, 207 linhas)
 
 ```text
 Crie js/98-extrator-regras.js. Ele faz: Extrator de Regras — 🧩 Extrator de Regras.
-No app original ele tinha estas funções/partes: nota, tipoSugerido, deCodigo, deJSON, anda, deTexto, ehTitulo, deDocx, lerUm, processar, visiveis, pintar, pega, resumir, levar.
+No app original ele tinha estas funções/partes: desligar, rol, nota, tipoSugerido, deCodigo, deJSON, anda, deTexto, ehTitulo, deDocx, lerUm, processar, visiveis, pintar, pega, resumir, levar.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 651 — `js/98-extrator.js` (era `client/public/ferramentas/mini-juridico/ferramentas/extrator.html`, 265 linhas)
+### Passo 652 — `js/98-extrator.js` (era `client/public/ferramentas/mini-juridico/ferramentas/extrator.html`, 267 linhas)
 
 ```text
 Crie js/98-extrator.js. Ele faz: Extrator de Sites — 🛠️ Extrator de Sites.
-No app original ele tinha estas funções/partes: esc, LEITOR, hist, salvarHist, renderHist, status, buscar, absoluto, analisar, addRec, extrair, realce, conteudoAba, mostrar, copiar, baixar, nomeBase, CRC.
+No app original ele tinha estas funções/partes: desligar, rol, esc, LEITOR, hist, salvarHist, renderHist, status, buscar, absoluto, analisar, addRec, extrair, realce, conteudoAba, mostrar, copiar, baixar.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 652 — `js/98-gerenciador-chaves.js` (era `client/public/ferramentas/mini-juridico/ferramentas/gerenciador-chaves.html`, 198 linhas)
+### Passo 653 — `js/98-gerenciador-chaves.js` (era `client/public/ferramentas/mini-juridico/ferramentas/gerenciador-chaves.html`, 200 linhas)
 
 ```text
 Crie js/98-gerenciador-chaves.js. Ele faz: Gerenciador de Chaves — 🔑 Gerenciador de Chaves 27/11.
-No app original ele tinha estas funções/partes: aviso, b64, de64, chaveDe, ler, gravar, abrir, inicio, esconder, nomeTipo, pintar, limpar, buscar, testar, hoje, baixar.
+No app original ele tinha estas funções/partes: desligar, rol, aviso, b64, de64, chaveDe, ler, gravar, abrir, inicio, esconder, nomeTipo, pintar, limpar, buscar, testar, hoje, baixar.
 Ele chamava estes endereços: http://127.0.0.1:, https://corsproxy.io/?. Em HTML, ligue cada um à função equivalente do módulo certo.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 653 — `js/98-leitor-md.js` (era `client/public/ferramentas/mini-juridico/ferramentas/leitor-md.html`, 52 linhas)
+### Passo 654 — `js/98-leitor-md.js` (era `client/public/ferramentas/mini-juridico/ferramentas/leitor-md.html`, 54 linhas)
 
 ```text
 Crie js/98-leitor-md.js. Ele faz: Leitor MD.
-No app original ele tinha estas funções/partes: ESC, mdHtml, inl, fechar, mostrar, juntar.
+No app original ele tinha estas funções/partes: desligar, rol, ESC, mdHtml, inl, fechar, mostrar, juntar.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 654 — `js/98-limpador.js` (era `client/public/ferramentas/mini-juridico/ferramentas/limpador.html`, 976 linhas)
+### Passo 655 — `js/98-limpador.js` (era `client/public/ferramentas/mini-juridico/ferramentas/limpador.html`, 978 linhas)
 
 ```text
 Crie js/98-limpador.js. Ele faz: Limpador de Processos — Limpador de Processos.
-No app original ele tinha estas funções/partes: esc, fmt, linhasDaPagina, lerPdf, lerTxt, progresso, adicionar, regrasAtivas, minhasRegras, normLinha, acharRepetidas, nivelLinha, nucleo, desembolar, limparPagina, indexarPecas, montarPecas, textoIndice.
+No app original ele tinha estas funções/partes: desligar, rol, esc, fmt, linhasDaPagina, lerPdf, lerTxt, progresso, adicionar, regrasAtivas, minhasRegras, normLinha, acharRepetidas, nivelLinha, nucleo, desembolar, limparPagina, indexarPecas.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 655 — `js/98-montador-padroes.js` (era `client/public/ferramentas/mini-juridico/ferramentas/montador-padroes.html`, 236 linhas)
+### Passo 656 — `js/98-montador-padroes.js` (era `client/public/ferramentas/mini-juridico/ferramentas/montador-padroes.html`, 238 linhas)
 
 ```text
 Crie js/98-montador-padroes.js. Ele faz: Montador de Padrões — 🧩 Montador de Padrões.
-No app original ele tinha estas funções/partes: esc, tipo, pedacos, forma, semTexto, analisar, sugerir, escolher, pintarCols, normal, linhasDoPadrao, montar, fmt, num, saida, modelos, gravarModelos, pintarModelos.
+No app original ele tinha estas funções/partes: desligar, rol, esc, tipo, pedacos, forma, semTexto, analisar, sugerir, escolher, pintarCols, normal, linhasDoPadrao, montar, fmt, num, saida, modelos.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 656 — `js/98-montador.js` (era `client/public/ferramentas/mini-juridico/ferramentas/montador.html`, 1011 linhas)
+### Passo 657 — `js/98-montador.js` (era `client/public/ferramentas/mini-juridico/ferramentas/montador.html`, 1013 linhas)
 
 ```text
 Crie js/98-montador.js. Ele faz: Montador Universal — 🧩 Montador Universal.
+No app original ele tinha estas funções/partes: desligar, rol.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 657 — `js/98-navegador-sk.js` (era `client/public/ferramentas/mini-juridico/ferramentas/navegador-sk/index.html`, 71 linhas)
+### Passo 658 — `js/98-navegador-sk.js` (era `client/public/ferramentas/mini-juridico/ferramentas/navegador-sk/index.html`, 72 linhas)
 
 ```text
 Crie js/98-navegador-sk.js. Ele faz: Navegador SK.
+No app original ele tinha estas funções/partes: desligar, rol.
 Ele usa o que já foi criado em: js/98-base.js, js/98-busca.js, js/98-traducao.js, js/98-leitura.js, js/98-pagina.js, js/98-guardar.js, js/98-inicio.js (pelo APP).
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 658 — `js/98-perito.js` (era `client/public/ferramentas/mini-juridico/ferramentas/perito.html`, 1142 linhas)
+### Passo 659 — `js/98-perito.js` (era `client/public/ferramentas/mini-juridico/ferramentas/perito.html`, 1144 linhas)
 
 ```text
 Crie js/98-perito.js. Ele faz: Perito de Metadados — Perito de Metadados.
-No app original ele tinha estas funções/partes: EMBUTIDO, esc, latin1, deLatin1, juntar, utf8, decTexto, tamanhoTxt, sha256js, sha256, inflar, inflarZlib, mkData, dataPdf, dataExif, dataIso, difTxt, num.
+No app original ele tinha estas funções/partes: desligar, rol, EMBUTIDO, esc, latin1, deLatin1, juntar, utf8, decTexto, tamanhoTxt, sha256js, sha256, inflar, inflarZlib, mkData, dataPdf, dataExif, dataIso.
 Ele chamava estes endereços: https://nominatim.openstreetmap.org/search?format=json&limit=1&countrycodes=br&q=. Em HTML, ligue cada um à função equivalente do módulo certo.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 659 — `js/98-testar-ia.js` (era `client/public/ferramentas/mini-juridico/ferramentas/testar-ia.html`, 118 linhas)
+### Passo 660 — `js/98-testar-ia.js` (era `client/public/ferramentas/mini-juridico/ferramentas/testar-ia.html`, 120 linhas)
 
 ```text
 Crie js/98-testar-ia.js. Ele faz: Testar chave de IA — 🔌 Testar chave de IA.
-No app original ele tinha estas funções/partes: prov, pintarProv, passo, motivo, chamar.
+No app original ele tinha estas funções/partes: desligar, rol, prov, pintarProv, passo, motivo, chamar.
 Ele chamava estes endereços: /proxy/ia, https://corsproxy.io/?. Em HTML, ligue cada um à função equivalente do módulo certo.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 660 — `js/98-token-pdpj.js` (era `client/public/ferramentas/mini-juridico/ferramentas/token-pdpj.html`, 204 linhas)
+### Passo 661 — `js/98-token-pdpj.js` (era `client/public/ferramentas/mini-juridico/ferramentas/token-pdpj.html`, 206 linhas)
 
 ```text
 Crie js/98-token-pdpj.js. Ele faz: Consulta PDPJ — chave PEM e token — 🔐 Consulta PDPJ — chave PEM.
-No app original ele tinha estas funções/partes: ler, gravar, noPC, formatarPem, derLen, der, pkcs1para8, bytesDaChave, hasAlgOid, b64u, txt64, chave, gerarToken, copiar, pintarAba, endereco, buscar.
+No app original ele tinha estas funções/partes: desligar, rol, ler, gravar, noPC, formatarPem, derLen, der, pkcs1para8, bytesDaChave, hasAlgOid, b64u, txt64, chave, gerarToken, copiar, pintarAba, endereco.
 Ele chamava estes endereços: /proxy/pdpj. Em HTML, ligue cada um à função equivalente do módulo certo.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 661 — `js/98-transcrever.js` (era `client/public/ferramentas/mini-juridico/ferramentas/transcrever.html`, 195 linhas)
+### Passo 662 — `js/98-transcrever.js` (era `client/public/ferramentas/mini-juridico/ferramentas/transcrever.html`, 197 linhas)
 
 ```text
 Crie js/98-transcrever.js. Ele faz: Transcrever Áudio — 🎙 Transcrever Áudio.
-No app original ele tinha estas funções/partes: chavesDoApp, lerLocal, gravarLocal, chave, pintarChave, tamanho, relogio, sha256, duracao, tipoDe, pintar, transcrever, groq, gemini, texto, baixar.
+No app original ele tinha estas funções/partes: desligar, rol, chavesDoApp, lerLocal, gravarLocal, chave, pintarChave, tamanho, relogio, sha256, duracao, tipoDe, pintar, transcrever, groq, gemini, texto, baixar.
 Ele chamava estes endereços: https://api.groq.com/openai/v1/audio/transcriptions, https://generativelanguage.googleapis.com/v1beta/models/. Em HTML, ligue cada um à função equivalente do módulo certo.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 662 — `js/98-um-por-um.js` (era `client/public/ferramentas/mini-juridico/ferramentas/um-por-um.html`, 921 linhas)
+### Passo 663 — `js/98-um-por-um.js` (era `client/public/ferramentas/mini-juridico/ferramentas/um-por-um.html`, 923 linhas)
 
 ```text
 Crie js/98-um-por-um.js. Ele faz: SK Um por Um.
-No app original ele tinha estas funções/partes: abrir, lerZip, importar, ghTok, b64txt, importarRepo, pega, ligarGH, grupo, desenhar, dir, juntarCaminho, achar, resolver, aliasesDe, calcular, fatiar, cfg.
+No app original ele tinha estas funções/partes: desligar, rol, abrir, lerZip, importar, ghTok, b64txt, importarRepo, pega, ligarGH, grupo, desenhar, dir, juntarCaminho, achar, resolver, aliasesDe, calcular.
 O original usava as bibliotecas react, react-dom: em HTML puro, use a versão de CDN (ou faça sem ela, se for simples).
 Ele chamava estes endereços: https://raw.githubusercontent.com/, /api/..., /proxy/ia, dados/x.json, /pc/verificar, http://127.0.0.1:, /pc/preparar-exe. Em HTML, ligue cada um à função equivalente do módulo certo.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 663 — `js/98-mini-juridico.js` (era `client/public/ferramentas/mini-juridico/index.html`, 110 linhas)
+### Passo 664 — `js/98-mini-juridico.js` (era `client/public/ferramentas/mini-juridico/index.html`, 112 linhas)
 
 ```text
 Crie js/98-mini-juridico.js. Ele faz: SK Jurídico HTML.
+No app original ele tinha estas funções/partes: desligar, rol.
 Ele usa o que já foi criado em: js/98-tema.js, js/98-ia.js, js/98-segredos.js, js/98-nuvem-embutida.js, js/98-nuvem-neon.js, js/98-conta-neon-embutida.js, js/98-conta-neon.js, js/98-reconhecer.js, js/98-online.js, js/98-nuvem.js, js/98-entrada.js, js/98-banco.js, js/98-saldo-comum.js, js/98-saldo.js, js/98-voz.js, js/98-internet.js, js/98-drive.js, js/98-importar.js, js/98-texto.js, js/98-regras.js, js/98-motor.js, js/98-processar.js, js/98-editor.js, js/98-docx.js, js/98-conversa.js, js/98-voz-conversa.js, js/98-clientes.js, js/98-bd.js, js/98-documentos.js, js/98-github.js, js/98-biblioteca.js, js/98-restaurar.js, js/98-previa-viva.js, js/98-playground-replit.js, js/98-codigos.js, js/98-ferramentas.js, js/98-config.js, js/98-receitas-prontas.js, js/98-receitas-leitor.js, js/98-receitas-guardar.js, js/98-terminal-pc.js, js/98-processar-abas.js, js/98-sk-backup.js, js/98-janela-pc.js (pelo APP).
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 664 — `js/98-banco-neon.js` (era `client/public/ferramentas/mini-sk/ferramentas/banco-neon.html`, 581 linhas)
+### Passo 665 — `js/98-banco-neon.js` (era `client/public/ferramentas/mini-sk/ferramentas/banco-neon.html`, 582 linhas)
 
 ```text
 Crie js/98-banco-neon.js. Ele faz: Banco de Dados (Neon) — 🗄 Banco de Dados (Neon) v27/11.
-No app original ele tinha estas funções/partes: vazio, quando, txtHtml, colunas, parse, pareceComando, media, deTabelas, detectar, formatoMarkdown, mostrarModelo, traduzir, listar, grade, cel, nomeSeguro, ver, baixar.
+No app original ele tinha estas funções/partes: desligar, rol, vazio, quando, txtHtml, colunas, parse, pareceComando, media, deTabelas, detectar, formatoMarkdown, mostrarModelo, traduzir, listar, grade, cel, nomeSeguro.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 665 — `js/98-analisador-v2.js` (era `client/public/ferramentas/mini-sk/ferramentas/cloud/analisador-v2.html`, 1482 linhas)
+### Passo 666 — `js/98-analisador-v2.js` (era `client/public/ferramentas/mini-sk/ferramentas/cloud/analisador-v2.html`, 1483 linhas)
 
 ```text
 Crie js/98-analisador-v2.js. Ele faz: Analisador Local de Projetos — V2 — Analisador Local de Projetos — V2.
-No app original ele tinha estas funções/partes: extension, normalize, setStatus, formatBytes, importFiles, renderFileList, openFile, updateEditorInfo, scheduleSave, saveProject, restoreProject, pasteCode, newFile, downloadCurrent, downloadBlob, createElement, heading, card.
+No app original ele tinha estas funções/partes: desligar, rol, extension, normalize, setStatus, formatBytes, importFiles, renderFileList, openFile, updateEditorInfo, scheduleSave, saveProject, restoreProject, pasteCode, newFile, downloadCurrent, downloadBlob, createElement.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 666 — `js/98-analisador.js` (era `client/public/ferramentas/mini-sk/ferramentas/cloud/analisador.html`, 1021 linhas)
+### Passo 667 — `js/98-analisador.js` (era `client/public/ferramentas/mini-sk/ferramentas/cloud/analisador.html`, 1022 linhas)
 
 ```text
 Crie js/98-analisador.js. Ele faz: Analisador de Projetos — 🔍 Analisador.
-No app original ele tinha estas funções/partes: setupEventListeners, mudarPagina, carregarPagina, renderUpload, renderAnalise, renderPreview, renderEstrutura, renderExportar, analisarProjeto, gerarEstrutura, visualizar, remover, copiarEstrutura, exportarZip, exportarJSON, abrirModalNomeProjeto, confirmarNomeProjeto, abrirModal.
+No app original ele tinha estas funções/partes: desligar, rol, setupEventListeners, mudarPagina, carregarPagina, renderUpload, renderAnalise, renderPreview, renderEstrutura, renderExportar, analisarProjeto, gerarEstrutura, visualizar, remover, copiarEstrutura, exportarZip, exportarJSON, abrirModalNomeProjeto.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 667 — `js/98-caca-sql.js` (era `client/public/ferramentas/mini-sk/ferramentas/cloud/caca-sql.html`, 337 linhas)
+### Passo 668 — `js/98-caca-sql.js` (era `client/public/ferramentas/mini-sk/ferramentas/cloud/caca-sql.html`, 338 linhas)
 
 ```text
 Crie js/98-caca-sql.js. Ele faz: 🔍 Caça Esquema SQL — 🔍 Caça Esquema SQL.
-No app original ele tinha estas funções/partes: processarZip, criarBloco, copiar, escapar, escaparHTML, mostrarStatus.
+No app original ele tinha estas funções/partes: desligar, rol, processarZip, criarBloco, copiar, escapar, escaparHTML, mostrarStatus.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 668 — `js/98-cofre-config.js` (era `client/public/ferramentas/mini-sk/ferramentas/cloud/cofre-config.html`, 636 linhas)
+### Passo 669 — `js/98-cofre-config.js` (era `client/public/ferramentas/mini-sk/ferramentas/cloud/cofre-config.html`, 637 linhas)
 
 ```text
 Crie js/98-cofre-config.js. Ele faz: ⚖️ Cofre de Configurações — 🔐 Cofre de Configurações.
-No app original ele tinha estas funções/partes: init, salvar, render, renderTabs, renderItems, renderStats, setAba, salvarAba, deletarAba, openModal, closeModal, preencherSelectAbas, salvarItem, editarItem, deletarItem, toggleOcultar, copiarValor, copiarExport.
+No app original ele tinha estas funções/partes: desligar, rol, init, salvar, render, renderTabs, renderItems, renderStats, setAba, salvarAba, deletarAba, openModal, closeModal, preencherSelectAbas, salvarItem, editarItem, deletarItem, toggleOcultar.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 669 — `js/98-colecionador-codigo.js` (era `client/public/ferramentas/mini-sk/ferramentas/cloud/colecionador-codigo.html`, 588 linhas)
+### Passo 670 — `js/98-colecionador-codigo.js` (era `client/public/ferramentas/mini-sk/ferramentas/cloud/colecionador-codigo.html`, 589 linhas)
 
 ```text
 Crie js/98-colecionador-codigo.js. Ele faz: Colecionador de Código — 📦 Colecionador de Código.
-No app original ele tinha estas funções/partes: adicionarArquivos, renderLista, remover, setModo, setP, lerArquivo, analisar, gerarCompleto, gerarRapido, gerarFuncoes, gerarMapa, extrairFuncoes, extrairEventos, extrairAPIs, extrairVariaveis, extrairSeletores, tentarDescreverFuncao, copiar.
+No app original ele tinha estas funções/partes: desligar, rol, adicionarArquivos, renderLista, remover, setModo, setP, lerArquivo, analisar, gerarCompleto, gerarRapido, gerarFuncoes, gerarMapa, extrairFuncoes, extrairEventos, extrairAPIs, extrairVariaveis, extrairSeletores.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 670 — `js/98-comandos-termux.js` (era `client/public/ferramentas/mini-sk/ferramentas/cloud/comandos-termux.html`, 307 linhas)
+### Passo 671 — `js/98-comandos-termux.js` (era `client/public/ferramentas/mini-sk/ferramentas/cloud/comandos-termux.html`, 308 linhas)
 
 ```text
 Crie js/98-comandos-termux.js. Ele faz: 📦 Banco de Comandos Termux — 📦 Banco de Comandos Termux.
-No app original ele tinha estas funções/partes: copiar, filtrar.
+No app original ele tinha estas funções/partes: desligar, rol, copiar, filtrar.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 671 — `js/98-conversor-imagem.js` (era `client/public/ferramentas/mini-sk/ferramentas/cloud/conversor-imagem.html`, 476 linhas)
+### Passo 672 — `js/98-conversor-imagem.js` (era `client/public/ferramentas/mini-sk/ferramentas/cloud/conversor-imagem.html`, 477 linhas)
 
 ```text
 Crie js/98-conversor-imagem.js. Ele faz: Conversor de Imagem Econômico — 🖼️ Conversor de Imagem Econômico.
-No app original ele tinha estas funções/partes: carregarImagem, setModo, processar, fazerOCR, fazerComprimir, setProgresso, copiarTexto, baixarImagem, limpar, formatBytes.
+No app original ele tinha estas funções/partes: desligar, rol, carregarImagem, setModo, processar, fazerOCR, fazerComprimir, setProgresso, copiarTexto, baixarImagem, limpar, formatBytes.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 672 — `js/98-desmontador-backup.js` (era `client/public/ferramentas/mini-sk/ferramentas/cloud/desmontador-backup.html`, 626 linhas)
+### Passo 673 — `js/98-desmontador-backup.js` (era `client/public/ferramentas/mini-sk/ferramentas/cloud/desmontador-backup.html`, 627 linhas)
 
 ```text
 Crie js/98-desmontador-backup.js. Ele faz: Restaurador Universal — ♻️ Restaurador Universal v21/11-A.
+No app original ele tinha estas funções/partes: desligar, rol.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 673 — `js/98-destravar-html.js` (era `client/public/ferramentas/mini-sk/ferramentas/cloud/destravar-html.html`, 195 linhas)
+### Passo 674 — `js/98-destravar-html.js` (era `client/public/ferramentas/mini-sk/ferramentas/cloud/destravar-html.html`, 195 linhas)
 
 ```text
 Crie js/98-destravar-html.js. Ele faz: 🔓 Destravar HTML — 🔓 Destravar HTML.
+No app original ele tinha estas funções/partes: desligar, rol.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 674 — `js/98-detector-api.js` (era `client/public/ferramentas/mini-sk/ferramentas/cloud/detector-api.html`, 659 linhas)
+### Passo 675 — `js/98-detector-api.js` (era `client/public/ferramentas/mini-sk/ferramentas/cloud/detector-api.html`, 660 linhas)
 
 ```text
 Crie js/98-detector-api.js. Ele faz: Detector e Corretor de API — 🔍 Detector de Problemas de API.
-No app original ele tinha estas funções/partes: analisarCodigo, mostrarResultados, corrigirUm, corrigirTudo, copiarResultado, analisarNovamente, limparTudo, escapeRegex, escapeHtml.
+No app original ele tinha estas funções/partes: desligar, rol, analisarCodigo, mostrarResultados, corrigirUm, corrigirTudo, copiarResultado, analisarNovamente, limparTudo, escapeRegex, escapeHtml.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 675 — `js/98-divisor-html.js` (era `client/public/ferramentas/mini-sk/ferramentas/cloud/divisor-html.html`, 718 linhas)
+### Passo 676 — `js/98-divisor-html.js` (era `client/public/ferramentas/mini-sk/ferramentas/cloud/divisor-html.html`, 719 linhas)
 
 ```text
 Crie js/98-divisor-html.js. Ele faz: Divisor de HTML — ✂️ Divisor de HTML Gigante.
-No app original ele tinha estas funções/partes: estimarPartes, setModo, setProgresso, dividir, dividirAuto, dividirSoCSS, dividirSoJS, dividirSecoes, dividirLinhas, dividirHTMLporSecoes, gerarIndex, mostrarResultado, verPreview, baixarUma, baixarTodas, baixarZip, gerarCabecalho, getIconeTipo.
+No app original ele tinha estas funções/partes: desligar, rol, estimarPartes, setModo, setProgresso, dividir, dividirAuto, dividirSoCSS, dividirSoJS, dividirSecoes, dividirLinhas, dividirHTMLporSecoes, gerarIndex, mostrarResultado, verPreview, baixarUma, baixarTodas, baixarZip.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 676 — `js/98-juntador-plus.js` (era `client/public/ferramentas/mini-sk/ferramentas/cloud/juntador-plus.html`, 335 linhas)
+### Passo 677 — `js/98-juntador-plus.js` (era `client/public/ferramentas/mini-sk/ferramentas/cloud/juntador-plus.html`, 337 linhas)
 
 ```text
 Crie js/98-juntador-plus.js. Ele faz: Juntador de Projetos — Plus — 🔧 Juntador de Projetos — Plus.
-No app original ele tinha estas funções/partes: esc, fmt, ICO, por, adicionar, render, log, pega, resolver, acha, b64, rola, opcoesCor, corrigir, semChiclete, diagnosticar, embutirPagina, abrir.
+No app original ele tinha estas funções/partes: desligar, rol, esc, fmt, ICO, por, adicionar, render, log, pega, resolver, acha, b64, rola, opcoesCor, corrigir, semChiclete, diagnosticar.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 677 — `js/98-juntador.js` (era `client/public/ferramentas/mini-sk/ferramentas/cloud/juntador.html`, 457 linhas)
+### Passo 678 — `js/98-juntador.js` (era `client/public/ferramentas/mini-sk/ferramentas/cloud/juntador.html`, 458 linhas)
 
 ```text
 Crie js/98-juntador.js. Ele faz: Juntador de Projetos HTML — 🔧 Juntador de Projetos HTML.
-No app original ele tinha estas funções/partes: adicionarArquivos, renderLista, remover, getIcone, getTipo, lerArquivo, addLog, juntar, baixar, copiarCodigo, limparTudo, formatBytes.
+No app original ele tinha estas funções/partes: desligar, rol, adicionarArquivos, renderLista, remover, getIcone, getTipo, lerArquivo, addLog, juntar, baixar, copiarCodigo, limparTudo, formatBytes.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 678 — `js/98-leitor-universal.js` (era `client/public/ferramentas/mini-sk/ferramentas/cloud/leitor-universal.html`, 1264 linhas)
+### Passo 679 — `js/98-leitor-universal.js` (era `client/public/ferramentas/mini-sk/ferramentas/cloud/leitor-universal.html`, 1265 linhas)
 
 ```text
 Crie js/98-leitor-universal.js. Ele faz: 📂 Leitor Universal de Arquivos — Leitor Universal de Arquivos.
-No app original ele tinha estas funções/partes: processFile, detectFormat, renderAll, renderAIStudio, renderMsg, renderChatGPT, renderMessages, renderGenericJSON, renderText, renderRaw, showTab, toggleConv, resetApp, esc, escJS, fmtDate, formatBytes, infoBox.
+No app original ele tinha estas funções/partes: desligar, rol, processFile, detectFormat, renderAll, renderAIStudio, renderMsg, renderChatGPT, renderMessages, renderGenericJSON, renderText, renderRaw, showTab, toggleConv, resetApp, esc, escJS, fmtDate.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 679 — `js/98-monica-guia.js` (era `client/public/ferramentas/mini-sk/ferramentas/cloud/monica-guia.html`, 345 linhas)
+### Passo 680 — `js/98-monica-guia.js` (era `client/public/ferramentas/mini-sk/ferramentas/cloud/monica-guia.html`, 346 linhas)
 
 ```text
 Crie js/98-monica-guia.js. Ele faz: API Monica — Guia Visual — 🤖 API Monica — Guia Visual.
-No app original ele tinha estas funções/partes: renderModelos, selecionarModelo, filtrar, atualizarSelectCalc, calcular, fmt, fmtBRL.
+No app original ele tinha estas funções/partes: desligar, rol, renderModelos, selecionarModelo, filtrar, atualizarSelectCalc, calcular, fmt, fmtBRL.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 680 — `js/98-monica-passo.js` (era `client/public/ferramentas/mini-sk/ferramentas/cloud/monica-passo.html`, 693 linhas)
+### Passo 681 — `js/98-monica-passo.js` (era `client/public/ferramentas/mini-sk/ferramentas/cloud/monica-passo.html`, 694 linhas)
 
 ```text
 Crie js/98-monica-passo.js. Ele faz: Guia Monica API - Passo a Passo — 🔑 Guia Monica API.
-No app original ele tinha estas funções/partes: trocarAba.
+No app original ele tinha estas funções/partes: desligar, rol, trocarAba.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 681 — `js/98-monta-projeto.js` (era `client/public/ferramentas/mini-sk/ferramentas/cloud/monta-projeto.html`, 341 linhas)
+### Passo 682 — `js/98-monta-projeto.js` (era `client/public/ferramentas/mini-sk/ferramentas/cloud/monta-projeto.html`, 343 linhas)
 
 ```text
 Crie js/98-monta-projeto.js. Ele faz: Monta Projeto — 🧩 Monta Projeto.
-No app original ele tinha estas funções/partes: esc, limpa, ehTexto, por, extrair, atual, pintar, mover, renomear, principal, resolver, refsDe, relatorio, b64, dataUrl, embutir, abrirPagina, juntar.
+No app original ele tinha estas funções/partes: desligar, rol, esc, limpa, ehTexto, por, extrair, atual, pintar, mover, renomear, principal, resolver, refsDe, relatorio, b64, dataUrl, embutir.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 682 — `js/98-montador-modulos.js` (era `client/public/ferramentas/mini-sk/ferramentas/cloud/montador-modulos.html`, 637 linhas)
+### Passo 683 — `js/98-montador-modulos.js` (era `client/public/ferramentas/mini-sk/ferramentas/cloud/montador-modulos.html`, 638 linhas)
 
 ```text
 Crie js/98-montador-modulos.js. Ele faz: 🧩 Montador de Módulos — PWA Jurídico — 🧩 Montador de Módulos PWA JURÍDICO — MAIKON CALDEIRA.
-No app original ele tinha estas funções/partes: getModules, setModules, getSelected, setSelected, showSection, showToast, saveModule, clearForm, renderModules, filterModules, deleteModule, copyModule, viewModule, editModule, renderBuildChecklist, toggleSelect, selectAll, deselectAll.
+No app original ele tinha estas funções/partes: desligar, rol, getModules, setModules, getSelected, setSelected, showSection, showToast, saveModule, clearForm, renderModules, filterModules, deleteModule, copyModule, viewModule, editModule, renderBuildChecklist, toggleSelect.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 683 — `js/98-oficina-processo.js` (era `client/public/ferramentas/mini-sk/ferramentas/cloud/oficina-processo.html`, 498 linhas)
+### Passo 684 — `js/98-oficina-processo.js` (era `client/public/ferramentas/mini-sk/ferramentas/cloud/oficina-processo.html`, 500 linhas)
 
 ```text
 Crie js/98-oficina-processo.js. Ele faz: Oficina SK — 📂 ' + e(titulo(r, nome)) + '.
-No app original ele tinha estas funções/partes: lerPdf, lerDocx, dataBr, escRe, trecho, organizar, limpar, titulo, paraIA, textoLimpo, paginaHtml, filtros, pintar, escolhidos, aplicar, escolher, abrir_pasta, garantir.
+No app original ele tinha estas funções/partes: desligar, rol, lerPdf, lerDocx, dataBr, escRe, trecho, organizar, limpar, titulo, paraIA, textoLimpo, paginaHtml, filtros, pintar, escolhidos, aplicar, escolher.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 684 — `js/98-procurar-substituir.js` (era `client/public/ferramentas/mini-sk/ferramentas/cloud/procurar-substituir.html`, 710 linhas)
+### Passo 685 — `js/98-procurar-substituir.js` (era `client/public/ferramentas/mini-sk/ferramentas/cloud/procurar-substituir.html`, 711 linhas)
 
 ```text
 Crie js/98-procurar-substituir.js. Ele faz: Procurar e Substituir — 🔍 Procurar e Substituir.
-No app original ele tinha estas funções/partes: trocarAba, preencherAtalho, contarOcorrencias, fazerSubstituicao, copiarResultado, copiarMulti, usarComoEntrada, limparTudo, adicionarPar, removerPar, fazerMultiplo, limparMultiplo, atualizarHistorico, limparHistorico, escapeRegex.
+No app original ele tinha estas funções/partes: desligar, rol, trocarAba, preencherAtalho, contarOcorrencias, fazerSubstituicao, copiarResultado, copiarMulti, usarComoEntrada, limparTudo, adicionarPar, removerPar, fazerMultiplo, limparMultiplo, atualizarHistorico, limparHistorico, escapeRegex.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 685 — `js/98-raio-x-pasta.js` (era `client/public/ferramentas/mini-sk/ferramentas/cloud/raio-x-pasta.html`, 236 linhas)
+### Passo 686 — `js/98-raio-x-pasta.js` (era `client/public/ferramentas/mini-sk/ferramentas/cloud/raio-x-pasta.html`, 238 linhas)
 
 ```text
 Crie js/98-raio-x-pasta.js. Ele faz: Raio-X da Pasta — 🗂 Raio-X da Pasta.
-No app original ele tinha estas funções/partes: esc, fmt, pausa, indiceZip, u64, bytesDe, SUSPEITO, montar, somar, linhaArq, pintar, baixar.
+No app original ele tinha estas funções/partes: desligar, rol, esc, fmt, pausa, indiceZip, u64, bytesDe, SUSPEITO, montar, somar, linhaArq, pintar, baixar.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 686 — `js/98-receitas-prontas.js` (era `client/public/ferramentas/mini-sk/ferramentas/cloud/receitas-prontas.html`, 32 linhas)
+### Passo 687 — `js/98-receitas-prontas.js` (era `client/public/ferramentas/mini-sk/ferramentas/cloud/receitas-prontas.html`, 34 linhas)
 
 ```text
 Crie js/98-receitas-prontas.js. Ele faz: Receitas Prontas — 📜 Receitas Prontas.
-No app original ele tinha estas funções/partes: escolher, abrir_pasta, garantir, limpar, trecho, data_br, pegar_projeto, linha_de, padrao, existe, sec, roda.
+No app original ele tinha estas funções/partes: desligar, rol, escolher, abrir_pasta, garantir, limpar, trecho, data_br, pegar_projeto, linha_de, padrao, existe, sec, roda.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 687 — `js/98-sem-chiclete.js` (era `client/public/ferramentas/mini-sk/ferramentas/cloud/sem-chiclete.html`, 206 linhas)
+### Passo 688 — `js/98-sem-chiclete.js` (era `client/public/ferramentas/mini-sk/ferramentas/cloud/sem-chiclete.html`, 208 linhas)
 
 ```text
 Crie js/98-sem-chiclete.js. Ele faz: Sem Chiclete — tira o esticar sem travar — 🫧 Sem Chiclete.
-No app original ele tinha estas funções/partes: rola, esc, analisar, consertar, pintar, baixar.
+No app original ele tinha estas funções/partes: desligar, rol, rola, esc, analisar, consertar, pintar, baixar.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 688 — `js/98-tsx-para-html.js` (era `client/public/ferramentas/mini-sk/ferramentas/cloud/tsx-para-html.html`, 254 linhas)
+### Passo 689 — `js/98-tsx-para-html.js` (era `client/public/ferramentas/mini-sk/ferramentas/cloud/tsx-para-html.html`, 256 linhas)
 
 ```text
 Crie js/98-tsx-para-html.js. Ele faz: TSX para HTML — ⚛️ TSX → HTML (teste).
-No app original ele tinha estas funções/partes: esc, norm, achar, resolver, ehPacote, pacoteDe, carregarBabel, b64, visita, useSk, createRoot, fazerMapa, usadas, montar, aviso, desc, pulo.
+No app original ele tinha estas funções/partes: desligar, rol, esc, norm, achar, resolver, ehPacote, pacoteDe, carregarBabel, b64, visita, useSk, createRoot, fazerMapa, usadas, montar, aviso, desc.
 O original usava as bibliotecas sk-mod:, react-dom, react, wouter: em HTML puro, use a versão de CDN (ou faça sem ela, se for simples).
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 689 — `js/98-dissecador.js` (era `client/public/ferramentas/mini-sk/ferramentas/dissecador.html`, 303 linhas)
+### Passo 690 — `js/98-dissecador.js` (era `client/public/ferramentas/mini-sk/ferramentas/dissecador.html`, 304 linhas)
 
 ```text
 Crie js/98-dissecador.js. Ele faz: 🔬 Dissecador de Código — 🔬 Dissecador de Código.
-No app original ele tinha estas funções/partes: aviso, baixar, tamanho, tipoDe, topoJ, abrirArquivo, abrirZip, carregar, gerarIndice, palavra, rastrear, dissecar, analisar, pintar, irPara, cabecalho, copiar, seguro.
+No app original ele tinha estas funções/partes: desligar, rol, aviso, baixar, tamanho, tipoDe, topoJ, abrirArquivo, abrirZip, carregar, gerarIndice, palavra, rastrear, dissecar, analisar, pintar, irPara, cabecalho.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 690 — `js/98-dividir-juntar.js` (era `client/public/ferramentas/mini-sk/ferramentas/dividir-juntar.html`, 201 linhas)
+### Passo 691 — `js/98-dividir-juntar.js` (era `client/public/ferramentas/mini-sk/ferramentas/dividir-juntar.html`, 202 linhas)
 
 ```text
 Crie js/98-dividir-juntar.js. Ele faz: ✂️ Dividir e Juntar — ✂️ Dividir e 🧩 Juntar.
-No app original ele tinha estas funções/partes: baixar, log, ext, b64, norm, lerProjeto, juntar, achar, dataUri, cssDentro, dividir, num.
+No app original ele tinha estas funções/partes: desligar, rol, baixar, log, ext, b64, norm, lerProjeto, juntar, achar, dataUri, cssDentro, dividir, num.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 691 — `js/98-laboratorio-visual.js` (era `client/public/ferramentas/mini-sk/ferramentas/laboratorio-visual.html`, 449 linhas)
+### Passo 692 — `js/98-laboratorio-visual.js` (era `client/public/ferramentas/mini-sk/ferramentas/laboratorio-visual.html`, 450 linhas)
 
 ```text
 Crie js/98-laboratorio-visual.js. Ele faz: 🎯 Tocar e mudar.
-No app original ele tinha estas funções/partes: esc, msg, nome, resumo, marcar, naFonte, noPalco, palco, textoLimpo, carregar, montarParaVer, ler, mostrar, destacar, tirarRealce, ligarToque, alvoDe, bloqueia.
+No app original ele tinha estas funções/partes: desligar, rol, esc, msg, nome, resumo, marcar, naFonte, noPalco, palco, textoLimpo, carregar, montarParaVer, ler, mostrar, destacar, tirarRealce, ligarToque.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 692 — `js/98-mapeador.js` (era `client/public/ferramentas/mini-sk/ferramentas/mapeador.html`, 400 linhas)
+### Passo 693 — `js/98-mapeador.js` (era `client/public/ferramentas/mini-sk/ferramentas/mapeador.html`, 401 linhas)
 
 ```text
 Crie js/98-mapeador.js. Ele faz: 🗺 Mapeador de Projeto.
-No app original ele tinha estas funções/partes: redimensionar, norm, dorme, abrir, lerAliases, tem, importsDe, ehLocal, resolver, classe, icone, cor, selo, montar, arrumar, aplicarFiltro, listar, chipLista.
+No app original ele tinha estas funções/partes: desligar, rol, redimensionar, norm, dorme, abrir, lerAliases, tem, importsDe, ehLocal, resolver, classe, icone, cor, selo, montar, arrumar, aplicarFiltro.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 693 — `js/98-meu-projeto.js` (era `client/public/ferramentas/mini-sk/ferramentas/meu-projeto.html`, 252 linhas)
+### Passo 694 — `js/98-meu-projeto.js` (era `client/public/ferramentas/mini-sk/ferramentas/meu-projeto.html`, 253 linhas)
 
 ```text
 Crie js/98-meu-projeto.js. Ele faz: 🚀 Meu Projeto — 🚀 Meu Projeto.
-No app original ele tinha estas funções/partes: aviso, baixar, copiar, abrirDB, todos, gravar, tirar, MODELO, proj, lembrar, ehBin, iniciar, pintarProjetos, importar, addBin, pintarArvore, pintarEditor, salvar.
+No app original ele tinha estas funções/partes: desligar, rol, aviso, baixar, copiar, abrirDB, todos, gravar, tirar, MODELO, proj, lembrar, ehBin, iniciar, pintarProjetos, importar, addBin, pintarArvore.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 694 — `js/98-passo-a-passo-neon.js` (era `client/public/ferramentas/mini-sk/ferramentas/passo-a-passo-neon.html`, 27 linhas)
+### Passo 695 — `js/98-passo-a-passo-neon.js` (era `client/public/ferramentas/mini-sk/ferramentas/passo-a-passo-neon.html`, 28 linhas)
 
 ```text
 Crie js/98-passo-a-passo-neon.js. Ele faz: Passo a passo do Neon — 📖 Ligar um projeto ao Neon (passo a passo).
+No app original ele tinha estas funções/partes: desligar, rol.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 695 — `js/98-mini-sk.js` (era `client/public/ferramentas/mini-sk/index.html`, 190 linhas)
+### Passo 696 — `js/98-mini-sk.js` (era `client/public/ferramentas/mini-sk/index.html`, 191 linhas)
 
 ```text
 Crie js/98-mini-sk.js. Ele faz: Mini SK.
@@ -7385,47 +7422,49 @@ Ele usa o que já foi criado em: js/98-00c-ferr-dentro.js, js/98-conta.js, js/98
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 696 — `js/98-montador-universal.js` (era `client/public/ferramentas/montador-universal.html`, 1011 linhas)
+### Passo 697 — `js/98-montador-universal.js` (era `client/public/ferramentas/montador-universal.html`, 1013 linhas)
 
 ```text
 Crie js/98-montador-universal.js. Ele faz: Montador Universal — 🧩 Montador Universal.
+No app original ele tinha estas funções/partes: desligar, rol.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 697 — `js/98-organizador.js` (era `client/public/ferramentas/organizador.html`, 558 linhas)
+### Passo 698 — `js/98-organizador.js` (era `client/public/ferramentas/organizador.html`, 560 linhas)
 
 ```text
 Crie js/98-organizador.js. Ele faz: Organizador de Documentos — 📑 Organizador de Documentos.
-No app original ele tinha estas funções/partes: esc, tipoDe, compDe, numDe, moedaPorData, lerPdf, organizar, deTexto, moldeDe, bate, aplicar, camposUsados, status, tudo, renderLinhas, escolherRegra, renderRegras, fmtComp.
+No app original ele tinha estas funções/partes: desligar, rol, esc, tipoDe, compDe, numDe, moedaPorData, lerPdf, organizar, deTexto, moldeDe, bate, aplicar, camposUsados, status, tudo, renderLinhas, escolherRegra.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 698 — `js/98-um-por-um.js` (era `client/public/ferramentas/um-por-um/index.html`, 51 linhas)
+### Passo 699 — `js/98-um-por-um.js` (era `client/public/ferramentas/um-por-um/index.html`, 53 linhas)
 
 ```text
 Crie js/98-um-por-um.js. Ele faz: SK Um por Um.
+No app original ele tinha estas funções/partes: desligar, rol.
 Ele usa o que já foi criado em: js/98-base.js, js/98-projeto.js, js/98-mapa.js, js/98-fatiar.js, js/98-voz-kit.js, js/98-ia.js, js/98-rascunho.js, js/98-molde.js, js/98-nuvem.js, js/98-converter.js, js/98-previa-viva.js, js/98-previa.js, js/98-terminal.js (pelo APP).
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 699 — `js/98-verificador-citacoes.js` (era `client/public/ferramentas/verificador-citacoes.html`, 256 linhas)
+### Passo 700 — `js/98-verificador-citacoes.js` (era `client/public/ferramentas/verificador-citacoes.html`, 258 linhas)
 
 ```text
 Crie js/98-verificador-citacoes.js. Ele faz: Verificador de Citações.
-No app original ele tinha estas funções/partes: esc, linksPara, numeroEstranho, cnjConfere, verificar, add, temLinkPerto, pintar, aviso, carregarScript, tenta, lerDocx, lerPdf, rodar.
+No app original ele tinha estas funções/partes: desligar, rol, esc, linksPara, numeroEstranho, cnjConfere, verificar, add, temLinkPerto, pintar, aviso, carregarScript, tenta, lerDocx, lerPdf, rodar.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 700 — `js/98-ollama.js` (era `client/public/ollama.html`, 121 linhas)
+### Passo 701 — `js/98-ollama.js` (era `client/public/ollama.html`, 123 linhas)
 
 ```text
 Crie js/98-ollama.js. Ele faz: 🦙 Ollama — SK Jurídico — 🦙 Ollama — IA grátis no seu aparelho.
-No app original ele tinha estas funções/partes: chamar, emUso, pintar, ocupado, ver.
+No app original ele tinha estas funções/partes: desligar, rol, chamar, emUso, pintar, ocupado, ver.
 Ele usa o que já foi criado em: js/98-plano-b.js (pelo APP).
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 701 — `js/98-chave-ajuda.js` (era `client/src/components/chave-ajuda.tsx`, 50 linhas)
+### Passo 702 — `js/98-chave-ajuda.js` (era `client/src/components/chave-ajuda.tsx`, 50 linhas)
 
 ```text
 Crie js/98-chave-ajuda.js. Ele é uma parte de tela do app.
@@ -7434,7 +7473,7 @@ O original usava as bibliotecas react: em HTML puro, use a versão de CDN (ou fa
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 702 — `js/98-ollama-card.js` (era `client/src/components/ollama-card.tsx`, 127 linhas)
+### Passo 703 — `js/98-ollama-card.js` (era `client/src/components/ollama-card.tsx`, 127 linhas)
 
 ```text
 Crie js/98-ollama-card.js. Ele faz: 🦙 Ollama — IA grátis no próprio computador (ou no Termux do celular), sem chave e sem internet. Liga, mostra os modelos, baixa um modelo leve e põe o jurídico para usar ele ("Chave Própria").
@@ -7443,7 +7482,7 @@ O original usava as bibliotecas react: em HTML puro, use a versão de CDN (ou fa
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 703 — `js/98-pwa-install.js` (era `client/src/components/pwa-install.tsx`, 72 linhas)
+### Passo 704 — `js/98-pwa-install.js` (era `client/src/components/pwa-install.tsx`, 72 linhas)
 
 ```text
 Crie js/98-pwa-install.js. Ele é uma parte de tela do app.
@@ -7452,7 +7491,7 @@ O original usava as bibliotecas react, lucide-react: em HTML puro, use a versão
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 704 — `js/98-theme-provider.js` (era `client/src/components/theme-provider.tsx`, 47 linhas)
+### Passo 705 — `js/98-theme-provider.js` (era `client/src/components/theme-provider.tsx`, 47 linhas)
 
 ```text
 Crie js/98-theme-provider.js. Ele é uma parte de tela do app.
@@ -7461,7 +7500,7 @@ O original usava as bibliotecas react: em HTML puro, use a versão de CDN (ou fa
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 705 — `js/98-theme-toggle.js` (era `client/src/components/theme-toggle.tsx`, 19 linhas)
+### Passo 706 — `js/98-theme-toggle.js` (era `client/src/components/theme-toggle.tsx`, 19 linhas)
 
 ```text
 Crie js/98-theme-toggle.js. Ele é uma parte de tela do app.
@@ -7470,7 +7509,7 @@ O original usava as bibliotecas lucide-react: em HTML puro, use a versão de CDN
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 706 — `js/98-tiptap-editor.js` (era `client/src/components/tiptap-editor.tsx`, 416 linhas)
+### Passo 707 — `js/98-tiptap-editor.js` (era `client/src/components/tiptap-editor.tsx`, 416 linhas)
 
 ```text
 Crie js/98-tiptap-editor.js. Ele é uma parte de tela do app.
@@ -7479,7 +7518,7 @@ O original usava as bibliotecas @tiptap/react, @tiptap/starter-kit, @tiptap/exte
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 707 — `js/98-accordion.js` (era `client/src/components/ui/accordion.tsx`, 56 linhas)
+### Passo 708 — `js/98-accordion.js` (era `client/src/components/ui/accordion.tsx`, 56 linhas)
 
 ```text
 Crie js/98-accordion.js. Ele é uma parte de tela do app.
@@ -7487,7 +7526,7 @@ O original usava as bibliotecas react, @radix-ui/react-accordion, lucide-react: 
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 708 — `js/98-alert-dialog.js` (era `client/src/components/ui/alert-dialog.tsx`, 140 linhas)
+### Passo 709 — `js/98-alert-dialog.js` (era `client/src/components/ui/alert-dialog.tsx`, 140 linhas)
 
 ```text
 Crie js/98-alert-dialog.js. Ele é uma parte de tela do app.
@@ -7496,7 +7535,7 @@ O original usava as bibliotecas react, @radix-ui/react-alert-dialog: em HTML pur
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 709 — `js/98-alert.js` (era `client/src/components/ui/alert.tsx`, 60 linhas)
+### Passo 710 — `js/98-alert.js` (era `client/src/components/ui/alert.tsx`, 60 linhas)
 
 ```text
 Crie js/98-alert.js. Ele é uma parte de tela do app.
@@ -7504,7 +7543,7 @@ O original usava as bibliotecas react, class-variance-authority: em HTML puro, u
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 710 — `js/98-aspect-ratio.js` (era `client/src/components/ui/aspect-ratio.tsx`, 6 linhas)
+### Passo 711 — `js/98-aspect-ratio.js` (era `client/src/components/ui/aspect-ratio.tsx`, 6 linhas)
 
 ```text
 Crie js/98-aspect-ratio.js. Ele é uma parte de tela do app.
@@ -7512,7 +7551,7 @@ O original usava as bibliotecas @radix-ui/react-aspect-ratio: em HTML puro, use 
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 711 — `js/98-avatar.js` (era `client/src/components/ui/avatar.tsx`, 51 linhas)
+### Passo 712 — `js/98-avatar.js` (era `client/src/components/ui/avatar.tsx`, 51 linhas)
 
 ```text
 Crie js/98-avatar.js. Ele é uma parte de tela do app.
@@ -7520,7 +7559,7 @@ O original usava as bibliotecas react, @radix-ui/react-avatar: em HTML puro, use
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 712 — `js/98-badge.js` (era `client/src/components/ui/badge.tsx`, 38 linhas)
+### Passo 713 — `js/98-badge.js` (era `client/src/components/ui/badge.tsx`, 38 linhas)
 
 ```text
 Crie js/98-badge.js. Ele é uma parte de tela do app.
@@ -7529,7 +7568,7 @@ O original usava as bibliotecas react, class-variance-authority: em HTML puro, u
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 713 — `js/98-breadcrumb.js` (era `client/src/components/ui/breadcrumb.tsx`, 116 linhas)
+### Passo 714 — `js/98-breadcrumb.js` (era `client/src/components/ui/breadcrumb.tsx`, 116 linhas)
 
 ```text
 Crie js/98-breadcrumb.js. Ele é uma parte de tela do app.
@@ -7538,7 +7577,7 @@ O original usava as bibliotecas react, @radix-ui/react-slot, lucide-react: em HT
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 714 — `js/98-button-group.js` (era `client/src/components/ui/button-group.tsx`, 84 linhas)
+### Passo 715 — `js/98-button-group.js` (era `client/src/components/ui/button-group.tsx`, 84 linhas)
 
 ```text
 Crie js/98-button-group.js. Ele é uma parte de tela do app.
@@ -7547,7 +7586,7 @@ O original usava as bibliotecas @radix-ui/react-slot, class-variance-authority: 
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 715 — `js/98-button.js` (era `client/src/components/ui/button.tsx`, 59 linhas)
+### Passo 716 — `js/98-button.js` (era `client/src/components/ui/button.tsx`, 59 linhas)
 
 ```text
 Crie js/98-button.js. Ele é uma parte de tela do app.
@@ -7555,7 +7594,7 @@ O original usava as bibliotecas react, @radix-ui/react-slot, class-variance-auth
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 716 — `js/98-calendar.js` (era `client/src/components/ui/calendar.tsx`, 214 linhas)
+### Passo 717 — `js/98-calendar.js` (era `client/src/components/ui/calendar.tsx`, 214 linhas)
 
 ```text
 Crie js/98-calendar.js. Ele é uma parte de tela do app.
@@ -7564,7 +7603,7 @@ O original usava as bibliotecas react, lucide-react, react-day-picker: em HTML p
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 717 — `js/98-card.js` (era `client/src/components/ui/card.tsx`, 77 linhas)
+### Passo 718 — `js/98-card.js` (era `client/src/components/ui/card.tsx`, 77 linhas)
 
 ```text
 Crie js/98-card.js. Ele é uma parte de tela do app.
@@ -7572,7 +7611,7 @@ O original usava as bibliotecas react: em HTML puro, use a versão de CDN (ou fa
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 718 — `js/98-carousel.js` (era `client/src/components/ui/carousel.tsx`, 261 linhas)
+### Passo 719 — `js/98-carousel.js` (era `client/src/components/ui/carousel.tsx`, 261 linhas)
 
 ```text
 Crie js/98-carousel.js. Ele é uma parte de tela do app.
@@ -7581,7 +7620,7 @@ O original usava as bibliotecas react, embla-carousel-react, lucide-react: em HT
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 719 — `js/98-chart.js` (era `client/src/components/ui/chart.tsx`, 368 linhas)
+### Passo 720 — `js/98-chart.js` (era `client/src/components/ui/chart.tsx`, 368 linhas)
 
 ```text
 Crie js/98-chart.js. Ele é uma parte de tela do app.
@@ -7590,7 +7629,7 @@ O original usava as bibliotecas react, recharts: em HTML puro, use a versão de 
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 720 — `js/98-checkbox.js` (era `client/src/components/ui/checkbox.tsx`, 29 linhas)
+### Passo 721 — `js/98-checkbox.js` (era `client/src/components/ui/checkbox.tsx`, 29 linhas)
 
 ```text
 Crie js/98-checkbox.js. Ele é uma parte de tela do app.
@@ -7598,7 +7637,7 @@ O original usava as bibliotecas react, @radix-ui/react-checkbox, lucide-react: e
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 721 — `js/98-collapsible.js` (era `client/src/components/ui/collapsible.tsx`, 12 linhas)
+### Passo 722 — `js/98-collapsible.js` (era `client/src/components/ui/collapsible.tsx`, 12 linhas)
 
 ```text
 Crie js/98-collapsible.js. Ele é uma parte de tela do app.
@@ -7606,7 +7645,7 @@ O original usava as bibliotecas @radix-ui/react-collapsible: em HTML puro, use a
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 722 — `js/98-command.js` (era `client/src/components/ui/command.tsx`, 154 linhas)
+### Passo 723 — `js/98-command.js` (era `client/src/components/ui/command.tsx`, 154 linhas)
 
 ```text
 Crie js/98-command.js. Ele é uma parte de tela do app.
@@ -7615,7 +7654,7 @@ O original usava as bibliotecas react, @radix-ui/react-dialog, cmdk, lucide-reac
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 723 — `js/98-context-menu.js` (era `client/src/components/ui/context-menu.tsx`, 199 linhas)
+### Passo 724 — `js/98-context-menu.js` (era `client/src/components/ui/context-menu.tsx`, 199 linhas)
 
 ```text
 Crie js/98-context-menu.js. Ele é uma parte de tela do app.
@@ -7624,7 +7663,7 @@ O original usava as bibliotecas react, @radix-ui/react-context-menu, lucide-reac
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 724 — `js/98-dialog.js` (era `client/src/components/ui/dialog.tsx`, 121 linhas)
+### Passo 725 — `js/98-dialog.js` (era `client/src/components/ui/dialog.tsx`, 121 linhas)
 
 ```text
 Crie js/98-dialog.js. Ele é uma parte de tela do app.
@@ -7633,7 +7672,7 @@ O original usava as bibliotecas react, @radix-ui/react-dialog, lucide-react: em 
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 725 — `js/98-drawer.js` (era `client/src/components/ui/drawer.tsx`, 117 linhas)
+### Passo 726 — `js/98-drawer.js` (era `client/src/components/ui/drawer.tsx`, 117 linhas)
 
 ```text
 Crie js/98-drawer.js. Ele é uma parte de tela do app.
@@ -7642,7 +7681,7 @@ O original usava as bibliotecas react, vaul: em HTML puro, use a versão de CDN 
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 726 — `js/98-dropdown-menu.js` (era `client/src/components/ui/dropdown-menu.tsx`, 202 linhas)
+### Passo 727 — `js/98-dropdown-menu.js` (era `client/src/components/ui/dropdown-menu.tsx`, 202 linhas)
 
 ```text
 Crie js/98-dropdown-menu.js. Ele é uma parte de tela do app.
@@ -7651,7 +7690,7 @@ O original usava as bibliotecas react, @radix-ui/react-dropdown-menu, lucide-rea
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 727 — `js/98-empty.js` (era `client/src/components/ui/empty.tsx`, 105 linhas)
+### Passo 728 — `js/98-empty.js` (era `client/src/components/ui/empty.tsx`, 105 linhas)
 
 ```text
 Crie js/98-empty.js. Ele é uma parte de tela do app.
@@ -7660,7 +7699,7 @@ O original usava as bibliotecas class-variance-authority: em HTML puro, use a ve
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 728 — `js/98-field.js` (era `client/src/components/ui/field.tsx`, 245 linhas)
+### Passo 729 — `js/98-field.js` (era `client/src/components/ui/field.tsx`, 245 linhas)
 
 ```text
 Crie js/98-field.js. Ele é uma parte de tela do app.
@@ -7669,7 +7708,7 @@ O original usava as bibliotecas react, class-variance-authority: em HTML puro, u
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 729 — `js/98-form.js` (era `client/src/components/ui/form.tsx`, 177 linhas)
+### Passo 730 — `js/98-form.js` (era `client/src/components/ui/form.tsx`, 177 linhas)
 
 ```text
 Crie js/98-form.js. Ele é uma parte de tela do app.
@@ -7678,7 +7717,7 @@ O original usava as bibliotecas react, @radix-ui/react-label, @radix-ui/react-sl
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 730 — `js/98-hover-card.js` (era `client/src/components/ui/hover-card.tsx`, 28 linhas)
+### Passo 731 — `js/98-hover-card.js` (era `client/src/components/ui/hover-card.tsx`, 28 linhas)
 
 ```text
 Crie js/98-hover-card.js. Ele é uma parte de tela do app.
@@ -7686,7 +7725,7 @@ O original usava as bibliotecas react, @radix-ui/react-hover-card: em HTML puro,
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 731 — `js/98-input-group.js` (era `client/src/components/ui/input-group.tsx`, 169 linhas)
+### Passo 732 — `js/98-input-group.js` (era `client/src/components/ui/input-group.tsx`, 169 linhas)
 
 ```text
 Crie js/98-input-group.js. Ele é uma parte de tela do app.
@@ -7695,7 +7734,7 @@ O original usava as bibliotecas react, class-variance-authority: em HTML puro, u
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 732 — `js/98-input-otp.js` (era `client/src/components/ui/input-otp.tsx`, 70 linhas)
+### Passo 733 — `js/98-input-otp.js` (era `client/src/components/ui/input-otp.tsx`, 70 linhas)
 
 ```text
 Crie js/98-input-otp.js. Ele é uma parte de tela do app.
@@ -7703,7 +7742,7 @@ O original usava as bibliotecas react, input-otp, lucide-react: em HTML puro, us
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 733 — `js/98-input.js` (era `client/src/components/ui/input.tsx`, 23 linhas)
+### Passo 734 — `js/98-input.js` (era `client/src/components/ui/input.tsx`, 23 linhas)
 
 ```text
 Crie js/98-input.js. Ele é uma parte de tela do app.
@@ -7711,7 +7750,7 @@ O original usava as bibliotecas react: em HTML puro, use a versão de CDN (ou fa
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 734 — `js/98-item.js` (era `client/src/components/ui/item.tsx`, 194 linhas)
+### Passo 735 — `js/98-item.js` (era `client/src/components/ui/item.tsx`, 194 linhas)
 
 ```text
 Crie js/98-item.js. Ele é uma parte de tela do app.
@@ -7720,7 +7759,7 @@ O original usava as bibliotecas react, @radix-ui/react-slot, class-variance-auth
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 735 — `js/98-kbd.js` (era `client/src/components/ui/kbd.tsx`, 29 linhas)
+### Passo 736 — `js/98-kbd.js` (era `client/src/components/ui/kbd.tsx`, 29 linhas)
 
 ```text
 Crie js/98-kbd.js. Ele é uma parte de tela do app.
@@ -7728,7 +7767,7 @@ No app original ele tinha estas funções/partes: Kbd, KbdGroup.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 736 — `js/98-label.js` (era `client/src/components/ui/label.tsx`, 27 linhas)
+### Passo 737 — `js/98-label.js` (era `client/src/components/ui/label.tsx`, 27 linhas)
 
 ```text
 Crie js/98-label.js. Ele é uma parte de tela do app.
@@ -7736,7 +7775,7 @@ O original usava as bibliotecas react, @radix-ui/react-label, class-variance-aut
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 737 — `js/98-menubar.js` (era `client/src/components/ui/menubar.tsx`, 255 linhas)
+### Passo 738 — `js/98-menubar.js` (era `client/src/components/ui/menubar.tsx`, 255 linhas)
 
 ```text
 Crie js/98-menubar.js. Ele é uma parte de tela do app.
@@ -7745,7 +7784,7 @@ O original usava as bibliotecas react, @radix-ui/react-menubar, lucide-react: em
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 738 — `js/98-navigation-menu.js` (era `client/src/components/ui/navigation-menu.tsx`, 129 linhas)
+### Passo 739 — `js/98-navigation-menu.js` (era `client/src/components/ui/navigation-menu.tsx`, 129 linhas)
 
 ```text
 Crie js/98-navigation-menu.js. Ele é uma parte de tela do app.
@@ -7753,7 +7792,7 @@ O original usava as bibliotecas react, @radix-ui/react-navigation-menu, class-va
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 739 — `js/98-pagination.js` (era `client/src/components/ui/pagination.tsx`, 118 linhas)
+### Passo 740 — `js/98-pagination.js` (era `client/src/components/ui/pagination.tsx`, 118 linhas)
 
 ```text
 Crie js/98-pagination.js. Ele é uma parte de tela do app.
@@ -7762,7 +7801,7 @@ O original usava as bibliotecas react, lucide-react: em HTML puro, use a versão
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 740 — `js/98-popover.js` (era `client/src/components/ui/popover.tsx`, 32 linhas)
+### Passo 741 — `js/98-popover.js` (era `client/src/components/ui/popover.tsx`, 32 linhas)
 
 ```text
 Crie js/98-popover.js. Ele é uma parte de tela do app.
@@ -7770,7 +7809,7 @@ O original usava as bibliotecas react, @radix-ui/react-popover: em HTML puro, us
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 741 — `js/98-progress.js` (era `client/src/components/ui/progress.tsx`, 29 linhas)
+### Passo 742 — `js/98-progress.js` (era `client/src/components/ui/progress.tsx`, 29 linhas)
 
 ```text
 Crie js/98-progress.js. Ele é uma parte de tela do app.
@@ -7778,7 +7817,7 @@ O original usava as bibliotecas react, @radix-ui/react-progress: em HTML puro, u
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 742 — `js/98-radio-group.js` (era `client/src/components/ui/radio-group.tsx`, 43 linhas)
+### Passo 743 — `js/98-radio-group.js` (era `client/src/components/ui/radio-group.tsx`, 43 linhas)
 
 ```text
 Crie js/98-radio-group.js. Ele é uma parte de tela do app.
@@ -7786,7 +7825,7 @@ O original usava as bibliotecas react, @radix-ui/react-radio-group, lucide-react
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 743 — `js/98-resizable.js` (era `client/src/components/ui/resizable.tsx`, 46 linhas)
+### Passo 744 — `js/98-resizable.js` (era `client/src/components/ui/resizable.tsx`, 46 linhas)
 
 ```text
 Crie js/98-resizable.js. Ele é uma parte de tela do app.
@@ -7795,7 +7834,7 @@ O original usava as bibliotecas lucide-react, react-resizable-panels: em HTML pu
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 744 — `js/98-scroll-area.js` (era `client/src/components/ui/scroll-area.tsx`, 47 linhas)
+### Passo 745 — `js/98-scroll-area.js` (era `client/src/components/ui/scroll-area.tsx`, 47 linhas)
 
 ```text
 Crie js/98-scroll-area.js. Ele é uma parte de tela do app.
@@ -7803,7 +7842,7 @@ O original usava as bibliotecas react, @radix-ui/react-scroll-area: em HTML puro
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 745 — `js/98-select.js` (era `client/src/components/ui/select.tsx`, 160 linhas)
+### Passo 746 — `js/98-select.js` (era `client/src/components/ui/select.tsx`, 160 linhas)
 
 ```text
 Crie js/98-select.js. Ele é uma parte de tela do app.
@@ -7811,7 +7850,7 @@ O original usava as bibliotecas react, @radix-ui/react-select, lucide-react: em 
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 746 — `js/98-separator.js` (era `client/src/components/ui/separator.tsx`, 30 linhas)
+### Passo 747 — `js/98-separator.js` (era `client/src/components/ui/separator.tsx`, 30 linhas)
 
 ```text
 Crie js/98-separator.js. Ele é uma parte de tela do app.
@@ -7819,7 +7858,7 @@ O original usava as bibliotecas react, @radix-ui/react-separator: em HTML puro, 
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 747 — `js/98-sheet.js` (era `client/src/components/ui/sheet.tsx`, 141 linhas)
+### Passo 748 — `js/98-sheet.js` (era `client/src/components/ui/sheet.tsx`, 141 linhas)
 
 ```text
 Crie js/98-sheet.js. Ele é uma parte de tela do app.
@@ -7828,7 +7867,7 @@ O original usava as bibliotecas react, @radix-ui/react-dialog, class-variance-au
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 748 — `js/98-sidebar.js` (era `client/src/components/ui/sidebar.tsx`, 728 linhas)
+### Passo 749 — `js/98-sidebar.js` (era `client/src/components/ui/sidebar.tsx`, 728 linhas)
 
 ```text
 Crie js/98-sidebar.js. Ele é uma parte de tela do app.
@@ -7837,7 +7876,7 @@ O original usava as bibliotecas react, @radix-ui/react-slot, class-variance-auth
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 749 — `js/98-skeleton.js` (era `client/src/components/ui/skeleton.tsx`, 16 linhas)
+### Passo 750 — `js/98-skeleton.js` (era `client/src/components/ui/skeleton.tsx`, 16 linhas)
 
 ```text
 Crie js/98-skeleton.js. Ele é uma parte de tela do app.
@@ -7845,7 +7884,7 @@ No app original ele tinha estas funções/partes: Skeleton.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 750 — `js/98-slider.js` (era `client/src/components/ui/slider.tsx`, 27 linhas)
+### Passo 751 — `js/98-slider.js` (era `client/src/components/ui/slider.tsx`, 27 linhas)
 
 ```text
 Crie js/98-slider.js. Ele é uma parte de tela do app.
@@ -7853,7 +7892,7 @@ O original usava as bibliotecas react, @radix-ui/react-slider: em HTML puro, use
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 751 — `js/98-sonner.js` (era `client/src/components/ui/sonner.tsx`, 32 linhas)
+### Passo 752 — `js/98-sonner.js` (era `client/src/components/ui/sonner.tsx`, 32 linhas)
 
 ```text
 Crie js/98-sonner.js. Ele é uma parte de tela do app.
@@ -7862,7 +7901,7 @@ O original usava as bibliotecas next-themes, sonner: em HTML puro, use a versão
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 752 — `js/98-spinner.js` (era `client/src/components/ui/spinner.tsx`, 17 linhas)
+### Passo 753 — `js/98-spinner.js` (era `client/src/components/ui/spinner.tsx`, 17 linhas)
 
 ```text
 Crie js/98-spinner.js. Ele é uma parte de tela do app.
@@ -7871,7 +7910,7 @@ O original usava as bibliotecas lucide-react: em HTML puro, use a versão de CDN
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 753 — `js/98-switch.js` (era `client/src/components/ui/switch.tsx`, 28 linhas)
+### Passo 754 — `js/98-switch.js` (era `client/src/components/ui/switch.tsx`, 28 linhas)
 
 ```text
 Crie js/98-switch.js. Ele é uma parte de tela do app.
@@ -7879,7 +7918,7 @@ O original usava as bibliotecas react, @radix-ui/react-switch: em HTML puro, use
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 754 — `js/98-table.js` (era `client/src/components/ui/table.tsx`, 121 linhas)
+### Passo 755 — `js/98-table.js` (era `client/src/components/ui/table.tsx`, 121 linhas)
 
 ```text
 Crie js/98-table.js. Ele é uma parte de tela do app.
@@ -7887,7 +7926,7 @@ O original usava as bibliotecas react: em HTML puro, use a versão de CDN (ou fa
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 755 — `js/98-tabs.js` (era `client/src/components/ui/tabs.tsx`, 54 linhas)
+### Passo 756 — `js/98-tabs.js` (era `client/src/components/ui/tabs.tsx`, 54 linhas)
 
 ```text
 Crie js/98-tabs.js. Ele é uma parte de tela do app.
@@ -7895,7 +7934,7 @@ O original usava as bibliotecas react, @radix-ui/react-tabs: em HTML puro, use a
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 756 — `js/98-textarea.js` (era `client/src/components/ui/textarea.tsx`, 23 linhas)
+### Passo 757 — `js/98-textarea.js` (era `client/src/components/ui/textarea.tsx`, 23 linhas)
 
 ```text
 Crie js/98-textarea.js. Ele é uma parte de tela do app.
@@ -7903,7 +7942,7 @@ O original usava as bibliotecas react: em HTML puro, use a versão de CDN (ou fa
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 757 — `js/98-toast.js` (era `client/src/components/ui/toast.tsx`, 128 linhas)
+### Passo 758 — `js/98-toast.js` (era `client/src/components/ui/toast.tsx`, 128 linhas)
 
 ```text
 Crie js/98-toast.js. Ele é uma parte de tela do app.
@@ -7911,7 +7950,7 @@ O original usava as bibliotecas react, @radix-ui/react-toast, class-variance-aut
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 758 — `js/98-toaster.js` (era `client/src/components/ui/toaster.tsx`, 34 linhas)
+### Passo 759 — `js/98-toaster.js` (era `client/src/components/ui/toaster.tsx`, 34 linhas)
 
 ```text
 Crie js/98-toaster.js. Ele é uma parte de tela do app.
@@ -7919,7 +7958,7 @@ No app original ele tinha estas funções/partes: Toaster.
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 759 — `js/98-toggle-group.js` (era `client/src/components/ui/toggle-group.tsx`, 62 linhas)
+### Passo 760 — `js/98-toggle-group.js` (era `client/src/components/ui/toggle-group.tsx`, 62 linhas)
 
 ```text
 Crie js/98-toggle-group.js. Ele é uma parte de tela do app.
@@ -7927,7 +7966,7 @@ O original usava as bibliotecas react, @radix-ui/react-toggle-group, class-varia
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 760 — `js/98-toggle.js` (era `client/src/components/ui/toggle.tsx`, 44 linhas)
+### Passo 761 — `js/98-toggle.js` (era `client/src/components/ui/toggle.tsx`, 44 linhas)
 
 ```text
 Crie js/98-toggle.js. Ele é uma parte de tela do app.
@@ -7935,7 +7974,7 @@ O original usava as bibliotecas react, @radix-ui/react-toggle, class-variance-au
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 761 — `js/98-tooltip.js` (era `client/src/components/ui/tooltip.tsx`, 33 linhas)
+### Passo 762 — `js/98-tooltip.js` (era `client/src/components/ui/tooltip.tsx`, 33 linhas)
 
 ```text
 Crie js/98-tooltip.js. Ele é uma parte de tela do app.
@@ -7943,7 +7982,7 @@ O original usava as bibliotecas react, @radix-ui/react-tooltip: em HTML puro, us
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 762 — `js/98-admin.js` (era `client/src/pages/admin.tsx`, 384 linhas)
+### Passo 763 — `js/98-admin.js` (era `client/src/pages/admin.tsx`, 384 linhas)
 
 ```text
 Crie js/98-admin.js. Ele é uma parte de tela do app.
@@ -7953,7 +7992,7 @@ Ele chamava estes endereços: ${API}/settings/app-info, ${API}/settings/db-statu
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 763 — `js/98-assinatura.js` (era `client/src/pages/assinatura.tsx`, 361 linhas)
+### Passo 764 — `js/98-assinatura.js` (era `client/src/pages/assinatura.tsx`, 361 linhas)
 
 ```text
 Crie js/98-assinatura.js. Ele é uma parte de tela do app.
@@ -7963,7 +8002,7 @@ Ele chamava estes endereços: ${API}/assinatura/config/status, ${API}/assinatura
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 764 — `js/98-auditoria-financeira.js` (era `client/src/pages/auditoria-financeira.tsx`, 25 linhas)
+### Passo 765 — `js/98-auditoria-financeira.js` (era `client/src/pages/auditoria-financeira.tsx`, 25 linhas)
 
 ```text
 Crie js/98-auditoria-financeira.js. Ele é uma parte de tela do app.
@@ -7972,7 +8011,7 @@ O original usava as bibliotecas wouter, lucide-react: em HTML puro, use a versã
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 765 — `js/98-codigo.js` (era `client/src/pages/codigo.tsx`, 990 linhas)
+### Passo 766 — `js/98-codigo.js` (era `client/src/pages/codigo.tsx`, 990 linhas)
 
 ```text
 Crie js/98-codigo.js. Ele é uma parte de tela do app.
@@ -7982,7 +8021,7 @@ Ele chamava estes endereços: /api/tts, /api/code-assistant. Em HTML, ligue cada
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 766 — `js/98-colaborativo.js` (era `client/src/pages/colaborativo.tsx`, 450 linhas)
+### Passo 767 — `js/98-colaborativo.js` (era `client/src/pages/colaborativo.tsx`, 450 linhas)
 
 ```text
 Crie js/98-colaborativo.js. Ele faz: SK Jurídico v1.6.0 — Modo Colaborativo Múltiplos advogados editam o mesmo documento em tempo real via SSE + REST.
@@ -7992,7 +8031,7 @@ Ele chamava estes endereços: ${API}/collab/rooms, ${API}/collab/rooms/${roomId}
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 767 — `js/98-comparador-juridico.js` (era `client/src/pages/comparador-juridico.tsx`, 25 linhas)
+### Passo 768 — `js/98-comparador-juridico.js` (era `client/src/pages/comparador-juridico.tsx`, 25 linhas)
 
 ```text
 Crie js/98-comparador-juridico.js. Ele é uma parte de tela do app.
@@ -8001,7 +8040,7 @@ O original usava as bibliotecas wouter, lucide-react: em HTML puro, use a versã
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 768 — `js/98-comunicacoes-cnj.js` (era `client/src/pages/comunicacoes-cnj.tsx`, 403 linhas)
+### Passo 769 — `js/98-comunicacoes-cnj.js` (era `client/src/pages/comunicacoes-cnj.tsx`, 403 linhas)
 
 ```text
 Crie js/98-comunicacoes-cnj.js. Ele é uma parte de tela do app.
@@ -8011,7 +8050,7 @@ Ele chamava estes endereços: https://comunicaapi.pje.jus.br/api/v1/comunicacao?
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 769 — `js/98-configuracoes.js` (era `client/src/pages/configuracoes.tsx`, 1586 linhas)
+### Passo 770 — `js/98-configuracoes.js` (era `client/src/pages/configuracoes.tsx`, 1586 linhas)
 
 ```text
 Crie js/98-configuracoes.js. Ele é uma parte de tela do app.
@@ -8021,7 +8060,7 @@ Ele chamava estes endereços: ${API}/settings/ai-config, ${API}/settings/system-
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 770 — `js/98-consulta-corporativo.js` (era `client/src/pages/consulta-corporativo.tsx`, 479 linhas)
+### Passo 771 — `js/98-consulta-corporativo.js` (era `client/src/pages/consulta-corporativo.tsx`, 479 linhas)
 
 ```text
 Crie js/98-consulta-corporativo.js. Ele é uma parte de tela do app.
@@ -8031,7 +8070,7 @@ Ele chamava estes endereços: /api/corporativo/advogado/cpf/${cpfClean}, /api/co
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 771 — `js/98-consulta-pdpj.js` (era `client/src/pages/consulta-pdpj.tsx`, 671 linhas)
+### Passo 772 — `js/98-consulta-pdpj.js` (era `client/src/pages/consulta-pdpj.tsx`, 671 linhas)
 
 ```text
 Crie js/98-consulta-pdpj.js. Ele é uma parte de tela do app.
@@ -8041,7 +8080,7 @@ Ele chamava estes endereços: /api/pdpj/status, /api/pdpj/test-connection, /api/
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 772 — `js/98-consulta-processual.js` (era `client/src/pages/consulta-processual.tsx`, 656 linhas)
+### Passo 773 — `js/98-consulta-processual.js` (era `client/src/pages/consulta-processual.tsx`, 656 linhas)
 
 ```text
 Crie js/98-consulta-processual.js. Ele é uma parte de tela do app.
@@ -8051,7 +8090,7 @@ Ele chamava estes endereços: /api/datajud/consulta, /api/datajud/consulta-oab. 
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 773 — `js/98-ementas.js` (era `client/src/pages/ementas.tsx`, 152 linhas)
+### Passo 774 — `js/98-ementas.js` (era `client/src/pages/ementas.tsx`, 152 linhas)
 
 ```text
 Crie js/98-ementas.js. Ele é uma parte de tela do app.
@@ -8061,7 +8100,7 @@ Ele chamava estes endereços: ${API}/ementas, ${API}/ementas/${id}. Em HTML, lig
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 774 — `js/98-escritorio.js` (era `client/src/pages/escritorio.tsx`, 359 linhas)
+### Passo 775 — `js/98-escritorio.js` (era `client/src/pages/escritorio.tsx`, 359 linhas)
 
 ```text
 Crie js/98-escritorio.js. Ele é uma parte de tela do app.
@@ -8071,7 +8110,7 @@ Ele chamava estes endereços: ${API}/auth/escritorio/check, ${API}/auth/escritor
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 775 — `js/98-ferramentas.js` (era `client/src/pages/ferramentas.tsx`, 80 linhas)
+### Passo 776 — `js/98-ferramentas.js` (era `client/src/pages/ferramentas.tsx`, 80 linhas)
 
 ```text
 Crie js/98-ferramentas.js. Ele é uma parte de tela do app.
@@ -8080,7 +8119,7 @@ O original usava as bibliotecas wouter, lucide-react: em HTML puro, use a versã
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 776 — `js/98-filtrador.js` (era `client/src/pages/filtrador.tsx`, 732 linhas)
+### Passo 777 — `js/98-filtrador.js` (era `client/src/pages/filtrador.tsx`, 732 linhas)
 
 ```text
 Crie js/98-filtrador.js. Ele é uma parte de tela do app.
@@ -8089,7 +8128,7 @@ O original usava as bibliotecas react, wouter, lucide-react, mammoth, pdfjs-dist
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 777 — `js/98-historico.js` (era `client/src/pages/historico.tsx`, 137 linhas)
+### Passo 778 — `js/98-historico.js` (era `client/src/pages/historico.tsx`, 137 linhas)
 
 ```text
 Crie js/98-historico.js. Ele é uma parte de tela do app.
@@ -8099,7 +8138,7 @@ Ele chamava estes endereços: ${API}/ai-history, ${API}/ai-history/${id}. Em HTM
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 778 — `js/98-jurisprudencia.js` (era `client/src/pages/jurisprudencia.tsx`, 3837 linhas)
+### Passo 779 — `js/98-jurisprudencia.js` (era `client/src/pages/jurisprudencia.tsx`, 3837 linhas)
 
 ```text
 Crie js/98-jurisprudencia.js. Ele é uma parte de tela do app.
@@ -8109,7 +8148,7 @@ Ele chamava estes endereços: /api/tts, /api/doc-templates/upload-docx, /api/exp
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 779 — `js/98-legal-assistant.js` (era `client/src/pages/legal-assistant.tsx`, 5432 linhas)
+### Passo 780 — `js/98-legal-assistant.js` (era `client/src/pages/legal-assistant.tsx`, 5432 linhas)
 
 ```text
 Crie js/98-legal-assistant.js. Ele é uma parte de tela do app.
@@ -8119,7 +8158,7 @@ Ele chamava estes endereços: /api/demo-key-status, /api/demo-key-config, /api/t
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 780 — `js/98-login.js` (era `client/src/pages/login.tsx`, 105 linhas)
+### Passo 781 — `js/98-login.js` (era `client/src/pages/login.tsx`, 105 linhas)
 
 ```text
 Crie js/98-login.js. Ele é uma parte de tela do app.
@@ -8129,7 +8168,7 @@ Ele chamava estes endereços: /api/auth/login. Em HTML, ligue cada um à funçã
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 781 — `js/98-not-found.js` (era `client/src/pages/not-found.tsx`, 33 linhas)
+### Passo 782 — `js/98-not-found.js` (era `client/src/pages/not-found.tsx`, 33 linhas)
 
 ```text
 Crie js/98-not-found.js. Ele é uma parte de tela do app.
@@ -8138,7 +8177,7 @@ O original usava as bibliotecas lucide-react, wouter: em HTML puro, use a versã
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 782 — `js/98-painel-processos.js` (era `client/src/pages/painel-processos.tsx`, 758 linhas)
+### Passo 783 — `js/98-painel-processos.js` (era `client/src/pages/painel-processos.tsx`, 758 linhas)
 
 ```text
 Crie js/98-painel-processos.js. Ele é uma parte de tela do app.
@@ -8148,7 +8187,7 @@ Ele chamava estes endereços: /api/datajud/consulta-oab, /api/datajud/consulta. 
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 783 — `js/98-pje.js` (era `client/src/pages/pje.tsx`, 292 linhas)
+### Passo 784 — `js/98-pje.js` (era `client/src/pages/pje.tsx`, 292 linhas)
 
 ```text
 Crie js/98-pje.js. Ele é uma parte de tela do app.
@@ -8158,7 +8197,7 @@ Ele chamava estes endereços: ${API}/pje/tribunais, ${API}/pje/config/status, ${
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 784 — `js/98-playground.js` (era `client/src/pages/playground.tsx`, 1505 linhas)
+### Passo 785 — `js/98-playground.js` (era `client/src/pages/playground.tsx`, 1505 linhas)
 
 ```text
 Crie js/98-playground.js. Ele é uma parte de tela do app.
@@ -8168,7 +8207,7 @@ Ele chamava estes endereços: /api/code/run. Em HTML, ligue cada um à função 
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 785 — `js/98-prazos.js` (era `client/src/pages/prazos.tsx`, 392 linhas)
+### Passo 786 — `js/98-prazos.js` (era `client/src/pages/prazos.tsx`, 392 linhas)
 
 ```text
 Crie js/98-prazos.js. Ele é uma parte de tela do app.
@@ -8178,7 +8217,7 @@ Ele chamava estes endereços: ${API}/prazos, ${API}/prazos/fcm/token, ${API}/pra
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 786 — `js/98-previdenciario.js` (era `client/src/pages/previdenciario.tsx`, 770 linhas)
+### Passo 787 — `js/98-previdenciario.js` (era `client/src/pages/previdenciario.tsx`, 770 linhas)
 
 ```text
 Crie js/98-previdenciario.js. Ele é uma parte de tela do app.
@@ -8187,7 +8226,7 @@ O original usava as bibliotecas react, wouter, lucide-react: em HTML puro, use a
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 787 — `js/98-robo-djen.js` (era `client/src/pages/robo-djen.tsx`, 1054 linhas)
+### Passo 788 — `js/98-robo-djen.js` (era `client/src/pages/robo-djen.tsx`, 1054 linhas)
 
 ```text
 Crie js/98-robo-djen.js. Ele é uma parte de tela do app.
@@ -8197,7 +8236,7 @@ Ele chamava estes endereços: /api/djen/config, /api/djen/gerar-token, /api/pesq
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 788 — `js/98-status.js` (era `client/src/pages/status.tsx`, 259 linhas)
+### Passo 789 — `js/98-status.js` (era `client/src/pages/status.tsx`, 259 linhas)
 
 ```text
 Crie js/98-status.js. Ele é uma parte de tela do app.
@@ -8207,7 +8246,7 @@ Ele chamava estes endereços: ${API}/status, ${API}/status/integracoes, ${API}/s
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 789 — `js/98-templates-juridicos.js` (era `client/src/pages/templates-juridicos.tsx`, 1108 linhas)
+### Passo 790 — `js/98-templates-juridicos.js` (era `client/src/pages/templates-juridicos.tsx`, 1108 linhas)
 
 ```text
 Crie js/98-templates-juridicos.js. Ele é uma parte de tela do app.
@@ -8217,7 +8256,7 @@ Ele chamava estes endereços: /api/doc-templates. Em HTML, ligue cada um à fun�
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 790 — `js/98-token-generator.js` (era `client/src/pages/token-generator.tsx`, 450 linhas)
+### Passo 791 — `js/98-token-generator.js` (era `client/src/pages/token-generator.tsx`, 450 linhas)
 
 ```text
 Crie js/98-token-generator.js. Ele é uma parte de tela do app.
@@ -8227,7 +8266,7 @@ Ele chamava estes endereços: /api/jwt/status, /api/jwt/generate. Em HTML, ligue
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 791 — `js/98-tramitacao.js` (era `client/src/pages/tramitacao.tsx`, 830 linhas)
+### Passo 792 — `js/98-tramitacao.js` (era `client/src/pages/tramitacao.tsx`, 830 linhas)
 
 ```text
 Crie js/98-tramitacao.js. Ele é uma parte de tela do app.
@@ -8237,10 +8276,18 @@ Ele chamava estes endereços: /api/tramitacao/test, /api/tramitacao/clientes?pag
 Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
 ```
 
-### Passo 792 — `js/99-app.js` e conferir
+### Passo 793 — `js/98-inicio.js` (era `index.html`, 83 linhas)
 
 ```text
-Crie js/99-app.js: ele olha APP.modulos e monta o menu/abas com um botão para cada módulo. Depois, me mande o index.html atualizado com todos os <script src="js/…"> na ordem certa: js/00-core.js, js/10-schema.js, js/15-db.js, js/20-build-server.js, js/25-capacitor-config.js, js/30-cacador-erros.js, js/35-ais-tudo.js, js/40-baixar-seguro.js, js/45-celular-firme.js, js/50-conversa-celular.js, js/55-economico.js, js/60-editor-projeto.js, js/65-ferramentas-extras.js, js/70-github-projeto.js, js/75-juridico-motor.js, js/80-kits-terminal.js, js/85-md-vivo.js, js/90-modo-juridico.js, js/91-montar-app.js, js/92-pacotes.js, js/93-partes-juntar.js, js/94-pc-acoes.js, js/95-pc-extras.js, js/96-ponte-pai.js, js/97-previa-viva.js, js/98-receitas-guardar.js, js/98-receitas-leitor.js, js/98-receitas-prontas.js, js/98-receitas.js, js/98-repo-ais.js, js/98-rodar-projeto.js, js/98-saldo-comum.js, js/98-sk-repo.js, js/98-tela-compacta.js, js/98-terminal-chat.js, js/98-terminal-claro.js, js/98-voz-ais.js, js/98-voz-conversa.js, js/98-zip-indice.js, js/98-juntar.js, js/98-organizar.js, js/98-servir.js, js/98-voz-francisco.js, js/98-segredos.js, js/98-ais-tudo.js, js/98-baixar-seguro.js, js/98-celular-firme.js, js/98-conversa-celular.js, js/98-economico.js, js/98-editor-projeto.js, js/98-ferramentas-extras.js, js/98-github-projeto.js, js/98-juridico-motor.js, js/98-kits-terminal.js, js/98-md-vivo.js, js/98-modo-juridico.js, js/98-pacotes.js, js/98-partes-juntar.js, js/98-pc-acoes.js, js/98-pc-extras.js, js/98-ponte-pai.js, js/98-previa-viva.js, js/98-receitas-guardar.js, js/98-receitas-leitor.js, js/98-receitas-prontas.js, js/98-receitas.js, js/98-repo-ais.js, js/98-rodar-projeto.js, js/98-saldo-comum.js, js/98-sk-repo.js, js/98-tela-compacta.js, js/98-terminal-chat.js, js/98-terminal-claro.js, js/98-voz-ais.js, js/98-voz-conversa.js, js/98-zip-indice.js, js/98-juntar.js, js/98-organizar.js, js/98-servir.js, js/98-voz-francisco.js, js/98-segredos.js, js/98-analisador-corretor.js, js/98-analisador-projeto.js, js/98-analisador-universal.js, js/98-banco-neon.js, js/98-caca-sql.js, js/98-catalogador.js, js/98-chaves.js, js/98-cirurgiao-juridico.js, js/98-cirurgiao.js, js/98-colecionador-receitas.js, js/98-comparador-versoes.js, js/98-corretor-auto.js, js/98-dependencias.js, js/98-desembrulhar.js, js/98-destravar-html.js, js/98-dissecador.js, js/98-dividir-juntar.js, js/98-gerador-eas.js, js/98-imagem.js, js/98-juntador-plus.js, js/98-leitor-backup.js, js/98-leitor-md.js, js/98-leitor.js, js/98-limpa-projeto.js, js/98-mapeador.js, js/98-markdown.js, js/98-base.js, js/98-banco.js, js/98-online.js, js/98-nuvem.js, js/98-aovivo.js, js/98-entrada.js, js/98-ver-nuvem.js, js/98-provedores.js, js/98-memoria.js, js/98-contextos.js, js/98-guia.js, js/98-jeito.js, js/98-gasto.js, js/98-arquivos.js, js/98-limpo.js, js/98-codigos.js, js/98-voz-conversa.js, js/98-qr.js, js/98-voz.js, js/98-pronto.js, js/98-testar.js, js/98-links.js, js/98-docs.js, js/98-mesa.js, js/98-internet.js, js/98-previa.js, js/98-texto.js, js/98-chat.js, js/98-config.js, js/98-cofre.js, js/98-repo-terminal.js, js/98-kits.js, js/98-backup.js, js/98-restaurar.js, js/98-ponte-lab.js, js/98-janela-pc.js, js/98-cofre-arquivo.js, js/98-ferramentas-lista.js, js/98-ferramentas-montadas.js, js/98-guia-maikon.js, js/98-guia-versoes.js, js/98-kits-terminal.js, js/98-nuvem-neon.js, js/98-playground-replit.js, js/98-reconhecer.js, js/98-saldo-comum.js, js/98-segredos.js, js/98-voz-conversa.js, js/98-nuvem-embutida.js, js/98-voz-francisco.js, js/98-monta-projeto.js, js/98-montar.js, js/98-oficina-v4.js, js/98-playground.js, js/98-preparador.js, js/98-procurar.js, js/98-projeto-lab.js, js/98-pwa.js, js/98-raio-x-pasta.js, js/98-raiox-pacotes.js, js/98-raiox-zip.js, js/98-raiox.js, js/98-restaurador.js, js/98-scanner-pro.js, js/98-sem-chiclete.js, js/98-triagem.js, js/98-tsx-para-html.js, js/98-um-por-um.js, js/98-zip.js, js/98-projeto.js, js/98-ferramentas.js, js/98-organizar.js, js/98-limpo.js, js/98-abrir-github.js, js/98-repo.js, js/98-relatorios.js, js/98-comparar.js, js/98-ia.js, js/98-terminal.js, js/98-janela-pc.js, js/98-chat-eco.js, js/98-chat-oficial.js, js/98-expo-core.js, js/98-kits-embutidos.js, js/98-organizar-core.js, js/98-plano-core.js, js/98-sk-repo.js, js/98-tema.js, js/98-base.js, js/98-ia.js, js/98-caso.js, js/98-roteiro.js, js/98-voz.js, js/98-som.js, js/98-voz-ia.js, js/98-musica.js, js/98-voz-clonada.js, js/98-imagens.js, js/98-imagens-ia.js, js/98-video.js, js/98-config.js, js/98-arrumar.js, js/98-inicio.js, js/98-voz-clonada.js, js/98-voz-francisco.js, js/98-casca.js, js/98-importar.js, js/98-dependencias.js, js/98-analisar.js, js/98-plano.js, js/98-05a-markdown.js, js/98-scripts.js, js/98-06b-scripts-fim.js, js/98-terminal.js, js/98-07a-busca-npm.js, js/98-exportar.js, js/98-integracao.js, js/98-celular.js, js/98-lab-base.js, js/98-lab-mapa.js, js/98-lab-previa.js, js/98-lab-pesquisa.js, js/98-lab-comparar.js, js/98-15a-tar.js, js/98-lab-ferramentas.js, js/98-lab-termux.js, js/98-lab-desmontar.js, js/98-base.js, js/98-banco.js, js/98-importar.js, js/98-analise.js, js/98-plano.js, js/98-comparar.js, js/98-ferramentas.js, js/98-ia.js, js/98-memoria.js, js/98-terminal.js, js/98-lab-ponte.js, js/98-lab-base.js, js/98-lab-mapa.js, js/98-lab-previa.js, js/98-lab-desmontar.js, js/98-fatiador.js, js/98-recuperar.js, js/98-96e-editar.js, js/98-96f-ponte-studio.js, js/98-96g-repo.js, js/98-brincar.js, js/98-combinar.js, js/98-98w-desembrulhar.js, js/98-98x-raiox.js, js/98-98x2-raiox-mais.js, js/98-98y-grupos.js, js/98-98z-navegar.js, js/98-sk-repo.js, js/98-tema.js, js/98-juntar.js, js/98-kit-replit.js, js/98-organizar.js, js/98-ferramentas.js, js/98-montar.js, js/98-servir.js, js/98-voz-francisco.js, js/98-base.js, js/98-busca.js, js/98-traducao.js, js/98-leitura.js, js/98-pagina.js, js/98-guardar.js, js/98-inicio.js, js/98-base.js, js/98-banco.js, js/98-online.js, js/98-nuvem.js, js/98-aovivo.js, js/98-entrada.js, js/98-ver-nuvem.js, js/98-provedores.js, js/98-memoria.js, js/98-contextos.js, js/98-guia.js, js/98-jeito.js, js/98-gasto.js, js/98-arquivos.js, js/98-limpo.js, js/98-codigos.js, js/98-voz-conversa.js, js/98-qr.js, js/98-voz.js, js/98-pronto.js, js/98-testar.js, js/98-links.js, js/98-docs.js, js/98-mesa.js, js/98-internet.js, js/98-previa.js, js/98-texto.js, js/98-chat.js, js/98-config.js, js/98-ver-arquivo.js, js/98-cofre.js, js/98-repo-terminal.js, js/98-kits.js, js/98-backup.js, js/98-restaurar.js, js/98-ponte-lab.js, js/98-janela-pc.js, js/98-cofre-arquivo.js, js/98-ferramentas-lista.js, js/98-ferramentas-montadas.js, js/98-guia-maikon.js, js/98-guia-versoes.js, js/98-kits-terminal.js, js/98-nuvem-neon.js, js/98-playground-replit.js, js/98-reconhecer.js, js/98-saldo-comum.js, js/98-segredos.js, js/98-voz-conversa.js, js/98-nuvem-embutida.js, js/98-voz-francisco.js, js/98-base.js, js/98-ia.js, js/98-caso.js, js/98-roteiro.js, js/98-voz.js, js/98-som.js, js/98-voz-ia.js, js/98-musica.js, js/98-voz-clonada.js, js/98-imagens.js, js/98-imagens-ia.js, js/98-video.js, js/98-config.js, js/98-arrumar.js, js/98-inicio.js, js/98-voz-clonada.js, js/98-voz-francisco.js, js/98-base.js, js/98-busca.js, js/98-traducao.js, js/98-leitura.js, js/98-pagina.js, js/98-guardar.js, js/98-inicio.js, js/98-tema.js, js/98-ia.js, js/98-saldo.js, js/98-online.js, js/98-voz.js, js/98-nuvem.js, js/98-entrada.js, js/98-importar.js, js/98-internet.js, js/98-banco.js, js/98-texto.js, js/98-bd.js, js/98-processar.js, js/98-motor.js, js/98-drive.js, js/98-processar-abas.js, js/98-regras.js, js/98-editor.js, js/98-docx.js, js/98-conversa.js, js/98-voz-conversa.js, js/98-clientes.js, js/98-documentos.js, js/98-github.js, js/98-biblioteca.js, js/98-restaurar.js, js/98-codigos.js, js/98-ferramentas.js, js/98-terminal-pc.js, js/98-config.js, js/98-conta-neon-embutida.js, js/98-janela-pc.js, js/98-conta-neon.js, js/98-banco-neon-html.js, js/98-calculadora-sentenca-html.js, js/98-colador-html.js, js/98-comunicacoes-html.js, js/98-conversor-indices-html.js, js/98-datajud-html.js, js/98-estudio-historias.js, js/98-extrator-html.js, js/98-extrator-juridico-html.js, js/98-extrator-regras-html.js, js/98-gerenciador-chaves-html.js, js/98-leitor-md-html.js, js/98-limpador-html.js, js/98-montador-html.js, js/98-montador-padroes-html.js, js/98-navegador-sk.js, js/98-perito-html.js, js/98-testar-ia-html.js, js/98-token-pdpj-html.js, js/98-transcrever-html.js, js/98-nuvem-neon.js, js/98-playground-replit.js, js/98-previa-viva.js, js/98-receitas-guardar.js, js/98-receitas-leitor.js, js/98-receitas-prontas.js, js/98-reconhecer.js, js/98-saldo-comum.js, js/98-segredos.js, js/98-sk-backup.js, js/98-nuvem-embutida.js, js/98-tema.js, js/98-voz-francisco.js, js/98-datajud.js, js/98-00c-ferr-dentro.js, js/98-conta.js, js/98-fs.js, js/98-zip.js, js/98-highlight.js, js/98-editor.js, js/98-tree.js, js/98-preview.js, js/98-tsx.js, js/98-search.js, js/98-ai.js, js/98-80b-web.js, js/98-gasto.js, js/98-81b-pronto.js, js/98-81c-saldo-voz.js, js/98-voz.js, js/98-ponte.js, js/98-checkpoints.js, js/98-terminal.js, js/98-86b-node.js, js/98-86c-termux.js, js/98-86d-kits.js, js/98-86e-atalhos.js, js/98-86f-pasta-viva.js, js/98-86g-largura.js, js/98-86g-saude-pc.js, js/98-86h-navegador.js, js/98-86h-node-extra.js, js/98-86i-comandos-cb.js, js/98-86i-node-rodar.js, js/98-banco.js, js/98-links.js, js/98-87b-esquema.js, js/98-87c-ferramentas.js, js/98-87d-ferr-projeto.js, js/98-87e-ligar.js, js/98-87f-cofre-gh.js, js/98-inventario.js, js/98-config.js, js/98-89b-cacador.js, js/98-github.js, js/98-acoes.js, js/98-91b-publicar.js, js/98-91c-projetos-gh.js, js/98-playground.js, js/98-92c-importar.js, js/98-conversa.js, js/98-fatiador.js, js/98-pwa.js, js/98-apk.js, js/98-96b-eas.js, js/98-96c-preparar.js, js/98-96d-exe-minisk.js, js/98-96e-exe-python.js, js/98-analise.js, js/98-97b-cacabug.js, js/98-97c-modularizar.js, js/98-97d-faxina.js, js/98-97f-faxina-pc.js, js/98-api.js, js/98-98c-montar.js, js/98-98d-montar-painel.js, js/98-98e-tocar-mudar.js, js/98-98f-simular.js, js/98-98g-tudo.js, js/98-98h-suas.js, js/98-98i-oficina.js, js/98-sk-banco.js, js/98-98j-banco-playground.js, js/98-98k-versao-pronta.js, js/98-98l-juntar.js, js/98-99b-ia-flutuante.js, js/98-99c-criar-com-ia.js, js/98-banco-kit.js, js/98-cofre-arquivo.js, js/98-expo-core.js, js/98-ferr-embutidas.js, js/98-guia-maikon.js, js/98-junto-app-src.js, js/98-analise.js, js/98-comparar.js, js/98-nome-por-dentro.js, js/98-oficina-motor.js, js/98-base.js, js/98-ler.js, js/98-projetos.js, js/98-mensagens.js, js/98-plano-core.js, js/98-receita-core.js, js/98-receitas-guardar.js, js/98-receitas-leitor.js, js/98-receitas-prontas.js, js/98-saldo-comum.js, js/98-selar.js, js/98-sk-backup.js, js/98-sk-banco-src.js, js/98-comparador.js, js/98-corretor.js, js/98-faxina.js, js/98-laboratorio.js, js/98-lista.js, js/98-organizador.js, js/98-tabelas-apps-sql.js, js/98-voz-conversa.js, js/98-tema.js, js/98-base.js, js/98-projeto.js, js/98-mapa.js, js/98-fatiar.js, js/98-ia.js, js/98-voz-kit.js, js/98-rascunho.js, js/98-molde.js, js/98-nuvem.js, js/98-converter.js, js/98-previa-viva.js, js/98-previa.js, js/98-terminal.js, js/98-medidor.js, js/98-plano-b.js, js/98-sk-porteiro.js, js/98-use-mobile.js, js/98-use-toast.js, js/98-chaves.js, js/98-legal-formatter.js, js/98-queryclient.js, js/98-sync-storage.js, js/98-utils.js, js/98-app.js, js/98-drizzle-config.js, js/98-antigo-preload.js, js/98-main-antigo-1-7-0.js, js/98-ponte.js, js/98-terminal.js, js/98-voz.js, js/98-preload.js, js/98-permissoes-android.js, js/98-voltar-android.js, js/98-iniciar.js, js/98-modelos-ia.js, js/98-vite-config.js, js/98-mapa-rotas.js, js/98-raiox-projetos.js, js/98-mapa-rotas.js, js/98-mapa-rotas-html.js, js/98-98b-rotas.js, js/98-cacador-erros.js, js/98-file-storage.js, js/98-gemini-ponte.js, js/98-gemini-reserva.js, js/98-logger.js, js/98-server.js, js/98-local-config.js, js/98-jwt-auth.js, js/98-ai.js, js/98-assinatura.js, js/98-auth-jwt.js, js/98-colaborativo.js, js/98-compat.js, js/98-crud.js, js/98-drive-sync.js, js/98-extra.js, js/98-health.js, js/98-routes.js, js/98-integracoes.js, js/98-jurisprudencia.js, js/98-ollama.js, js/98-pje.js, js/98-prazos.js, js/98-settings.js, js/98-status.js, js/98-upload.js, js/98-storage.js, js/98-client.js, js/98-ai-studio.js, js/98-ai-studio.js, js/98-meu-chat.js, js/98-cacabug.js, js/98-calculadora-sentenca.js, js/98-colador.js, js/98-colecionador-receitas.js, js/98-colecionador.js, js/98-comparador.js, js/98-juntador.js, js/98-backup-pc.js, js/98-banco-neon.js, js/98-chat-leve.js, js/98-colador-links.js, js/98-colecionador.js, js/98-comparador.js, js/98-desmontador-backup.js, js/98-desmontador-codigo.js, js/98-estudio-historias.js, js/98-faxina-projetos.js, js/98-arrumador.js, js/98-colador.js, js/98-dissecador.js, js/98-dividir-juntar.js, js/98-faxina.js, js/98-iara-suite.js, js/98-juntador.js, js/98-laboratorio2.js, js/98-mapeador.js, js/98-meu-projeto.js, js/98-montador.js, js/98-numerador.js, js/98-picotador.js, js/98-preparador.js, js/98-projeto-lab.js, js/98-replicador.js, js/98-laboratorio-projetos.js, js/98-laboratorio.js, js/98-meu-caminho.js, js/98-monta-projeto.js, js/98-montador-universal.js, js/98-navegador-sk.js, js/98-organizador-codigos.js, js/98-raio-x-zip.js, js/98-testador-apis.js, js/98-testar-ia.js, js/98-laboratorio-sk.js, js/98-laboratorio.js, js/98-meu-chat.js, js/98-banco-neon.js, js/98-calculadora-sentenca.js, js/98-colador.js, js/98-comunicacoes.js, js/98-conversor-indices.js, js/98-datajud.js, js/98-estudio-historias.js, js/98-extrator-juridico.js, js/98-extrator-regras.js, js/98-extrator.js, js/98-gerenciador-chaves.js, js/98-leitor-md.js, js/98-limpador.js, js/98-montador-padroes.js, js/98-montador.js, js/98-navegador-sk.js, js/98-perito.js, js/98-testar-ia.js, js/98-token-pdpj.js, js/98-transcrever.js, js/98-um-por-um.js, js/98-mini-juridico.js, js/98-banco-neon.js, js/98-analisador-v2.js, js/98-analisador.js, js/98-caca-sql.js, js/98-cofre-config.js, js/98-colecionador-codigo.js, js/98-comandos-termux.js, js/98-conversor-imagem.js, js/98-desmontador-backup.js, js/98-destravar-html.js, js/98-detector-api.js, js/98-divisor-html.js, js/98-juntador-plus.js, js/98-juntador.js, js/98-leitor-universal.js, js/98-monica-guia.js, js/98-monica-passo.js, js/98-monta-projeto.js, js/98-montador-modulos.js, js/98-oficina-processo.js, js/98-procurar-substituir.js, js/98-raio-x-pasta.js, js/98-receitas-prontas.js, js/98-sem-chiclete.js, js/98-tsx-para-html.js, js/98-dissecador.js, js/98-dividir-juntar.js, js/98-laboratorio-visual.js, js/98-mapeador.js, js/98-meu-projeto.js, js/98-passo-a-passo-neon.js, js/98-mini-sk.js, js/98-montador-universal.js, js/98-organizador.js, js/98-um-por-um.js, js/98-verificador-citacoes.js, js/98-ollama.js, js/98-chave-ajuda.js, js/98-ollama-card.js, js/98-pwa-install.js, js/98-theme-provider.js, js/98-theme-toggle.js, js/98-tiptap-editor.js, js/98-accordion.js, js/98-alert-dialog.js, js/98-alert.js, js/98-aspect-ratio.js, js/98-avatar.js, js/98-badge.js, js/98-breadcrumb.js, js/98-button-group.js, js/98-button.js, js/98-calendar.js, js/98-card.js, js/98-carousel.js, js/98-chart.js, js/98-checkbox.js, js/98-collapsible.js, js/98-command.js, js/98-context-menu.js, js/98-dialog.js, js/98-drawer.js, js/98-dropdown-menu.js, js/98-empty.js, js/98-field.js, js/98-form.js, js/98-hover-card.js, js/98-input-group.js, js/98-input-otp.js, js/98-input.js, js/98-item.js, js/98-kbd.js, js/98-label.js, js/98-menubar.js, js/98-navigation-menu.js, js/98-pagination.js, js/98-popover.js, js/98-progress.js, js/98-radio-group.js, js/98-resizable.js, js/98-scroll-area.js, js/98-select.js, js/98-separator.js, js/98-sheet.js, js/98-sidebar.js, js/98-skeleton.js, js/98-slider.js, js/98-sonner.js, js/98-spinner.js, js/98-switch.js, js/98-table.js, js/98-tabs.js, js/98-textarea.js, js/98-toast.js, js/98-toaster.js, js/98-toggle-group.js, js/98-toggle.js, js/98-tooltip.js, js/98-admin.js, js/98-assinatura.js, js/98-auditoria-financeira.js, js/98-codigo.js, js/98-colaborativo.js, js/98-comparador-juridico.js, js/98-comunicacoes-cnj.js, js/98-configuracoes.js, js/98-consulta-corporativo.js, js/98-consulta-pdpj.js, js/98-consulta-processual.js, js/98-ementas.js, js/98-escritorio.js, js/98-ferramentas.js, js/98-filtrador.js, js/98-historico.js, js/98-jurisprudencia.js, js/98-legal-assistant.js, js/98-login.js, js/98-not-found.js, js/98-painel-processos.js, js/98-pje.js, js/98-playground.js, js/98-prazos.js, js/98-previdenciario.js, js/98-robo-djen.js, js/98-status.js, js/98-templates-juridicos.js, js/98-token-generator.js, js/98-tramitacao.js, js/99-app.js.
+Crie js/98-inicio.js. Ele faz: SK-Juridico-1-7-6-22-12-C — SK-Juridico-1-7-6-22-12-C.
+No app original ele tinha estas funções/partes: desligar, rol, rec, esc, card, show.
+Registre com APP.registrar({ nome, icone, abrir }). Devolva só o arquivo completo.
+```
+
+### Passo 794 — `js/99-app.js` e conferir
+
+```text
+Crie js/99-app.js: ele olha APP.modulos e monta o menu/abas com um botão para cada módulo. Depois, me mande o index.html atualizado com todos os <script src="js/…"> na ordem certa: js/00-core.js, js/10-schema.js, js/15-db.js, js/20-build-server.js, js/25-capacitor-config.js, js/30-cacador-erros.js, js/35-ais-tudo.js, js/40-baixar-seguro.js, js/45-celular-firme.js, js/50-conversa-celular.js, js/55-economico.js, js/60-editor-projeto.js, js/65-ferramentas-extras.js, js/70-github-projeto.js, js/75-juridico-motor.js, js/80-kits-terminal.js, js/85-md-vivo.js, js/90-modo-juridico.js, js/91-montar-app.js, js/92-pacotes.js, js/93-partes-juntar.js, js/94-pc-acoes.js, js/95-pc-extras.js, js/96-ponte-pai.js, js/97-previa-viva.js, js/98-receitas-guardar.js, js/98-receitas-leitor.js, js/98-receitas-prontas.js, js/98-receitas.js, js/98-repo-ais.js, js/98-rodar-projeto.js, js/98-saldo-comum.js, js/98-sk-repo.js, js/98-tela-compacta.js, js/98-terminal-chat.js, js/98-terminal-claro.js, js/98-voz-ais.js, js/98-voz-conversa.js, js/98-zip-indice.js, js/98-juntar.js, js/98-organizar.js, js/98-servir.js, js/98-voz-francisco.js, js/98-segredos.js, js/98-ais-tudo.js, js/98-baixar-seguro.js, js/98-celular-firme.js, js/98-conversa-celular.js, js/98-economico.js, js/98-editor-projeto.js, js/98-ferramentas-extras.js, js/98-github-projeto.js, js/98-juridico-motor.js, js/98-kits-terminal.js, js/98-md-vivo.js, js/98-modo-juridico.js, js/98-pacotes.js, js/98-partes-juntar.js, js/98-pc-acoes.js, js/98-pc-extras.js, js/98-ponte-pai.js, js/98-previa-viva.js, js/98-receitas-guardar.js, js/98-receitas-leitor.js, js/98-receitas-prontas.js, js/98-receitas.js, js/98-repo-ais.js, js/98-rodar-projeto.js, js/98-saldo-comum.js, js/98-sk-repo.js, js/98-tela-compacta.js, js/98-terminal-chat.js, js/98-terminal-claro.js, js/98-voz-ais.js, js/98-voz-conversa.js, js/98-zip-indice.js, js/98-juntar.js, js/98-organizar.js, js/98-servir.js, js/98-voz-francisco.js, js/98-segredos.js, js/98-analisador-corretor.js, js/98-analisador-projeto.js, js/98-analisador-universal.js, js/98-banco-neon.js, js/98-caca-sql.js, js/98-catalogador.js, js/98-chaves.js, js/98-cirurgiao-juridico.js, js/98-cirurgiao.js, js/98-colecionador-receitas.js, js/98-comparador-versoes.js, js/98-corretor-auto.js, js/98-dependencias.js, js/98-desembrulhar.js, js/98-destravar-html.js, js/98-dissecador.js, js/98-dividir-juntar.js, js/98-gerador-eas.js, js/98-imagem.js, js/98-juntador-plus.js, js/98-leitor-backup.js, js/98-leitor-md.js, js/98-leitor.js, js/98-limpa-projeto.js, js/98-mapeador.js, js/98-markdown.js, js/98-base.js, js/98-banco.js, js/98-online.js, js/98-nuvem.js, js/98-aovivo.js, js/98-entrada.js, js/98-ver-nuvem.js, js/98-provedores.js, js/98-memoria.js, js/98-contextos.js, js/98-guia.js, js/98-jeito.js, js/98-gasto.js, js/98-arquivos.js, js/98-limpo.js, js/98-codigos.js, js/98-voz-conversa.js, js/98-qr.js, js/98-voz.js, js/98-pronto.js, js/98-testar.js, js/98-links.js, js/98-docs.js, js/98-mesa.js, js/98-internet.js, js/98-previa.js, js/98-texto.js, js/98-chat.js, js/98-config.js, js/98-cofre.js, js/98-repo-terminal.js, js/98-kits.js, js/98-backup.js, js/98-restaurar.js, js/98-ponte-lab.js, js/98-janela-pc.js, js/98-cofre-arquivo.js, js/98-ferramentas-lista.js, js/98-ferramentas-montadas.js, js/98-guia-maikon.js, js/98-guia-versoes.js, js/98-kits-terminal.js, js/98-nuvem-neon.js, js/98-playground-replit.js, js/98-reconhecer.js, js/98-saldo-comum.js, js/98-segredos.js, js/98-voz-conversa.js, js/98-nuvem-embutida.js, js/98-voz-francisco.js, js/98-monta-projeto.js, js/98-montar.js, js/98-oficina-v4.js, js/98-playground.js, js/98-preparador.js, js/98-procurar.js, js/98-projeto-lab.js, js/98-pwa.js, js/98-raio-x-pasta.js, js/98-raiox-pacotes.js, js/98-raiox-zip.js, js/98-raiox.js, js/98-restaurador.js, js/98-scanner-pro.js, js/98-sem-chiclete.js, js/98-triagem.js, js/98-tsx-para-html.js, js/98-um-por-um.js, js/98-zip.js, js/98-projeto.js, js/98-ferramentas.js, js/98-organizar.js, js/98-limpo.js, js/98-abrir-github.js, js/98-repo.js, js/98-relatorios.js, js/98-comparar.js, js/98-ia.js, js/98-terminal.js, js/98-janela-pc.js, js/98-chat-eco.js, js/98-chat-oficial.js, js/98-expo-core.js, js/98-kits-embutidos.js, js/98-organizar-core.js, js/98-plano-core.js, js/98-sk-repo.js, js/98-tema.js, js/98-base.js, js/98-ia.js, js/98-caso.js, js/98-roteiro.js, js/98-voz.js, js/98-som.js, js/98-voz-ia.js, js/98-musica.js, js/98-voz-clonada.js, js/98-imagens.js, js/98-imagens-ia.js, js/98-video.js, js/98-config.js, js/98-arrumar.js, js/98-inicio.js, js/98-voz-clonada.js, js/98-voz-francisco.js, js/98-casca.js, js/98-importar.js, js/98-dependencias.js, js/98-analisar.js, js/98-plano.js, js/98-05a-markdown.js, js/98-scripts.js, js/98-06b-scripts-fim.js, js/98-terminal.js, js/98-07a-busca-npm.js, js/98-exportar.js, js/98-integracao.js, js/98-celular.js, js/98-lab-base.js, js/98-lab-mapa.js, js/98-lab-previa.js, js/98-lab-pesquisa.js, js/98-lab-comparar.js, js/98-15a-tar.js, js/98-lab-ferramentas.js, js/98-lab-termux.js, js/98-lab-desmontar.js, js/98-base.js, js/98-banco.js, js/98-importar.js, js/98-analise.js, js/98-plano.js, js/98-comparar.js, js/98-ferramentas.js, js/98-ia.js, js/98-memoria.js, js/98-terminal.js, js/98-lab-ponte.js, js/98-lab-base.js, js/98-lab-mapa.js, js/98-lab-previa.js, js/98-lab-desmontar.js, js/98-fatiador.js, js/98-recuperar.js, js/98-96e-editar.js, js/98-96f-ponte-studio.js, js/98-96g-repo.js, js/98-brincar.js, js/98-combinar.js, js/98-98w-desembrulhar.js, js/98-98x-raiox.js, js/98-98x2-raiox-mais.js, js/98-98y-grupos.js, js/98-98z-navegar.js, js/98-sk-repo.js, js/98-tema.js, js/98-juntar.js, js/98-kit-replit.js, js/98-organizar.js, js/98-ferramentas.js, js/98-montar.js, js/98-servir.js, js/98-voz-francisco.js, js/98-base.js, js/98-busca.js, js/98-traducao.js, js/98-leitura.js, js/98-pagina.js, js/98-guardar.js, js/98-inicio.js, js/98-base.js, js/98-banco.js, js/98-online.js, js/98-nuvem.js, js/98-aovivo.js, js/98-entrada.js, js/98-ver-nuvem.js, js/98-provedores.js, js/98-memoria.js, js/98-contextos.js, js/98-guia.js, js/98-jeito.js, js/98-gasto.js, js/98-arquivos.js, js/98-limpo.js, js/98-codigos.js, js/98-voz-conversa.js, js/98-qr.js, js/98-voz.js, js/98-pronto.js, js/98-testar.js, js/98-links.js, js/98-docs.js, js/98-mesa.js, js/98-internet.js, js/98-previa.js, js/98-texto.js, js/98-chat.js, js/98-config.js, js/98-ver-arquivo.js, js/98-cofre.js, js/98-repo-terminal.js, js/98-kits.js, js/98-backup.js, js/98-restaurar.js, js/98-ponte-lab.js, js/98-janela-pc.js, js/98-cofre-arquivo.js, js/98-ferramentas-lista.js, js/98-ferramentas-montadas.js, js/98-guia-maikon.js, js/98-guia-versoes.js, js/98-kits-terminal.js, js/98-nuvem-neon.js, js/98-playground-replit.js, js/98-reconhecer.js, js/98-saldo-comum.js, js/98-segredos.js, js/98-voz-conversa.js, js/98-nuvem-embutida.js, js/98-voz-francisco.js, js/98-base.js, js/98-ia.js, js/98-caso.js, js/98-roteiro.js, js/98-voz.js, js/98-som.js, js/98-voz-ia.js, js/98-musica.js, js/98-voz-clonada.js, js/98-imagens.js, js/98-imagens-ia.js, js/98-video.js, js/98-config.js, js/98-arrumar.js, js/98-inicio.js, js/98-voz-clonada.js, js/98-voz-francisco.js, js/98-base.js, js/98-busca.js, js/98-traducao.js, js/98-leitura.js, js/98-pagina.js, js/98-guardar.js, js/98-inicio.js, js/98-tema.js, js/98-ia.js, js/98-saldo.js, js/98-online.js, js/98-voz.js, js/98-nuvem.js, js/98-entrada.js, js/98-importar.js, js/98-internet.js, js/98-banco.js, js/98-texto.js, js/98-bd.js, js/98-processar.js, js/98-motor.js, js/98-drive.js, js/98-processar-abas.js, js/98-regras.js, js/98-editor.js, js/98-docx.js, js/98-conversa.js, js/98-voz-conversa.js, js/98-clientes.js, js/98-documentos.js, js/98-github.js, js/98-biblioteca.js, js/98-restaurar.js, js/98-codigos.js, js/98-ferramentas.js, js/98-terminal-pc.js, js/98-config.js, js/98-conta-neon-embutida.js, js/98-janela-pc.js, js/98-conta-neon.js, js/98-banco-neon-html.js, js/98-calculadora-sentenca-html.js, js/98-colador-html.js, js/98-comunicacoes-html.js, js/98-conversor-indices-html.js, js/98-datajud-html.js, js/98-estudio-historias.js, js/98-extrator-html.js, js/98-extrator-juridico-html.js, js/98-extrator-regras-html.js, js/98-gerenciador-chaves-html.js, js/98-leitor-md-html.js, js/98-limpador-html.js, js/98-montador-html.js, js/98-montador-padroes-html.js, js/98-navegador-sk.js, js/98-perito-html.js, js/98-testar-ia-html.js, js/98-token-pdpj-html.js, js/98-transcrever-html.js, js/98-nuvem-neon.js, js/98-playground-replit.js, js/98-previa-viva.js, js/98-receitas-guardar.js, js/98-receitas-leitor.js, js/98-receitas-prontas.js, js/98-reconhecer.js, js/98-saldo-comum.js, js/98-segredos.js, js/98-sk-backup.js, js/98-nuvem-embutida.js, js/98-tema.js, js/98-voz-francisco.js, js/98-datajud.js, js/98-00c-ferr-dentro.js, js/98-conta.js, js/98-fs.js, js/98-zip.js, js/98-highlight.js, js/98-editor.js, js/98-tree.js, js/98-preview.js, js/98-tsx.js, js/98-search.js, js/98-ai.js, js/98-80b-web.js, js/98-gasto.js, js/98-81b-pronto.js, js/98-81c-saldo-voz.js, js/98-voz.js, js/98-ponte.js, js/98-checkpoints.js, js/98-terminal.js, js/98-86b-node.js, js/98-86c-termux.js, js/98-86d-kits.js, js/98-86e-atalhos.js, js/98-86f-pasta-viva.js, js/98-86g-largura.js, js/98-86g-saude-pc.js, js/98-86h-navegador.js, js/98-86h-node-extra.js, js/98-86i-comandos-cb.js, js/98-86i-node-rodar.js, js/98-banco.js, js/98-links.js, js/98-87b-esquema.js, js/98-87c-ferramentas.js, js/98-87d-ferr-projeto.js, js/98-87e-ligar.js, js/98-87f-cofre-gh.js, js/98-inventario.js, js/98-config.js, js/98-89b-cacador.js, js/98-github.js, js/98-acoes.js, js/98-91b-publicar.js, js/98-91c-projetos-gh.js, js/98-playground.js, js/98-92c-importar.js, js/98-conversa.js, js/98-fatiador.js, js/98-pwa.js, js/98-apk.js, js/98-96b-eas.js, js/98-96c-preparar.js, js/98-96d-exe-minisk.js, js/98-96e-exe-python.js, js/98-analise.js, js/98-97b-cacabug.js, js/98-97c-modularizar.js, js/98-97d-faxina.js, js/98-97f-faxina-pc.js, js/98-api.js, js/98-98c-montar.js, js/98-98d-montar-painel.js, js/98-98e-tocar-mudar.js, js/98-98f-simular.js, js/98-98g-tudo.js, js/98-98h-suas.js, js/98-98i-oficina.js, js/98-sk-banco.js, js/98-98j-banco-playground.js, js/98-98k-versao-pronta.js, js/98-98l-juntar.js, js/98-99b-ia-flutuante.js, js/98-99c-criar-com-ia.js, js/98-banco-kit.js, js/98-cofre-arquivo.js, js/98-expo-core.js, js/98-ferr-embutidas.js, js/98-guia-maikon.js, js/98-junto-app-src.js, js/98-analise.js, js/98-comparar.js, js/98-nome-por-dentro.js, js/98-oficina-motor.js, js/98-base.js, js/98-ler.js, js/98-projetos.js, js/98-mensagens.js, js/98-plano-core.js, js/98-receita-core.js, js/98-receitas-guardar.js, js/98-receitas-leitor.js, js/98-receitas-prontas.js, js/98-saldo-comum.js, js/98-selar.js, js/98-sk-backup.js, js/98-sk-banco-src.js, js/98-comparador.js, js/98-corretor.js, js/98-faxina.js, js/98-laboratorio.js, js/98-lista.js, js/98-organizador.js, js/98-tabelas-apps-sql.js, js/98-voz-conversa.js, js/98-tema.js, js/98-base.js, js/98-projeto.js, js/98-mapa.js, js/98-fatiar.js, js/98-ia.js, js/98-voz-kit.js, js/98-rascunho.js, js/98-molde.js, js/98-nuvem.js, js/98-converter.js, js/98-previa-viva.js, js/98-previa.js, js/98-terminal.js, js/98-medidor.js, js/98-plano-b.js, js/98-sk-porteiro.js, js/98-use-mobile.js, js/98-use-toast.js, js/98-chaves.js, js/98-legal-formatter.js, js/98-queryclient.js, js/98-sync-storage.js, js/98-utils.js, js/98-app.js, js/98-drizzle-config.js, js/98-antigo-preload.js, js/98-main-antigo-1-7-0.js, js/98-ponte.js, js/98-terminal.js, js/98-voz.js, js/98-preload.js, js/98-permissoes-android.js, js/98-voltar-android.js, js/98-iniciar.js, js/98-modelos-ia.js, js/98-vite-config.js, js/98-mapa-rotas.js, js/98-raiox-projetos.js, js/98-mapa-rotas.js, js/98-mapa-rotas-html.js, js/98-98b-rotas.js, js/98-cacador-erros.js, js/98-file-storage.js, js/98-gemini-ponte.js, js/98-gemini-reserva.js, js/98-logger.js, js/98-server.js, js/98-local-config.js, js/98-jwt-auth.js, js/98-ai.js, js/98-assinatura.js, js/98-auth-jwt.js, js/98-colaborativo.js, js/98-compat.js, js/98-crud.js, js/98-drive-sync.js, js/98-extra.js, js/98-health.js, js/98-routes.js, js/98-integracoes.js, js/98-jurisprudencia.js, js/98-ollama.js, js/98-pje.js, js/98-prazos.js, js/98-settings.js, js/98-status.js, js/98-upload.js, js/98-storage.js, js/98-404.js, js/98-client.js, js/98-ai-studio.js, js/98-ai-studio.js, js/98-meu-chat.js, js/98-cacabug.js, js/98-calculadora-sentenca.js, js/98-colador.js, js/98-colecionador-receitas.js, js/98-colecionador.js, js/98-comparador.js, js/98-juntador.js, js/98-backup-pc.js, js/98-banco-neon.js, js/98-chat-leve.js, js/98-colador-links.js, js/98-colecionador.js, js/98-comparador.js, js/98-desmontador-backup.js, js/98-desmontador-codigo.js, js/98-estudio-historias.js, js/98-faxina-projetos.js, js/98-arrumador.js, js/98-colador.js, js/98-dissecador.js, js/98-dividir-juntar.js, js/98-faxina.js, js/98-iara-suite.js, js/98-juntador.js, js/98-laboratorio2.js, js/98-mapeador.js, js/98-meu-projeto.js, js/98-montador.js, js/98-numerador.js, js/98-picotador.js, js/98-preparador.js, js/98-projeto-lab.js, js/98-replicador.js, js/98-laboratorio-projetos.js, js/98-laboratorio.js, js/98-meu-caminho.js, js/98-monta-projeto.js, js/98-montador-universal.js, js/98-navegador-sk.js, js/98-organizador-codigos.js, js/98-raio-x-zip.js, js/98-testador-apis.js, js/98-testar-ia.js, js/98-laboratorio-sk.js, js/98-laboratorio.js, js/98-meu-chat.js, js/98-banco-neon.js, js/98-calculadora-sentenca.js, js/98-colador.js, js/98-comunicacoes.js, js/98-conversor-indices.js, js/98-datajud.js, js/98-estudio-historias.js, js/98-extrator-juridico.js, js/98-extrator-regras.js, js/98-extrator.js, js/98-gerenciador-chaves.js, js/98-leitor-md.js, js/98-limpador.js, js/98-montador-padroes.js, js/98-montador.js, js/98-navegador-sk.js, js/98-perito.js, js/98-testar-ia.js, js/98-token-pdpj.js, js/98-transcrever.js, js/98-um-por-um.js, js/98-mini-juridico.js, js/98-banco-neon.js, js/98-analisador-v2.js, js/98-analisador.js, js/98-caca-sql.js, js/98-cofre-config.js, js/98-colecionador-codigo.js, js/98-comandos-termux.js, js/98-conversor-imagem.js, js/98-desmontador-backup.js, js/98-destravar-html.js, js/98-detector-api.js, js/98-divisor-html.js, js/98-juntador-plus.js, js/98-juntador.js, js/98-leitor-universal.js, js/98-monica-guia.js, js/98-monica-passo.js, js/98-monta-projeto.js, js/98-montador-modulos.js, js/98-oficina-processo.js, js/98-procurar-substituir.js, js/98-raio-x-pasta.js, js/98-receitas-prontas.js, js/98-sem-chiclete.js, js/98-tsx-para-html.js, js/98-dissecador.js, js/98-dividir-juntar.js, js/98-laboratorio-visual.js, js/98-mapeador.js, js/98-meu-projeto.js, js/98-passo-a-passo-neon.js, js/98-mini-sk.js, js/98-montador-universal.js, js/98-organizador.js, js/98-um-por-um.js, js/98-verificador-citacoes.js, js/98-ollama.js, js/98-chave-ajuda.js, js/98-ollama-card.js, js/98-pwa-install.js, js/98-theme-provider.js, js/98-theme-toggle.js, js/98-tiptap-editor.js, js/98-accordion.js, js/98-alert-dialog.js, js/98-alert.js, js/98-aspect-ratio.js, js/98-avatar.js, js/98-badge.js, js/98-breadcrumb.js, js/98-button-group.js, js/98-button.js, js/98-calendar.js, js/98-card.js, js/98-carousel.js, js/98-chart.js, js/98-checkbox.js, js/98-collapsible.js, js/98-command.js, js/98-context-menu.js, js/98-dialog.js, js/98-drawer.js, js/98-dropdown-menu.js, js/98-empty.js, js/98-field.js, js/98-form.js, js/98-hover-card.js, js/98-input-group.js, js/98-input-otp.js, js/98-input.js, js/98-item.js, js/98-kbd.js, js/98-label.js, js/98-menubar.js, js/98-navigation-menu.js, js/98-pagination.js, js/98-popover.js, js/98-progress.js, js/98-radio-group.js, js/98-resizable.js, js/98-scroll-area.js, js/98-select.js, js/98-separator.js, js/98-sheet.js, js/98-sidebar.js, js/98-skeleton.js, js/98-slider.js, js/98-sonner.js, js/98-spinner.js, js/98-switch.js, js/98-table.js, js/98-tabs.js, js/98-textarea.js, js/98-toast.js, js/98-toaster.js, js/98-toggle-group.js, js/98-toggle.js, js/98-tooltip.js, js/98-admin.js, js/98-assinatura.js, js/98-auditoria-financeira.js, js/98-codigo.js, js/98-colaborativo.js, js/98-comparador-juridico.js, js/98-comunicacoes-cnj.js, js/98-configuracoes.js, js/98-consulta-corporativo.js, js/98-consulta-pdpj.js, js/98-consulta-processual.js, js/98-ementas.js, js/98-escritorio.js, js/98-ferramentas.js, js/98-filtrador.js, js/98-historico.js, js/98-jurisprudencia.js, js/98-legal-assistant.js, js/98-login.js, js/98-not-found.js, js/98-painel-processos.js, js/98-pje.js, js/98-playground.js, js/98-prazos.js, js/98-previdenciario.js, js/98-robo-djen.js, js/98-status.js, js/98-templates-juridicos.js, js/98-token-generator.js, js/98-tramitacao.js, js/98-inicio.js, js/99-app.js.
 ```
 
 ## 5. Conferir no final
